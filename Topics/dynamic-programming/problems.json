@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T05:37:49.844Z",
+  "updatedAt": "2026-12-16T05:38:31.940Z",
   "problems": [
     {
       "frontendId": "22",
@@ -164,6 +164,26 @@
           "path": "0678-valid-parenthesis-string/0678-valid-parenthesis-string.js",
           "sha": "ec3e8adedfd737d3a0a3c461383658a5d1e9f129",
           "lastSyncedAt": "2026-12-16T05:12:53.108Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "0877-stone-game/",
+      "readmePath": "0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0877-stone-game.js",
+          "path": "0877-stone-game/0877-stone-game.js",
+          "sha": "2abeb187877ac341fcf649142dfff407e1d95f94",
+          "lastSyncedAt": "2026-12-16T05:38:31.940Z"
         }
       ]
     },
