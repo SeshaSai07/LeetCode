@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-16T05:41:04.919Z",
+  "updatedAt": "2026-12-16T05:44:36.584Z",
   "problems": [
     {
       "frontendId": "179",
@@ -344,6 +344,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.js",
           "sha": "4eae97ecdd203d7d95aef87e088d1c7c65efb285",
           "lastSyncedAt": "2026-12-16T05:25:43.267Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3296",
+      "title": "Minimum Number of Seconds to Make Mountain Height Zero",
+      "slug": "minimum-number-of-seconds-to-make-mountain-height-zero",
+      "problemName": "3296-minimum-number-of-seconds-to-make-mountain-height-zero",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero/",
+      "folderPath": "3296-minimum-number-of-seconds-to-make-mountain-height-zero/",
+      "readmePath": "3296-minimum-number-of-seconds-to-make-mountain-height-zero/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3296-minimum-number-of-seconds-to-make-mountain-height-zero.js",
+          "path": "3296-minimum-number-of-seconds-to-make-mountain-height-zero/3296-minimum-number-of-seconds-to-make-mountain-height-zero.js",
+          "sha": "45e7a9c2460fbc22e393d3b2ac277a1ed8bca4b5",
+          "lastSyncedAt": "2026-12-16T05:44:36.584Z"
         }
       ]
     },
