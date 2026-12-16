@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:33:44.367Z",
+  "updatedAt": "2026-12-16T05:34:29.223Z",
   "problems": [
     {
       "frontendId": "169",
@@ -804,6 +804,26 @@
           "path": "2916-subarrays-distinct-element-sum-of-squares-ii/2916-subarrays-distinct-element-sum-of-squares-ii.java",
           "sha": "cf73dc018ab2ca7e211b52ba87755d58b75020a2",
           "lastSyncedAt": "2026-12-16T05:07:39.026Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2958",
+      "title": "Length of Longest Subarray With at Most K Frequency",
+      "slug": "length-of-longest-subarray-with-at-most-k-frequency",
+      "problemName": "2958-length-of-longest-subarray-with-at-most-k-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/",
+      "folderPath": "2958-length-of-longest-subarray-with-at-most-k-frequency/",
+      "readmePath": "2958-length-of-longest-subarray-with-at-most-k-frequency/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2958-length-of-longest-subarray-with-at-most-k-frequency.js",
+          "path": "2958-length-of-longest-subarray-with-at-most-k-frequency/2958-length-of-longest-subarray-with-at-most-k-frequency.js",
+          "sha": "b528b84ee4b53428a3a1c8a49166dd255799d46a",
+          "lastSyncedAt": "2026-12-16T05:34:29.223Z"
         }
       ]
     },
