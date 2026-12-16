@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:31:20.901Z",
+  "updatedAt": "2026-12-16T05:31:34.050Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1504,6 +1504,26 @@
           "path": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.java",
           "sha": "4c83412e495630566441ca6bc09f9b199b498c01",
           "lastSyncedAt": "2026-12-16T05:01:30.761Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3116",
+      "title": "Kth Smallest Amount With Single Denomination Combination",
+      "slug": "kth-smallest-amount-with-single-denomination-combination",
+      "problemName": "3116-kth-smallest-amount-with-single-denomination-combination",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/",
+      "folderPath": "3116-kth-smallest-amount-with-single-denomination-combination/",
+      "readmePath": "3116-kth-smallest-amount-with-single-denomination-combination/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3116-kth-smallest-amount-with-single-denomination-combination.js",
+          "path": "3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.js",
+          "sha": "80222a65100d59564b6c59dcc50d93b7caab069a",
+          "lastSyncedAt": "2026-12-16T05:31:34.050Z"
         }
       ]
     },
