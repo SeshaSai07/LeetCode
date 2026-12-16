@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T05:23:43.450Z",
+  "updatedAt": "2026-12-16T05:27:02.498Z",
   "problems": [
     {
       "frontendId": "88",
@@ -344,6 +344,26 @@
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "4fed54ceb83409e2a9e3aa8c20c1fb2e1b7e21fe",
           "lastSyncedAt": "2026-12-16T04:54:39.086Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1331",
+      "title": "Rank Transform of an Array",
+      "slug": "rank-transform-of-an-array",
+      "problemName": "1331-rank-transform-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rank-transform-of-an-array/",
+      "folderPath": "1331-rank-transform-of-an-array/",
+      "readmePath": "1331-rank-transform-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1331-rank-transform-of-an-array.js",
+          "path": "1331-rank-transform-of-an-array/1331-rank-transform-of-an-array.js",
+          "sha": "3c6a00a5d8342e6962b074ca527497b32ac8d180",
+          "lastSyncedAt": "2026-12-16T05:27:02.498Z"
         }
       ]
     },
