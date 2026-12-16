@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T04:56:38.957Z",
+  "updatedAt": "2026-12-16T04:56:49.027Z",
   "problems": [
     {
       "frontendId": "125",
@@ -24,6 +24,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.js",
           "sha": "69ca31ff500283dbd18a653ea1f98485715bb171",
           "lastSyncedAt": "2026-12-16T04:56:38.957Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0344-reverse-string.js",
+          "path": "0344-reverse-string/0344-reverse-string.js",
+          "sha": "a17ba24b924778299b68c292e19e417bd5356362",
+          "lastSyncedAt": "2026-12-16T04:56:49.027Z"
         }
       ]
     },
