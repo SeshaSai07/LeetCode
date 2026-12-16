@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:22:58.906Z",
+  "updatedAt": "2026-12-16T05:25:43.267Z",
   "problems": [
     {
       "frontendId": "20",
@@ -924,6 +924,26 @@
           "path": "2914-minimum-number-of-changes-to-make-binary-string-beautiful/2914-minimum-number-of-changes-to-make-binary-string-beautiful.java",
           "sha": "2728adb3db861d5182edb98f052f8864515f19e8",
           "lastSyncedAt": "2026-12-16T05:00:11.544Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3014",
+      "title": "Minimum Number of Pushes to Type Word I",
+      "slug": "minimum-number-of-pushes-to-type-word-i",
+      "problemName": "3014-minimum-number-of-pushes-to-type-word-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/",
+      "folderPath": "3014-minimum-number-of-pushes-to-type-word-i/",
+      "readmePath": "3014-minimum-number-of-pushes-to-type-word-i/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3014-minimum-number-of-pushes-to-type-word-i.js",
+          "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.js",
+          "sha": "4eae97ecdd203d7d95aef87e088d1c7c65efb285",
+          "lastSyncedAt": "2026-12-16T05:25:43.267Z"
         }
       ]
     },
