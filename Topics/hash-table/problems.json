@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:15:16.865Z",
+  "updatedAt": "2026-12-16T05:15:54.030Z",
   "problems": [
     {
       "frontendId": "242",
@@ -84,6 +84,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.js",
           "sha": "717c0a88304acb054bb4088a7da1dfddb47f7eaa",
           "lastSyncedAt": "2026-12-16T05:11:30.442Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0451-sort-characters-by-frequency.js",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.js",
+          "sha": "749cfd4ed33c55d881ddd2d5512c0250d61031ee",
+          "lastSyncedAt": "2026-12-16T05:15:54.030Z"
         }
       ]
     },
