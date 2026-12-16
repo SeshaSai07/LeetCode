@@ -5,8 +5,28 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-16T04:55:38.673Z",
+  "updatedAt": "2026-12-16T04:59:06.441Z",
   "problems": [
+    {
+      "frontendId": "1352",
+      "title": "Product of the Last K Numbers",
+      "slug": "product-of-the-last-k-numbers",
+      "problemName": "1352-product-of-the-last-k-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-the-last-k-numbers/",
+      "folderPath": "1352-product-of-the-last-k-numbers/",
+      "readmePath": "1352-product-of-the-last-k-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1352-product-of-the-last-k-numbers.java",
+          "path": "1352-product-of-the-last-k-numbers/1352-product-of-the-last-k-numbers.java",
+          "sha": "557474785fa4eb8e582895f16a677779e793b13c",
+          "lastSyncedAt": "2026-12-16T04:59:06.441Z"
+        }
+      ]
+    },
     {
       "frontendId": "1357",
       "title": "Apply Discount Every n Orders",
