@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T05:08:39.039Z",
+  "updatedAt": "2026-12-16T05:08:47.305Z",
   "problems": [
+    {
+      "frontendId": "619",
+      "title": "Biggest Single Number",
+      "slug": "biggest-single-number",
+      "problemName": "0619-biggest-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/biggest-single-number/",
+      "folderPath": "0619-biggest-single-number/",
+      "readmePath": "0619-biggest-single-number/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0619-biggest-single-number.sql",
+          "path": "0619-biggest-single-number/0619-biggest-single-number.sql",
+          "sha": "bdb416550f9c58b19b56449ab725bdea14a6dd8b",
+          "lastSyncedAt": "2026-12-16T05:08:47.305Z"
+        }
+      ]
+    },
     {
       "frontendId": "620",
       "title": "Not Boring Movies",
