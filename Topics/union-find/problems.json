@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-16T04:55:52.795Z",
+  "updatedAt": "2026-12-16T05:02:13.076Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -24,6 +24,26 @@
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "4fed54ceb83409e2a9e3aa8c20c1fb2e1b7e21fe",
           "lastSyncedAt": "2026-12-16T04:54:39.086Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1267",
+      "title": "Count Servers that Communicate",
+      "slug": "count-servers-that-communicate",
+      "problemName": "1267-count-servers-that-communicate",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-servers-that-communicate/",
+      "folderPath": "1267-count-servers-that-communicate/",
+      "readmePath": "1267-count-servers-that-communicate/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1267-count-servers-that-communicate.java",
+          "path": "1267-count-servers-that-communicate/1267-count-servers-that-communicate.java",
+          "sha": "0c1cbdb1bb8a73c38c79a56eff2e083735a2352b",
+          "lastSyncedAt": "2026-12-16T05:02:13.076Z"
         }
       ]
     },
