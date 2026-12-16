@@ -5,8 +5,28 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T05:11:16.007Z",
+  "updatedAt": "2026-12-16T05:13:37.630Z",
   "problems": [
+    {
+      "frontendId": "22",
+      "title": "Generate Parentheses",
+      "slug": "generate-parentheses",
+      "problemName": "0022-generate-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
+      "folderPath": "0022-generate-parentheses/",
+      "readmePath": "0022-generate-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0022-generate-parentheses.js",
+          "path": "0022-generate-parentheses/0022-generate-parentheses.js",
+          "sha": "003cc7860eb5030a8aa1b723ea4905d0aacce7be",
+          "lastSyncedAt": "2026-12-16T05:13:37.630Z"
+        }
+      ]
+    },
     {
       "frontendId": "301",
       "title": "Remove Invalid Parentheses",
