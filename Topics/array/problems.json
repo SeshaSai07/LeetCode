@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:27:15.744Z",
+  "updatedAt": "2026-12-16T05:27:33.554Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1804,6 +1804,26 @@
           "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.js",
           "sha": "8343b4deb063ae6d2f6a5e80740d6889e1a71a23",
           "lastSyncedAt": "2026-12-16T05:04:31.575Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3876",
+      "title": "Construct Uniform Parity Array II",
+      "slug": "construct-uniform-parity-array-ii",
+      "problemName": "3876-construct-uniform-parity-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-uniform-parity-array-ii/",
+      "folderPath": "3876-construct-uniform-parity-array-ii/",
+      "readmePath": "3876-construct-uniform-parity-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3876-construct-uniform-parity-array-ii.js",
+          "path": "3876-construct-uniform-parity-array-ii/3876-construct-uniform-parity-array-ii.js",
+          "sha": "6bcd27b6032b8c42c5a43685615110ce20e3db1f",
+          "lastSyncedAt": "2026-12-16T05:27:33.554Z"
         }
       ]
     },
