@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T05:26:04.777Z",
+  "updatedAt": "2026-12-16T05:29:27.238Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.js",
           "sha": "dfd71637a53e6b118e665142147ff974d0601755",
           "lastSyncedAt": "2026-12-16T05:24:24.316Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "486",
+      "title": "Predict the Winner",
+      "slug": "predict-the-winner",
+      "problemName": "0486-predict-the-winner",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/predict-the-winner/",
+      "folderPath": "0486-predict-the-winner/",
+      "readmePath": "0486-predict-the-winner/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0486-predict-the-winner.java",
+          "path": "0486-predict-the-winner/0486-predict-the-winner.java",
+          "sha": "78d6ddb8ee54bacafc737bbe791f67a92c6d9bb9",
+          "lastSyncedAt": "2026-12-16T05:29:27.238Z"
         }
       ]
     },
