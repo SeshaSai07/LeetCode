@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:07:52.620Z",
+  "updatedAt": "2026-12-16T05:18:07.668Z",
   "problems": [
     {
       "frontendId": "189",
@@ -24,6 +24,26 @@
           "path": "0189-rotate-array/0189-rotate-array.js",
           "sha": "3d391480e9b0dd5710b7c183e31ebc3f2c116f8b",
           "lastSyncedAt": "2026-12-16T04:57:37.889Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "0231-power-of-two/",
+      "readmePath": "0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0231-power-of-two.js",
+          "path": "0231-power-of-two/0231-power-of-two.js",
+          "sha": "7f08703fd8e167084accf0dcfb557bc5d92d31a5",
+          "lastSyncedAt": "2026-12-16T05:18:07.668Z"
         }
       ]
     },
