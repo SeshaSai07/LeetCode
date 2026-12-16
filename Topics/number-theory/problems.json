@@ -5,8 +5,28 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-16T05:36:49.629Z",
+  "updatedAt": "2026-12-16T05:39:30.307Z",
   "problems": [
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "0204-count-primes/",
+      "readmePath": "0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0204-count-primes.js",
+          "path": "0204-count-primes/0204-count-primes.js",
+          "sha": "75064ea18700f5cd44e80d33b71ec34de105a222",
+          "lastSyncedAt": "2026-12-16T05:39:30.307Z"
+        }
+      ]
+    },
     {
       "frontendId": "1201",
       "title": "Ugly Number III",
