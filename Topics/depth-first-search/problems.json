@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-16T05:24:02.507Z",
+  "updatedAt": "2026-12-16T05:37:14.510Z",
   "problems": [
     {
       "frontendId": "101",
@@ -164,6 +164,26 @@
           "path": "2265-count-nodes-equal-to-average-of-subtree/2265-count-nodes-equal-to-average-of-subtree.js",
           "sha": "11e3288ef32a8d0f3dae258b4e68ec83fe305f22",
           "lastSyncedAt": "2026-12-16T05:23:30.547Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3310",
+      "title": "Remove Methods From Project",
+      "slug": "remove-methods-from-project",
+      "problemName": "3310-remove-methods-from-project",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-methods-from-project/",
+      "folderPath": "3310-remove-methods-from-project/",
+      "readmePath": "3310-remove-methods-from-project/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3310-remove-methods-from-project.js",
+          "path": "3310-remove-methods-from-project/3310-remove-methods-from-project.js",
+          "sha": "8ce01b6d2c018625a79d78c9412e2225c767e176",
+          "lastSyncedAt": "2026-12-16T05:37:14.510Z"
         }
       ]
     },
