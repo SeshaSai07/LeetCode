@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:04:01.000Z",
+  "updatedAt": "2026-12-16T05:04:31.575Z",
   "problems": [
     {
       "frontendId": "26",
@@ -724,6 +724,26 @@
           "path": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
           "sha": "c8c81586b7ffe35b5d4dc3f44f56058f3c6bad52",
           "lastSyncedAt": "2026-12-16T04:51:34.747Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3841",
+      "title": "Palindromic Path Queries in a Tree",
+      "slug": "palindromic-path-queries-in-a-tree",
+      "problemName": "3841-palindromic-path-queries-in-a-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/palindromic-path-queries-in-a-tree/",
+      "folderPath": "3841-palindromic-path-queries-in-a-tree/",
+      "readmePath": "3841-palindromic-path-queries-in-a-tree/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3841-palindromic-path-queries-in-a-tree.js",
+          "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.js",
+          "sha": "8343b4deb063ae6d2f6a5e80740d6889e1a71a23",
+          "lastSyncedAt": "2026-12-16T05:04:31.575Z"
         }
       ]
     },
