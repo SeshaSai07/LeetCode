@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-16T05:24:16.033Z",
+  "updatedAt": "2026-12-16T05:29:06.938Z",
   "problems": [
     {
       "frontendId": "33",
@@ -24,6 +24,26 @@
           "path": "0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.js",
           "sha": "81d0068832f127ff7d6c4b5defac0789fc3ef117",
           "lastSyncedAt": "2026-12-16T05:17:04.575Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.js",
+          "path": "0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.js",
+          "sha": "04e03dfbb0a4a5f4c66ca46cbcdbbdccd9f77026",
+          "lastSyncedAt": "2026-12-16T05:29:06.938Z"
         }
       ]
     },
