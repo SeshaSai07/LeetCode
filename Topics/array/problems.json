@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:23:43.450Z",
+  "updatedAt": "2026-12-16T05:24:16.033Z",
   "problems": [
     {
       "frontendId": "26",
@@ -344,6 +344,26 @@
           "path": "0674-longest-continuous-increasing-subsequence/0674-longest-continuous-increasing-subsequence.js",
           "sha": "338bf54ba2cb676b14a133ce4969d0d71154d9ec",
           "lastSyncedAt": "2026-12-16T05:12:37.042Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0704-binary-search.js",
+          "path": "0704-binary-search/0704-binary-search.js",
+          "sha": "c041e79629bc7e644af70ee2b5d42c3176a372a2",
+          "lastSyncedAt": "2026-12-16T05:24:16.033Z"
         }
       ]
     },
