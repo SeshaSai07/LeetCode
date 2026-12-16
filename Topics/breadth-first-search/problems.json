@@ -5,8 +5,28 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-16T04:54:19.437Z",
+  "updatedAt": "2026-12-16T04:54:39.086Z",
   "problems": [
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "1202-smallest-string-with-swaps/",
+      "readmePath": "1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1202-smallest-string-with-swaps.java",
+          "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
+          "sha": "4fed54ceb83409e2a9e3aa8c20c1fb2e1b7e21fe",
+          "lastSyncedAt": "2026-12-16T04:54:39.086Z"
+        }
+      ]
+    },
     {
       "frontendId": "1203",
       "title": "Sort Items by Groups Respecting Dependencies",
