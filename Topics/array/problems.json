@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:17:35.411Z",
+  "updatedAt": "2026-12-16T05:18:30.500Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1104,6 +1104,26 @@
           "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "sha": "7c8a281ec3d72fd6b5a79fcf302e1d10fc50678a",
           "lastSyncedAt": "2026-12-16T05:03:13.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3550",
+      "title": "Smallest Index With Digit Sum Equal to Index",
+      "slug": "smallest-index-with-digit-sum-equal-to-index",
+      "problemName": "3550-smallest-index-with-digit-sum-equal-to-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/",
+      "folderPath": "3550-smallest-index-with-digit-sum-equal-to-index/",
+      "readmePath": "3550-smallest-index-with-digit-sum-equal-to-index/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3550-smallest-index-with-digit-sum-equal-to-index.js",
+          "path": "3550-smallest-index-with-digit-sum-equal-to-index/3550-smallest-index-with-digit-sum-equal-to-index.js",
+          "sha": "ee9d509b8784049a5d32d07d2b066f99abd63c4f",
+          "lastSyncedAt": "2026-12-16T05:18:30.500Z"
         }
       ]
     },
