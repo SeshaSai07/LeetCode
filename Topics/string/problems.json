@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:29:19.243Z",
+  "updatedAt": "2026-12-16T05:29:55.500Z",
   "problems": [
     {
       "frontendId": "20",
@@ -1104,6 +1104,26 @@
           "path": "3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java",
           "sha": "4d4be7df85d61a943c55239e29a8bfe596d8f0af",
           "lastSyncedAt": "2026-12-16T04:53:58.363Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3720",
+      "title": "Lexicographically Smallest Permutation Greater Than Target",
+      "slug": "lexicographically-smallest-permutation-greater-than-target",
+      "problemName": "3720-lexicographically-smallest-permutation-greater-than-target",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/",
+      "folderPath": "3720-lexicographically-smallest-permutation-greater-than-target/",
+      "readmePath": "3720-lexicographically-smallest-permutation-greater-than-target/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3720-lexicographically-smallest-permutation-greater-than-target.js",
+          "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.js",
+          "sha": "b01ff2bf79dfdd8f44fdd6037b019d264c548723",
+          "lastSyncedAt": "2026-12-16T05:29:55.500Z"
         }
       ]
     },
