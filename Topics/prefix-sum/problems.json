@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-16T05:35:37.924Z",
+  "updatedAt": "2026-12-16T05:40:03.802Z",
   "problems": [
     {
       "frontendId": "1140",
@@ -144,6 +144,26 @@
           "path": "1872-stone-game-viii/1872-stone-game-viii.js",
           "sha": "2134fa70658e8bcf1810b394f615338839dc2cb3",
           "lastSyncedAt": "2026-12-16T05:30:33.902Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1930",
+      "title": "Unique Length-3 Palindromic Subsequences",
+      "slug": "unique-length-3-palindromic-subsequences",
+      "problemName": "1930-unique-length-3-palindromic-subsequences",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-length-3-palindromic-subsequences/",
+      "folderPath": "1930-unique-length-3-palindromic-subsequences/",
+      "readmePath": "1930-unique-length-3-palindromic-subsequences/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1930-unique-length-3-palindromic-subsequences.js",
+          "path": "1930-unique-length-3-palindromic-subsequences/1930-unique-length-3-palindromic-subsequences.js",
+          "sha": "9be34baf861f7cf2c5d62ee9037daf97de1d8391",
+          "lastSyncedAt": "2026-12-16T05:40:03.802Z"
         }
       ]
     },
