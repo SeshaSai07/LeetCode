@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:14:20.937Z",
+  "updatedAt": "2026-12-16T05:14:56.268Z",
   "problems": [
     {
       "frontendId": "26",
@@ -364,6 +364,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
           "sha": "94da526a59207dc9c3364767315dc395d10357cf",
           "lastSyncedAt": "2026-12-16T05:02:59.824Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1436",
+      "title": "Destination City",
+      "slug": "destination-city",
+      "problemName": "1436-destination-city",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/destination-city/",
+      "folderPath": "1436-destination-city/",
+      "readmePath": "1436-destination-city/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1436-destination-city.js",
+          "path": "1436-destination-city/1436-destination-city.js",
+          "sha": "adf2097716ae6d66ef82fe5d9d23b8b0535714ed",
+          "lastSyncedAt": "2026-12-16T05:14:56.268Z"
         }
       ]
     },
