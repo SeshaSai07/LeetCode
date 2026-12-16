@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:18:30.500Z",
+  "updatedAt": "2026-12-16T05:18:38.422Z",
   "problems": [
     {
       "frontendId": "189",
@@ -84,6 +84,26 @@
           "path": "0367-valid-perfect-square/0367-valid-perfect-square.js",
           "sha": "b2d5eb2ec0246accf5ac7904ff183a5bda4b99d3",
           "lastSyncedAt": "2026-12-16T05:18:21.491Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0412-fizz-buzz.js",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.js",
+          "sha": "c98b423419a9467101494135787c1b578a57b61d",
+          "lastSyncedAt": "2026-12-16T05:18:38.422Z"
         }
       ]
     },
