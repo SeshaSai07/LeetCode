@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:41:17.511Z",
+  "updatedAt": "2026-12-16T05:41:29.215Z",
   "problems": [
     {
       "frontendId": "12",
@@ -724,6 +724,26 @@
           "path": "2085-count-common-words-with-one-occurrence/2085-count-common-words-with-one-occurrence.js",
           "sha": "11f1cd032f750644c674c735054025b640157167",
           "lastSyncedAt": "2026-12-16T05:14:20.937Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2154",
+      "title": "Keep Multiplying Found Values by Two",
+      "slug": "keep-multiplying-found-values-by-two",
+      "problemName": "2154-keep-multiplying-found-values-by-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/keep-multiplying-found-values-by-two/",
+      "folderPath": "2154-keep-multiplying-found-values-by-two/",
+      "readmePath": "2154-keep-multiplying-found-values-by-two/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2154-keep-multiplying-found-values-by-two.js",
+          "path": "2154-keep-multiplying-found-values-by-two/2154-keep-multiplying-found-values-by-two.js",
+          "sha": "f76a199a94c852e391561410921f462832d3ea4d",
+          "lastSyncedAt": "2026-12-16T05:41:29.215Z"
         }
       ]
     },
