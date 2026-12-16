@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:41:57.753Z",
+  "updatedAt": "2026-12-16T05:42:17.420Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1624,6 +1624,26 @@
           "path": "2418-sort-the-people/2418-sort-the-people.js",
           "sha": "9942775e5705809fc6da11437b338083600cb192",
           "lastSyncedAt": "2026-12-16T05:11:43.055Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2463",
+      "title": "Minimum Total Distance Traveled",
+      "slug": "minimum-total-distance-traveled",
+      "problemName": "2463-minimum-total-distance-traveled",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-total-distance-traveled/",
+      "folderPath": "2463-minimum-total-distance-traveled/",
+      "readmePath": "2463-minimum-total-distance-traveled/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2463-minimum-total-distance-traveled.js",
+          "path": "2463-minimum-total-distance-traveled/2463-minimum-total-distance-traveled.js",
+          "sha": "2d105d90381bf8082f814d734fba1dca9dedf831",
+          "lastSyncedAt": "2026-12-16T05:42:17.420Z"
         }
       ]
     },
