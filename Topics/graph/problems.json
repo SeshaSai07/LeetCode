@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-16T04:55:52.795Z",
+  "updatedAt": "2026-12-16T05:04:14.661Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -64,6 +64,26 @@
           "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
           "sha": "ae5068cc8dc28222d52e64300633e7d0e982c725",
           "lastSyncedAt": "2026-12-16T04:53:35.795Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3970",
+      "title": "Shortest Path With At Most K Consecutive Identical Characters",
+      "slug": "shortest-path-with-at-most-k-consecutive-identical-characters",
+      "problemName": "3970-shortest-path-with-at-most-k-consecutive-identical-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/",
+      "folderPath": "3970-shortest-path-with-at-most-k-consecutive-identical-characters/",
+      "readmePath": "3970-shortest-path-with-at-most-k-consecutive-identical-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3970-shortest-path-with-at-most-k-consecutive-identical-characters.java",
+          "path": "3970-shortest-path-with-at-most-k-consecutive-identical-characters/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java",
+          "sha": "8964253295c97f87b18bbaa7e98db166dc6afb9d",
+          "lastSyncedAt": "2026-12-16T05:04:14.661Z"
         }
       ]
     }
