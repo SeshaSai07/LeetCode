@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-16T05:31:34.050Z",
+  "updatedAt": "2026-12-16T05:32:16.290Z",
   "problems": [
     {
       "frontendId": "136",
@@ -104,6 +104,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.js",
           "sha": "cde6aab512005342c942f341036fb0a428dae9bc",
           "lastSyncedAt": "2026-12-16T05:13:09.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1386",
+      "title": "Cinema Seat Allocation",
+      "slug": "cinema-seat-allocation",
+      "problemName": "1386-cinema-seat-allocation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/cinema-seat-allocation/",
+      "folderPath": "1386-cinema-seat-allocation/",
+      "readmePath": "1386-cinema-seat-allocation/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1386-cinema-seat-allocation.js",
+          "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.js",
+          "sha": "96743b49f3a97f124015f42487dca3d0e44dd3cb",
+          "lastSyncedAt": "2026-12-16T05:32:16.290Z"
         }
       ]
     },
