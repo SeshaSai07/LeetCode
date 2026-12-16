@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:00:38.520Z",
+  "updatedAt": "2026-12-16T05:00:51.878Z",
   "problems": [
     {
       "frontendId": "26",
@@ -384,6 +384,26 @@
           "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.java",
           "sha": "a7df7a3225a7966e1dacf2f47700fbe4bad9a517",
           "lastSyncedAt": "2026-12-16T04:59:29.396Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3364",
+      "title": "Minimum Positive Sum Subarray ",
+      "slug": "minimum-positive-sum-subarray",
+      "problemName": "3364-minimum-positive-sum-subarray",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-positive-sum-subarray/",
+      "folderPath": "3364-minimum-positive-sum-subarray/",
+      "readmePath": "3364-minimum-positive-sum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3364-minimum-positive-sum-subarray.java",
+          "path": "3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.java",
+          "sha": "ba781cf7b5ded7056555081ac3870145dafea734",
+          "lastSyncedAt": "2026-12-16T05:00:51.878Z"
         }
       ]
     },
