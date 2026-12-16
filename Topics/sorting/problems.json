@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T05:10:40.664Z",
+  "updatedAt": "2026-12-16T05:11:43.055Z",
   "problems": [
     {
       "frontendId": "179",
@@ -204,6 +204,26 @@
           "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.js",
           "sha": "b89ddbd55d776bd4c8d36266169183ce08f634fb",
           "lastSyncedAt": "2026-12-16T05:09:09.726Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "2418-sort-the-people/",
+      "readmePath": "2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2418-sort-the-people.js",
+          "path": "2418-sort-the-people/2418-sort-the-people.js",
+          "sha": "9942775e5705809fc6da11437b338083600cb192",
+          "lastSyncedAt": "2026-12-16T05:11:43.055Z"
         }
       ]
     },
