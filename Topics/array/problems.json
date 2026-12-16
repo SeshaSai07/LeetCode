@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:27:59.670Z",
+  "updatedAt": "2026-12-16T05:28:28.550Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1044,6 +1044,26 @@
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
           "sha": "4b3996a7ab755e87666193674001ecc6bfda3710",
           "lastSyncedAt": "2026-12-16T05:06:34.885Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2091",
+      "title": "Removing Minimum and Maximum From Array",
+      "slug": "removing-minimum-and-maximum-from-array",
+      "problemName": "2091-removing-minimum-and-maximum-from-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/removing-minimum-and-maximum-from-array/",
+      "folderPath": "2091-removing-minimum-and-maximum-from-array/",
+      "readmePath": "2091-removing-minimum-and-maximum-from-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2091-removing-minimum-and-maximum-from-array.js",
+          "path": "2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.js",
+          "sha": "270e02a8539535f0f7169b49c42cf915bd700c69",
+          "lastSyncedAt": "2026-12-16T05:28:28.550Z"
         }
       ]
     },
