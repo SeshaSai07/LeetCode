@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:26:35.188Z",
+  "updatedAt": "2026-12-16T05:26:44.100Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1724,6 +1724,26 @@
           "path": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
           "sha": "c8c81586b7ffe35b5d4dc3f44f56058f3c6bad52",
           "lastSyncedAt": "2026-12-16T04:51:34.747Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3740",
+      "title": "Minimum Distance Between Three Equal Elements I",
+      "slug": "minimum-distance-between-three-equal-elements-i",
+      "problemName": "3740-minimum-distance-between-three-equal-elements-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/",
+      "folderPath": "3740-minimum-distance-between-three-equal-elements-i/",
+      "readmePath": "3740-minimum-distance-between-three-equal-elements-i/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3740-minimum-distance-between-three-equal-elements-i.js",
+          "path": "3740-minimum-distance-between-three-equal-elements-i/3740-minimum-distance-between-three-equal-elements-i.js",
+          "sha": "374a565ae6d5a8124fbd4825d67766bfe1b3c71b",
+          "lastSyncedAt": "2026-12-16T05:26:44.100Z"
         }
       ]
     },
