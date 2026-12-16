@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T05:06:46.875Z",
+  "updatedAt": "2026-12-16T05:12:53.108Z",
   "problems": [
+    {
+      "frontendId": "678",
+      "title": "Valid Parenthesis String",
+      "slug": "valid-parenthesis-string",
+      "problemName": "0678-valid-parenthesis-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+      "folderPath": "0678-valid-parenthesis-string/",
+      "readmePath": "0678-valid-parenthesis-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0678-valid-parenthesis-string.js",
+          "path": "0678-valid-parenthesis-string/0678-valid-parenthesis-string.js",
+          "sha": "ec3e8adedfd737d3a0a3c461383658a5d1e9f129",
+          "lastSyncedAt": "2026-12-16T05:12:53.108Z"
+        }
+      ]
+    },
     {
       "frontendId": "1524",
       "title": "Number of Sub-arrays With Odd Sum",
