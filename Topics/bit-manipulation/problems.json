@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-16T05:42:07.890Z",
+  "updatedAt": "2026-12-16T05:45:22.539Z",
   "problems": [
     {
       "frontendId": "29",
@@ -144,6 +144,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.js",
           "sha": "cde6aab512005342c942f341036fb0a428dae9bc",
           "lastSyncedAt": "2026-12-16T05:13:09.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1009",
+      "title": "Complement of Base 10 Integer",
+      "slug": "complement-of-base-10-integer",
+      "problemName": "1009-complement-of-base-10-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/complement-of-base-10-integer/",
+      "folderPath": "1009-complement-of-base-10-integer/",
+      "readmePath": "1009-complement-of-base-10-integer/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1009-complement-of-base-10-integer.js",
+          "path": "1009-complement-of-base-10-integer/1009-complement-of-base-10-integer.js",
+          "sha": "b3dcd3e7aa48c6a07c8680e1a8dac1eb39d59412",
+          "lastSyncedAt": "2026-12-16T05:45:22.539Z"
         }
       ]
     },
