@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T05:10:06.569Z",
+  "updatedAt": "2026-12-16T05:10:13.028Z",
   "problems": [
+    {
+      "frontendId": "595",
+      "title": "Big Countries",
+      "slug": "big-countries",
+      "problemName": "0595-big-countries",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/big-countries/",
+      "folderPath": "0595-big-countries/",
+      "readmePath": "0595-big-countries/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0595-big-countries.sql",
+          "path": "0595-big-countries/0595-big-countries.sql",
+          "sha": "63aa3e41286e598cd5b098493b5048f2a8817c9a",
+          "lastSyncedAt": "2026-12-16T05:10:13.028Z"
+        }
+      ]
+    },
     {
       "frontendId": "596",
       "title": "Classes With at Least 5 Students",
