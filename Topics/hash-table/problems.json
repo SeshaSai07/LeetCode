@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:17:47.711Z",
+  "updatedAt": "2026-12-16T05:19:02.965Z",
   "problems": [
     {
       "frontendId": "242",
@@ -344,6 +344,26 @@
           "path": "1436-destination-city/1436-destination-city.js",
           "sha": "adf2097716ae6d66ef82fe5d9d23b8b0535714ed",
           "lastSyncedAt": "2026-12-16T05:14:56.268Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1658",
+      "title": "Minimum Operations to Reduce X to Zero",
+      "slug": "minimum-operations-to-reduce-x-to-zero",
+      "problemName": "1658-minimum-operations-to-reduce-x-to-zero",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/",
+      "folderPath": "1658-minimum-operations-to-reduce-x-to-zero/",
+      "readmePath": "1658-minimum-operations-to-reduce-x-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1658-minimum-operations-to-reduce-x-to-zero.js",
+          "path": "1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.js",
+          "sha": "a284988882994042cf310797364ec7ad902f9965",
+          "lastSyncedAt": "2026-12-16T05:19:02.965Z"
         }
       ]
     },
