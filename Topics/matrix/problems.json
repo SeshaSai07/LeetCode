@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-16T05:25:30.668Z",
+  "updatedAt": "2026-12-16T05:27:59.670Z",
   "problems": [
     {
       "frontendId": "835",
@@ -144,6 +144,26 @@
           "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.js",
           "sha": "51467711eec55fbd35ef418c855b87f5367703e5",
           "lastSyncedAt": "2026-12-16T05:15:38.979Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3568",
+      "title": "Minimum Moves to Clean the Classroom",
+      "slug": "minimum-moves-to-clean-the-classroom",
+      "problemName": "3568-minimum-moves-to-clean-the-classroom",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/",
+      "folderPath": "3568-minimum-moves-to-clean-the-classroom/",
+      "readmePath": "3568-minimum-moves-to-clean-the-classroom/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3568-minimum-moves-to-clean-the-classroom.js",
+          "path": "3568-minimum-moves-to-clean-the-classroom/3568-minimum-moves-to-clean-the-classroom.js",
+          "sha": "9e8a2d01bb0e8e221b3d73260322e11f06d0eb12",
+          "lastSyncedAt": "2026-12-16T05:27:59.670Z"
         }
       ]
     },
