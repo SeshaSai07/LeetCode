@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:31:34.050Z",
+  "updatedAt": "2026-12-16T05:32:53.031Z",
   "problems": [
     {
       "frontendId": "189",
@@ -264,6 +264,26 @@
           "path": "1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.java",
           "sha": "dd96c862cd87d8e92b105b4a3cc5f4c4a4f5258d",
           "lastSyncedAt": "2026-12-16T05:00:38.520Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1563",
+      "title": "Stone Game V",
+      "slug": "stone-game-v",
+      "problemName": "1563-stone-game-v",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-v/",
+      "folderPath": "1563-stone-game-v/",
+      "readmePath": "1563-stone-game-v/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1563-stone-game-v.js",
+          "path": "1563-stone-game-v/1563-stone-game-v.js",
+          "sha": "021ee7275e94fa68b9eab56b104639ecd237913d",
+          "lastSyncedAt": "2026-12-16T05:32:53.031Z"
         }
       ]
     },
