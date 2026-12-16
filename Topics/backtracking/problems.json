@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T05:17:47.711Z",
+  "updatedAt": "2026-12-16T05:36:32.417Z",
   "problems": [
     {
       "frontendId": "22",
@@ -64,6 +64,26 @@
           "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.js",
           "sha": "cd478c689c155e226b4bbac80ac6a64db723e921",
           "lastSyncedAt": "2026-12-16T05:17:47.711Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3348",
+      "title": "Smallest Divisible Digit Product II",
+      "slug": "smallest-divisible-digit-product-ii",
+      "problemName": "3348-smallest-divisible-digit-product-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-divisible-digit-product-ii/",
+      "folderPath": "3348-smallest-divisible-digit-product-ii/",
+      "readmePath": "3348-smallest-divisible-digit-product-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3348-smallest-divisible-digit-product-ii.js",
+          "path": "3348-smallest-divisible-digit-product-ii/3348-smallest-divisible-digit-product-ii.js",
+          "sha": "6d41db6980ba3f5fca1f455ae485800f9843acbd",
+          "lastSyncedAt": "2026-12-16T05:36:32.417Z"
         }
       ]
     }
