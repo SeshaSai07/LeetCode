@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:25:11.049Z",
+  "updatedAt": "2026-12-16T05:26:13.682Z",
   "problems": [
     {
       "frontendId": "169",
@@ -364,6 +364,26 @@
           "path": "1096-brace-expansion-ii/1096-brace-expansion-ii.js",
           "sha": "cd478c689c155e226b4bbac80ac6a64db723e921",
           "lastSyncedAt": "2026-12-16T05:17:47.711Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1189",
+      "title": "Maximum Number of Balloons",
+      "slug": "maximum-number-of-balloons",
+      "problemName": "1189-maximum-number-of-balloons",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-balloons/",
+      "folderPath": "1189-maximum-number-of-balloons/",
+      "readmePath": "1189-maximum-number-of-balloons/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1189-maximum-number-of-balloons.js",
+          "path": "1189-maximum-number-of-balloons/1189-maximum-number-of-balloons.js",
+          "sha": "e1bf08dcb50cdc0e55cf8069e7f024fe9c59d2cd",
+          "lastSyncedAt": "2026-12-16T05:26:13.682Z"
         }
       ]
     },
