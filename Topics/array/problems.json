@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:35:23.907Z",
+  "updatedAt": "2026-12-16T05:35:37.924Z",
   "problems": [
     {
       "frontendId": "26",
@@ -584,6 +584,26 @@
           "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.js",
           "sha": "d201732af05bc3a2927d0faadf5a67f9e39253eb",
           "lastSyncedAt": "2026-12-16T05:22:46.608Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1140",
+      "title": "Stone Game II",
+      "slug": "stone-game-ii",
+      "problemName": "1140-stone-game-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-ii/",
+      "folderPath": "1140-stone-game-ii/",
+      "readmePath": "1140-stone-game-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1140-stone-game-ii.js",
+          "path": "1140-stone-game-ii/1140-stone-game-ii.js",
+          "sha": "6fe9be7bf981490f24cba9372a3fdc36e5fb909e",
+          "lastSyncedAt": "2026-12-16T05:35:37.924Z"
         }
       ]
     },
