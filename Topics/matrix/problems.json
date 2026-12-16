@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-16T05:02:13.076Z",
+  "updatedAt": "2026-12-16T05:04:01.000Z",
   "problems": [
     {
       "frontendId": "1267",
@@ -64,6 +64,26 @@
           "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "e075d23b960e556e0639dc858adaec1ee427aee7",
           "lastSyncedAt": "2026-12-16T04:52:04.542Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3665",
+      "title": "Twisted Mirror Path Count",
+      "slug": "twisted-mirror-path-count",
+      "problemName": "3665-twisted-mirror-path-count",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/twisted-mirror-path-count/",
+      "folderPath": "3665-twisted-mirror-path-count/",
+      "readmePath": "3665-twisted-mirror-path-count/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3665-twisted-mirror-path-count.java",
+          "path": "3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.java",
+          "sha": "af68bac6ec01c6b31d417751631e9963d940ddd8",
+          "lastSyncedAt": "2026-12-16T05:04:01.000Z"
         }
       ]
     }
