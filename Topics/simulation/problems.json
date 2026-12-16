@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-16T05:19:49.059Z",
+  "updatedAt": "2026-12-16T05:25:30.668Z",
   "problems": [
     {
       "frontendId": "412",
@@ -24,6 +24,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.js",
           "sha": "c98b423419a9467101494135787c1b578a57b61d",
           "lastSyncedAt": "2026-12-16T05:18:38.422Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1260",
+      "title": "Shift 2D Grid",
+      "slug": "shift-2d-grid",
+      "problemName": "1260-shift-2d-grid",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shift-2d-grid/",
+      "folderPath": "1260-shift-2d-grid/",
+      "readmePath": "1260-shift-2d-grid/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1260-shift-2d-grid.js",
+          "path": "1260-shift-2d-grid/1260-shift-2d-grid.js",
+          "sha": "7cc51372d081f4c6d5d9c4212037ed13f41f5ae5",
+          "lastSyncedAt": "2026-12-16T05:25:30.668Z"
         }
       ]
     },
