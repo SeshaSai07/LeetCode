@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-16T05:27:59.670Z",
+  "updatedAt": "2026-12-16T05:31:34.050Z",
   "problems": [
     {
       "frontendId": "136",
@@ -124,6 +124,26 @@
           "path": "2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.js",
           "sha": "3ce4a7b86a5713915d667d37157842802c1286eb",
           "lastSyncedAt": "2026-12-16T05:08:25.807Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3116",
+      "title": "Kth Smallest Amount With Single Denomination Combination",
+      "slug": "kth-smallest-amount-with-single-denomination-combination",
+      "problemName": "3116-kth-smallest-amount-with-single-denomination-combination",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/",
+      "folderPath": "3116-kth-smallest-amount-with-single-denomination-combination/",
+      "readmePath": "3116-kth-smallest-amount-with-single-denomination-combination/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3116-kth-smallest-amount-with-single-denomination-combination.js",
+          "path": "3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.js",
+          "sha": "80222a65100d59564b6c59dcc50d93b7caab069a",
+          "lastSyncedAt": "2026-12-16T05:31:34.050Z"
         }
       ]
     },
