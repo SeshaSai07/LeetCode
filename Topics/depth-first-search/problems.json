@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "depth-first-search",
+    "name": "Depth-First Search",
+    "tagId": "21"
+  },
+  "updatedAt": "2026-12-16T04:51:46.688Z",
+  "problems": [
+    {
+      "frontendId": "1992",
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "problemName": "1992-find-all-groups-of-farmland",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+      "folderPath": "1992-find-all-groups-of-farmland/",
+      "readmePath": "1992-find-all-groups-of-farmland/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1992-find-all-groups-of-farmland.java",
+          "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
+          "sha": "ce0c3f116dd33c2c6eee749bab09b6fc1120af77",
+          "lastSyncedAt": "2026-12-16T04:51:46.688Z"
+        }
+      ]
+    }
+  ]
+}
