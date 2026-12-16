@@ -5,7 +5,7 @@
     "name": "Combinatorics",
     "tagId": "61056"
   },
-  "updatedAt": "2026-12-16T05:06:46.875Z",
+  "updatedAt": "2026-12-16T05:20:47.441Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -44,6 +44,26 @@
           "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
           "sha": "7b340334f4e54f2ab42bee9956ecc8077f56389b",
           "lastSyncedAt": "2026-12-16T05:06:46.875Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1621",
+      "title": "Number of Sets of K Non-Overlapping Line Segments",
+      "slug": "number-of-sets-of-k-non-overlapping-line-segments",
+      "problemName": "1621-number-of-sets-of-k-non-overlapping-line-segments",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/",
+      "folderPath": "1621-number-of-sets-of-k-non-overlapping-line-segments/",
+      "readmePath": "1621-number-of-sets-of-k-non-overlapping-line-segments/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1621-number-of-sets-of-k-non-overlapping-line-segments.js",
+          "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.js",
+          "sha": "92ed754f52c5b38dd5249f4819bad908b7aa8c56",
+          "lastSyncedAt": "2026-12-16T05:20:47.441Z"
         }
       ]
     }
