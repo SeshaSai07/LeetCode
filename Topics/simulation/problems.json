@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-16T05:34:14.515Z",
+  "updatedAt": "2026-12-16T05:40:25.588Z",
   "problems": [
     {
       "frontendId": "67",
@@ -124,6 +124,26 @@
           "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "4e5a9b14c15db09825dc761d20c4fd965594ae18",
           "lastSyncedAt": "2026-12-16T04:52:49.371Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2751",
+      "title": "Robot Collisions",
+      "slug": "robot-collisions",
+      "problemName": "2751-robot-collisions",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/robot-collisions/",
+      "folderPath": "2751-robot-collisions/",
+      "readmePath": "2751-robot-collisions/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2751-robot-collisions.js",
+          "path": "2751-robot-collisions/2751-robot-collisions.js",
+          "sha": "e567140293487aa4b1c824742db556116f77670f",
+          "lastSyncedAt": "2026-12-16T05:40:25.588Z"
         }
       ]
     },
