@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-16T05:31:34.050Z",
+  "updatedAt": "2026-12-16T05:37:27.047Z",
   "problems": [
     {
       "frontendId": "33",
@@ -24,6 +24,26 @@
           "path": "0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.js",
           "sha": "81d0068832f127ff7d6c4b5defac0789fc3ef117",
           "lastSyncedAt": "2026-12-16T05:17:04.575Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "problemName": "0035-search-insert-position",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/",
+      "folderPath": "0035-search-insert-position/",
+      "readmePath": "0035-search-insert-position/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0035-search-insert-position.js",
+          "path": "0035-search-insert-position/0035-search-insert-position.js",
+          "sha": "292b49309e23aa42cca50386d93f9e5c85c0b9ae",
+          "lastSyncedAt": "2026-12-16T05:37:27.047Z"
         }
       ]
     },
