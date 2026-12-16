@@ -5,7 +5,7 @@
     "name": "Game Theory",
     "tagId": "61073"
   },
-  "updatedAt": "2026-12-16T05:35:37.924Z",
+  "updatedAt": "2026-12-16T05:37:49.844Z",
   "problems": [
     {
       "frontendId": "486",
@@ -44,6 +44,26 @@
           "path": "1140-stone-game-ii/1140-stone-game-ii.js",
           "sha": "6fe9be7bf981490f24cba9372a3fdc36e5fb909e",
           "lastSyncedAt": "2026-12-16T05:35:37.924Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1406",
+      "title": "Stone Game III",
+      "slug": "stone-game-iii",
+      "problemName": "1406-stone-game-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-iii/",
+      "folderPath": "1406-stone-game-iii/",
+      "readmePath": "1406-stone-game-iii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1406-stone-game-iii.js",
+          "path": "1406-stone-game-iii/1406-stone-game-iii.js",
+          "sha": "838be5a87b5983e0edf4c6950da36e50ca25fb74",
+          "lastSyncedAt": "2026-12-16T05:37:49.844Z"
         }
       ]
     },
