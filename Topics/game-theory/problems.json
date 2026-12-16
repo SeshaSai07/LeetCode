@@ -5,7 +5,7 @@
     "name": "Game Theory",
     "tagId": "61073"
   },
-  "updatedAt": "2026-12-16T05:30:59.043Z",
+  "updatedAt": "2026-12-16T05:32:53.031Z",
   "problems": [
     {
       "frontendId": "486",
@@ -24,6 +24,26 @@
           "path": "0486-predict-the-winner/0486-predict-the-winner.java",
           "sha": "78d6ddb8ee54bacafc737bbe791f67a92c6d9bb9",
           "lastSyncedAt": "2026-12-16T05:29:27.238Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1563",
+      "title": "Stone Game V",
+      "slug": "stone-game-v",
+      "problemName": "1563-stone-game-v",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-v/",
+      "folderPath": "1563-stone-game-v/",
+      "readmePath": "1563-stone-game-v/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1563-stone-game-v.js",
+          "path": "1563-stone-game-v/1563-stone-game-v.js",
+          "sha": "021ee7275e94fa68b9eab56b104639ecd237913d",
+          "lastSyncedAt": "2026-12-16T05:32:53.031Z"
         }
       ]
     },
