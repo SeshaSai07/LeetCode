@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T05:14:12.041Z",
+  "updatedAt": "2026-12-16T05:19:02.965Z",
   "problems": [
     {
       "frontendId": "1343",
@@ -24,6 +24,26 @@
           "path": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.js",
           "sha": "d3a1450dacb0fae995f26c8bf0292f5771d918e4",
           "lastSyncedAt": "2026-12-16T05:14:12.041Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1658",
+      "title": "Minimum Operations to Reduce X to Zero",
+      "slug": "minimum-operations-to-reduce-x-to-zero",
+      "problemName": "1658-minimum-operations-to-reduce-x-to-zero",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/",
+      "folderPath": "1658-minimum-operations-to-reduce-x-to-zero/",
+      "readmePath": "1658-minimum-operations-to-reduce-x-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1658-minimum-operations-to-reduce-x-to-zero.js",
+          "path": "1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.js",
+          "sha": "a284988882994042cf310797364ec7ad902f9965",
+          "lastSyncedAt": "2026-12-16T05:19:02.965Z"
         }
       ]
     },
