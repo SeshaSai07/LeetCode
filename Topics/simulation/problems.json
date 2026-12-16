@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-16T05:31:53.485Z",
+  "updatedAt": "2026-12-16T05:34:14.515Z",
   "problems": [
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "0067-add-binary/",
+      "readmePath": "0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0067-add-binary.js",
+          "path": "0067-add-binary/0067-add-binary.js",
+          "sha": "971ee51e2e21634b6a55f81d475a2f77039b0f36",
+          "lastSyncedAt": "2026-12-16T05:34:14.515Z"
+        }
+      ]
+    },
     {
       "frontendId": "412",
       "title": "Fizz Buzz",
