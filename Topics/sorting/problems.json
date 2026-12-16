@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T05:06:34.885Z",
+  "updatedAt": "2026-12-16T05:07:26.805Z",
   "problems": [
     {
       "frontendId": "179",
@@ -224,6 +224,26 @@
           "path": "3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.java",
           "sha": "894ec30441fa952d61dcbfd212bca530be561f33",
           "lastSyncedAt": "2026-12-16T04:59:49.062Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3551",
+      "title": "Minimum Swaps to Sort by Digit Sum",
+      "slug": "minimum-swaps-to-sort-by-digit-sum",
+      "problemName": "3551-minimum-swaps-to-sort-by-digit-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/",
+      "folderPath": "3551-minimum-swaps-to-sort-by-digit-sum/",
+      "readmePath": "3551-minimum-swaps-to-sort-by-digit-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3551-minimum-swaps-to-sort-by-digit-sum.java",
+          "path": "3551-minimum-swaps-to-sort-by-digit-sum/3551-minimum-swaps-to-sort-by-digit-sum.java",
+          "sha": "36a526d5d6aa69bd7535fce411e44df8e2024d6c",
+          "lastSyncedAt": "2026-12-16T05:07:26.805Z"
         }
       ]
     },
