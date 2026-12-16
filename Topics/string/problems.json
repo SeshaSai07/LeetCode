@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:42:47.233Z",
+  "updatedAt": "2026-12-16T05:43:12.046Z",
   "problems": [
+    {
+      "frontendId": "6",
+      "title": "Zigzag Conversion",
+      "slug": "zigzag-conversion",
+      "problemName": "0006-zigzag-conversion",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/zigzag-conversion/",
+      "folderPath": "0006-zigzag-conversion/",
+      "readmePath": "0006-zigzag-conversion/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0006-zigzag-conversion.js",
+          "path": "0006-zigzag-conversion/0006-zigzag-conversion.js",
+          "sha": "f36e764af8e9f441ad9278fbdeb17688e8801876",
+          "lastSyncedAt": "2026-12-16T05:43:12.046Z"
+        }
+      ]
+    },
     {
       "frontendId": "8",
       "title": "String to Integer (atoi)",
