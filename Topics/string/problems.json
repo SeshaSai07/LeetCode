@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:33:57.891Z",
+  "updatedAt": "2026-12-16T05:34:14.515Z",
   "problems": [
     {
       "frontendId": "20",
@@ -64,6 +64,26 @@
           "path": "0032-longest-valid-parentheses/0032-longest-valid-parentheses.js",
           "sha": "3fd3fa3dbdc96236bfba2f28697d901fddc3e67f",
           "lastSyncedAt": "2026-12-16T05:13:25.645Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "0067-add-binary/",
+      "readmePath": "0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0067-add-binary.js",
+          "path": "0067-add-binary/0067-add-binary.js",
+          "sha": "971ee51e2e21634b6a55f81d475a2f77039b0f36",
+          "lastSyncedAt": "2026-12-16T05:34:14.515Z"
         }
       ]
     },
