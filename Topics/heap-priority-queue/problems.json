@@ -5,8 +5,28 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-16T05:09:09.726Z",
+  "updatedAt": "2026-12-16T05:15:54.030Z",
   "problems": [
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0451-sort-characters-by-frequency.js",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.js",
+          "sha": "749cfd4ed33c55d881ddd2d5512c0250d61031ee",
+          "lastSyncedAt": "2026-12-16T05:15:54.030Z"
+        }
+      ]
+    },
     {
       "frontendId": "1606",
       "title": "Find Servers That Handled Most Number of Requests",
