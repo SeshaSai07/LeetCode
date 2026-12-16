@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:42:32.032Z",
+  "updatedAt": "2026-12-16T05:42:47.233Z",
   "problems": [
     {
       "frontendId": "8",
@@ -984,6 +984,26 @@
           "path": "1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.js",
           "sha": "0154204783a7c811ca10233f71d4cc81eb34c514",
           "lastSyncedAt": "2026-12-16T05:26:25.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2011",
+      "title": "Final Value of Variable After Performing Operations",
+      "slug": "final-value-of-variable-after-performing-operations",
+      "problemName": "2011-final-value-of-variable-after-performing-operations",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/final-value-of-variable-after-performing-operations/",
+      "folderPath": "2011-final-value-of-variable-after-performing-operations/",
+      "readmePath": "2011-final-value-of-variable-after-performing-operations/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2011-final-value-of-variable-after-performing-operations.js",
+          "path": "2011-final-value-of-variable-after-performing-operations/2011-final-value-of-variable-after-performing-operations.js",
+          "sha": "c327ba7611241938aefb235fbbc84d986f247edb",
+          "lastSyncedAt": "2026-12-16T05:42:47.233Z"
         }
       ]
     },
