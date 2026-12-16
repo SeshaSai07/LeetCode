@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:32:05.770Z",
+  "updatedAt": "2026-12-16T05:32:16.290Z",
   "problems": [
     {
       "frontendId": "26",
@@ -784,6 +784,26 @@
           "path": "1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java",
           "sha": "94da526a59207dc9c3364767315dc395d10357cf",
           "lastSyncedAt": "2026-12-16T05:02:59.824Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1386",
+      "title": "Cinema Seat Allocation",
+      "slug": "cinema-seat-allocation",
+      "problemName": "1386-cinema-seat-allocation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/cinema-seat-allocation/",
+      "folderPath": "1386-cinema-seat-allocation/",
+      "readmePath": "1386-cinema-seat-allocation/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1386-cinema-seat-allocation.js",
+          "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.js",
+          "sha": "96743b49f3a97f124015f42487dca3d0e44dd3cb",
+          "lastSyncedAt": "2026-12-16T05:32:16.290Z"
         }
       ]
     },
