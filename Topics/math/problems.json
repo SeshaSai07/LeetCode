@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:18:38.422Z",
+  "updatedAt": "2026-12-16T05:19:21.269Z",
   "problems": [
     {
       "frontendId": "189",
@@ -304,6 +304,26 @@
           "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "sha": "7c8a281ec3d72fd6b5a79fcf302e1d10fc50678a",
           "lastSyncedAt": "2026-12-16T05:03:13.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3525",
+      "title": "Find X Value of Array II",
+      "slug": "find-x-value-of-array-ii",
+      "problemName": "3525-find-x-value-of-array-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-x-value-of-array-ii/",
+      "folderPath": "3525-find-x-value-of-array-ii/",
+      "readmePath": "3525-find-x-value-of-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3525-find-x-value-of-array-ii.js",
+          "path": "3525-find-x-value-of-array-ii/3525-find-x-value-of-array-ii.js",
+          "sha": "ca8f0b04127c8cfb682c30641572a965ea7d7d1a",
+          "lastSyncedAt": "2026-12-16T05:19:21.269Z"
         }
       ]
     },
