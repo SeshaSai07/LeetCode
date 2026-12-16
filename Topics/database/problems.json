@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T05:09:59.251Z",
+  "updatedAt": "2026-12-16T05:10:06.569Z",
   "problems": [
     {
       "frontendId": "596",
@@ -84,6 +84,26 @@
           "path": "1141-user-activity-for-the-past-30-days-i/1141-user-activity-for-the-past-30-days-i.sql",
           "sha": "69848a8eac63a5b9506c1cb883bb6e68987103d9",
           "lastSyncedAt": "2026-12-16T05:09:30.635Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1148",
+      "title": "Article Views I",
+      "slug": "article-views-i",
+      "problemName": "1148-article-views-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/article-views-i/",
+      "folderPath": "1148-article-views-i/",
+      "readmePath": "1148-article-views-i/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1148-article-views-i.sql",
+          "path": "1148-article-views-i/1148-article-views-i.sql",
+          "sha": "80c101597e735a35e8f7a7b4f8d2ed18c38138f6",
+          "lastSyncedAt": "2026-12-16T05:10:06.569Z"
         }
       ]
     },
