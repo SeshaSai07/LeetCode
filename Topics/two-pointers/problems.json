@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T05:32:05.770Z",
+  "updatedAt": "2026-12-16T05:32:40.058Z",
   "problems": [
     {
       "frontendId": "26",
@@ -204,6 +204,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.js",
           "sha": "7567c414ce357131dc515f67eba3b93a888bc902",
           "lastSyncedAt": "2026-12-16T05:23:43.450Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "0392-is-subsequence/",
+      "readmePath": "0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0392-is-subsequence.js",
+          "path": "0392-is-subsequence/0392-is-subsequence.js",
+          "sha": "fd966eeccc9bc1050ea34cd4fc6a59433cde22e7",
+          "lastSyncedAt": "2026-12-16T05:32:40.058Z"
         }
       ]
     },
