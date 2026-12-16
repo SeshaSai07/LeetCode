@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-16T05:08:25.807Z",
+  "updatedAt": "2026-12-16T05:09:09.726Z",
   "problems": [
     {
       "frontendId": "179",
@@ -44,6 +44,26 @@
           "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
           "sha": "e65019a7a0b5a3618ba7038cb0a6c40211fcb2fe",
           "lastSyncedAt": "2026-12-16T04:53:26.574Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2333",
+      "title": "Minimum Sum of Squared Difference",
+      "slug": "minimum-sum-of-squared-difference",
+      "problemName": "2333-minimum-sum-of-squared-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-squared-difference/",
+      "folderPath": "2333-minimum-sum-of-squared-difference/",
+      "readmePath": "2333-minimum-sum-of-squared-difference/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2333-minimum-sum-of-squared-difference.js",
+          "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.js",
+          "sha": "b89ddbd55d776bd4c8d36266169183ce08f634fb",
+          "lastSyncedAt": "2026-12-16T05:09:09.726Z"
         }
       ]
     },
