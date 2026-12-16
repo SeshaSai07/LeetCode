@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-16T05:02:35.874Z",
+  "updatedAt": "2026-12-16T05:03:13.668Z",
   "problems": [
     {
       "frontendId": "1606",
@@ -44,6 +44,26 @@
           "path": "1882-process-tasks-using-servers/1882-process-tasks-using-servers.java",
           "sha": "52107f677ce4bfb9faba1f09220207c6d3d9ed73",
           "lastSyncedAt": "2026-12-16T05:02:35.874Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3505",
+      "title": "Minimum Operations to Make Elements Within K Subarrays Equal",
+      "slug": "minimum-operations-to-make-elements-within-k-subarrays-equal",
+      "problemName": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/",
+      "folderPath": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/",
+      "readmePath": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
+          "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
+          "sha": "7c8a281ec3d72fd6b5a79fcf302e1d10fc50678a",
+          "lastSyncedAt": "2026-12-16T05:03:13.668Z"
         }
       ]
     },
