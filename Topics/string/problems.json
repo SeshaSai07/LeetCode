@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:44:06.698Z",
+  "updatedAt": "2026-12-16T05:44:22.065Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "0012-integer-to-roman/0012-integer-to-roman.js",
           "sha": "fc6230bdd78defa25a4144cf12639f17d0cb673a",
           "lastSyncedAt": "2026-12-16T05:38:19.037Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "0014-longest-common-prefix/",
+      "readmePath": "0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0014-longest-common-prefix.js",
+          "path": "0014-longest-common-prefix/0014-longest-common-prefix.js",
+          "sha": "8c5d3ee870e3e2ba35fd51057ae14b4c78925a39",
+          "lastSyncedAt": "2026-12-16T05:44:22.065Z"
         }
       ]
     },
