@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:36:32.417Z",
+  "updatedAt": "2026-12-16T05:37:07.060Z",
   "problems": [
     {
       "frontendId": "20",
@@ -64,6 +64,26 @@
           "path": "0032-longest-valid-parentheses/0032-longest-valid-parentheses.js",
           "sha": "3fd3fa3dbdc96236bfba2f28697d901fddc3e67f",
           "lastSyncedAt": "2026-12-16T05:13:25.645Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "58",
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "problemName": "0058-length-of-last-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/length-of-last-word/",
+      "folderPath": "0058-length-of-last-word/",
+      "readmePath": "0058-length-of-last-word/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0058-length-of-last-word.js",
+          "path": "0058-length-of-last-word/0058-length-of-last-word.js",
+          "sha": "60103b7d8ee803e10aced68191ce7ff767d6cdbe",
+          "lastSyncedAt": "2026-12-16T05:37:07.060Z"
         }
       ]
     },
