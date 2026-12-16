@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T05:30:33.902Z",
+  "updatedAt": "2026-12-16T05:32:40.058Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.js",
           "sha": "dfd71637a53e6b118e665142147ff974d0601755",
           "lastSyncedAt": "2026-12-16T05:24:24.316Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "0392-is-subsequence/",
+      "readmePath": "0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0392-is-subsequence.js",
+          "path": "0392-is-subsequence/0392-is-subsequence.js",
+          "sha": "fd966eeccc9bc1050ea34cd4fc6a59433cde22e7",
+          "lastSyncedAt": "2026-12-16T05:32:40.058Z"
         }
       ]
     },
