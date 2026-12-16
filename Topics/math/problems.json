@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:25:43.267Z",
+  "updatedAt": "2026-12-16T05:27:15.744Z",
   "problems": [
     {
       "frontendId": "189",
@@ -284,6 +284,26 @@
           "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.js",
           "sha": "92ed754f52c5b38dd5249f4819bad908b7aa8c56",
           "lastSyncedAt": "2026-12-16T05:20:47.441Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1979",
+      "title": "Find Greatest Common Divisor of Array",
+      "slug": "find-greatest-common-divisor-of-array",
+      "problemName": "1979-find-greatest-common-divisor-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/",
+      "folderPath": "1979-find-greatest-common-divisor-of-array/",
+      "readmePath": "1979-find-greatest-common-divisor-of-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1979-find-greatest-common-divisor-of-array.js",
+          "path": "1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.js",
+          "sha": "d1406636edb0a06546aa581bac1b10435f650f62",
+          "lastSyncedAt": "2026-12-16T05:27:15.744Z"
         }
       ]
     },
