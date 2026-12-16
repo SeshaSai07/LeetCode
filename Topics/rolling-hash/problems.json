@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "rolling-hash",
+    "name": "Rolling Hash",
+    "tagId": "56598"
+  },
+  "updatedAt": "2026-12-16T04:58:24.877Z",
+  "problems": [
+    {
+      "frontendId": "3934",
+      "title": "Smallest Unique Subarray",
+      "slug": "smallest-unique-subarray",
+      "problemName": "3934-smallest-unique-subarray",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-unique-subarray/",
+      "folderPath": "3934-smallest-unique-subarray/",
+      "readmePath": "3934-smallest-unique-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3934-smallest-unique-subarray.java",
+          "path": "3934-smallest-unique-subarray/3934-smallest-unique-subarray.java",
+          "sha": "e233d888666f825fe3b85f7ca4acd17f432115ad",
+          "lastSyncedAt": "2026-12-16T04:58:24.877Z"
+        }
+      ]
+    }
+  ]
+}
