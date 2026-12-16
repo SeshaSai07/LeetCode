@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T04:53:16.739Z",
+  "updatedAt": "2026-12-16T04:53:35.795Z",
   "problems": [
     {
       "frontendId": "1992",
@@ -44,6 +44,26 @@
           "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "e075d23b960e556e0639dc858adaec1ee427aee7",
           "lastSyncedAt": "2026-12-16T04:52:04.542Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "2097-valid-arrangement-of-pairs/",
+      "readmePath": "2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2097-valid-arrangement-of-pairs.java",
+          "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
+          "sha": "ae5068cc8dc28222d52e64300633e7d0e982c725",
+          "lastSyncedAt": "2026-12-16T04:53:35.795Z"
         }
       ]
     },
