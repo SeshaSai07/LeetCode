@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:42:17.420Z",
+  "updatedAt": "2026-12-16T05:42:39.251Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1244,6 +1244,26 @@
           "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.js",
           "sha": "1f0bc6c5844af472eb0d92c8d77eb2c0382c3deb",
           "lastSyncedAt": "2026-12-16T05:17:35.411Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1848",
+      "title": "Minimum Distance to the Target Element",
+      "slug": "minimum-distance-to-the-target-element",
+      "problemName": "1848-minimum-distance-to-the-target-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-distance-to-the-target-element/",
+      "folderPath": "1848-minimum-distance-to-the-target-element/",
+      "readmePath": "1848-minimum-distance-to-the-target-element/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1848-minimum-distance-to-the-target-element.js",
+          "path": "1848-minimum-distance-to-the-target-element/1848-minimum-distance-to-the-target-element.js",
+          "sha": "72c43f69a0d052f0f5366161e14f2701f9d78bb4",
+          "lastSyncedAt": "2026-12-16T05:42:39.251Z"
         }
       ]
     },
