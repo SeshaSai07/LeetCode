@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T04:54:39.086Z",
+  "updatedAt": "2026-12-16T04:55:38.673Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -24,6 +24,26 @@
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "4fed54ceb83409e2a9e3aa8c20c1fb2e1b7e21fe",
           "lastSyncedAt": "2026-12-16T04:54:39.086Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1357",
+      "title": "Apply Discount Every n Orders",
+      "slug": "apply-discount-every-n-orders",
+      "problemName": "1357-apply-discount-every-n-orders",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+      "folderPath": "1357-apply-discount-every-n-orders/",
+      "readmePath": "1357-apply-discount-every-n-orders/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1357-apply-discount-every-n-orders.java",
+          "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
+          "sha": "cf95797a24e9cc7506e3c1cbc55a399609b5ba90",
+          "lastSyncedAt": "2026-12-16T04:55:38.673Z"
         }
       ]
     },
