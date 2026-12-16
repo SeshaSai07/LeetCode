@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:34:47.664Z",
+  "updatedAt": "2026-12-16T05:37:37.240Z",
   "problems": [
     {
       "frontendId": "169",
@@ -1044,6 +1044,26 @@
           "path": "3720-lexicographically-smallest-permutation-greater-than-target/3720-lexicographically-smallest-permutation-greater-than-target.js",
           "sha": "b01ff2bf79dfdd8f44fdd6037b019d264c548723",
           "lastSyncedAt": "2026-12-16T05:29:55.500Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "3731-find-missing-elements/",
+      "readmePath": "3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3731-find-missing-elements.js",
+          "path": "3731-find-missing-elements/3731-find-missing-elements.js",
+          "sha": "4e01c5d15fb29f50a815e3fffff8f4604dc0caa6",
+          "lastSyncedAt": "2026-12-16T05:37:37.240Z"
         }
       ]
     },
