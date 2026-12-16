@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:39:14.489Z",
+  "updatedAt": "2026-12-16T05:40:03.802Z",
   "problems": [
     {
       "frontendId": "12",
@@ -684,6 +684,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.js",
           "sha": "8ef92aea372d71a19ab2faaa83ad6266c08b656a",
           "lastSyncedAt": "2026-12-16T05:13:50.448Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1930",
+      "title": "Unique Length-3 Palindromic Subsequences",
+      "slug": "unique-length-3-palindromic-subsequences",
+      "problemName": "1930-unique-length-3-palindromic-subsequences",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-length-3-palindromic-subsequences/",
+      "folderPath": "1930-unique-length-3-palindromic-subsequences/",
+      "readmePath": "1930-unique-length-3-palindromic-subsequences/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1930-unique-length-3-palindromic-subsequences.js",
+          "path": "1930-unique-length-3-palindromic-subsequences/1930-unique-length-3-palindromic-subsequences.js",
+          "sha": "9be34baf861f7cf2c5d62ee9037daf97de1d8391",
+          "lastSyncedAt": "2026-12-16T05:40:03.802Z"
         }
       ]
     },
