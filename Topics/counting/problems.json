@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-16T05:16:41.030Z",
+  "updatedAt": "2026-12-16T05:21:19.366Z",
   "problems": [
     {
       "frontendId": "347",
@@ -84,6 +84,26 @@
           "path": "1267-count-servers-that-communicate/1267-count-servers-that-communicate.java",
           "sha": "0c1cbdb1bb8a73c38c79a56eff2e083735a2352b",
           "lastSyncedAt": "2026-12-16T05:02:13.076Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1748-sum-of-unique-elements.js",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.js",
+          "sha": "5280626c09f2bbbce9af94855549b21811752421",
+          "lastSyncedAt": "2026-12-16T05:21:19.366Z"
         }
       ]
     },
