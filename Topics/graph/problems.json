@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-16T05:04:14.661Z",
+  "updatedAt": "2026-12-16T05:37:14.510Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -64,6 +64,26 @@
           "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
           "sha": "ae5068cc8dc28222d52e64300633e7d0e982c725",
           "lastSyncedAt": "2026-12-16T04:53:35.795Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3310",
+      "title": "Remove Methods From Project",
+      "slug": "remove-methods-from-project",
+      "problemName": "3310-remove-methods-from-project",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-methods-from-project/",
+      "folderPath": "3310-remove-methods-from-project/",
+      "readmePath": "3310-remove-methods-from-project/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3310-remove-methods-from-project.js",
+          "path": "3310-remove-methods-from-project/3310-remove-methods-from-project.js",
+          "sha": "8ce01b6d2c018625a79d78c9412e2225c767e176",
+          "lastSyncedAt": "2026-12-16T05:37:14.510Z"
         }
       ]
     },
