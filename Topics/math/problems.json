@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:37:49.844Z",
+  "updatedAt": "2026-12-16T05:38:10.059Z",
   "problems": [
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "0066-plus-one/",
+      "readmePath": "0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0066-plus-one.js",
+          "path": "0066-plus-one/0066-plus-one.js",
+          "sha": "a0be44fdbe13a5ac192e0b4cf539a97c95b2021d",
+          "lastSyncedAt": "2026-12-16T05:38:10.059Z"
+        }
+      ]
+    },
     {
       "frontendId": "67",
       "title": "Add Binary",
