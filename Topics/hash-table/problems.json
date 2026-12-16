@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:31:20.901Z",
+  "updatedAt": "2026-12-16T05:32:16.290Z",
   "problems": [
     {
       "frontendId": "169",
@@ -484,6 +484,26 @@
           "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
           "sha": "cf95797a24e9cc7506e3c1cbc55a399609b5ba90",
           "lastSyncedAt": "2026-12-16T04:55:38.673Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1386",
+      "title": "Cinema Seat Allocation",
+      "slug": "cinema-seat-allocation",
+      "problemName": "1386-cinema-seat-allocation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/cinema-seat-allocation/",
+      "folderPath": "1386-cinema-seat-allocation/",
+      "readmePath": "1386-cinema-seat-allocation/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1386-cinema-seat-allocation.js",
+          "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.js",
+          "sha": "96743b49f3a97f124015f42487dca3d0e44dd3cb",
+          "lastSyncedAt": "2026-12-16T05:32:16.290Z"
         }
       ]
     },
