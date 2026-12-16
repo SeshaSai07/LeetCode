@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-16T05:22:00.530Z",
+  "updatedAt": "2026-12-16T05:25:30.668Z",
   "problems": [
     {
       "frontendId": "835",
@@ -44,6 +44,26 @@
           "path": "1254-number-of-closed-islands/1254-number-of-closed-islands.java",
           "sha": "95c93e73dc2a123c46cb01434a2f363cd6f8f4f7",
           "lastSyncedAt": "2026-12-16T05:05:33.447Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1260",
+      "title": "Shift 2D Grid",
+      "slug": "shift-2d-grid",
+      "problemName": "1260-shift-2d-grid",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shift-2d-grid/",
+      "folderPath": "1260-shift-2d-grid/",
+      "readmePath": "1260-shift-2d-grid/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1260-shift-2d-grid.js",
+          "path": "1260-shift-2d-grid/1260-shift-2d-grid.js",
+          "sha": "7cc51372d081f4c6d5d9c4212037ed13f41f5ae5",
+          "lastSyncedAt": "2026-12-16T05:25:30.668Z"
         }
       ]
     },
