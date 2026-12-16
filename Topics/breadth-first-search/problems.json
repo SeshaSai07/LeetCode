@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-16T05:24:02.507Z",
+  "updatedAt": "2026-12-16T05:27:59.670Z",
   "problems": [
     {
       "frontendId": "101",
@@ -164,6 +164,26 @@
           "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
           "sha": "ce0c3f116dd33c2c6eee749bab09b6fc1120af77",
           "lastSyncedAt": "2026-12-16T04:51:46.688Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3568",
+      "title": "Minimum Moves to Clean the Classroom",
+      "slug": "minimum-moves-to-clean-the-classroom",
+      "problemName": "3568-minimum-moves-to-clean-the-classroom",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/",
+      "folderPath": "3568-minimum-moves-to-clean-the-classroom/",
+      "readmePath": "3568-minimum-moves-to-clean-the-classroom/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3568-minimum-moves-to-clean-the-classroom.js",
+          "path": "3568-minimum-moves-to-clean-the-classroom/3568-minimum-moves-to-clean-the-classroom.js",
+          "sha": "9e8a2d01bb0e8e221b3d73260322e11f06d0eb12",
+          "lastSyncedAt": "2026-12-16T05:27:59.670Z"
         }
       ]
     },
