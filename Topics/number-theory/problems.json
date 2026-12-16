@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-16T05:36:32.417Z",
+  "updatedAt": "2026-12-16T05:36:49.629Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -104,6 +104,26 @@
           "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "1f2b4ee9f048e6ed87f83892e7e9d1c0175a4f98",
           "lastSyncedAt": "2026-12-16T04:58:48.263Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3658",
+      "title": "GCD of Odd and Even Sums",
+      "slug": "gcd-of-odd-and-even-sums",
+      "problemName": "3658-gcd-of-odd-and-even-sums",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/gcd-of-odd-and-even-sums/",
+      "folderPath": "3658-gcd-of-odd-and-even-sums/",
+      "readmePath": "3658-gcd-of-odd-and-even-sums/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3658-gcd-of-odd-and-even-sums.js",
+          "path": "3658-gcd-of-odd-and-even-sums/3658-gcd-of-odd-and-even-sums.js",
+          "sha": "6c7501a0abea2496d239acb7c6ecf1a6b2d01c33",
+          "lastSyncedAt": "2026-12-16T05:36:49.629Z"
         }
       ]
     }
