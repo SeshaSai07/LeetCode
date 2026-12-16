@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T05:08:47.305Z",
+  "updatedAt": "2026-12-16T05:08:53.650Z",
   "problems": [
     {
       "frontendId": "619",
@@ -44,6 +44,26 @@
           "path": "0620-not-boring-movies/0620-not-boring-movies.sql",
           "sha": "5dc47811796b63a9ef0f344740096152cc138111",
           "lastSyncedAt": "2026-12-16T05:08:39.039Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1729",
+      "title": "Find Followers Count",
+      "slug": "find-followers-count",
+      "problemName": "1729-find-followers-count",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-followers-count/",
+      "folderPath": "1729-find-followers-count/",
+      "readmePath": "1729-find-followers-count/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1729-find-followers-count.sql",
+          "path": "1729-find-followers-count/1729-find-followers-count.sql",
+          "sha": "c0fd303b23059737a95bbd99fe1f136f6e2f7dce",
+          "lastSyncedAt": "2026-12-16T05:08:53.650Z"
         }
       ]
     }
