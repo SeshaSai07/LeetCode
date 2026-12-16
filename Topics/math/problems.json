@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:03:52.378Z",
+  "updatedAt": "2026-12-16T05:05:48.198Z",
   "problems": [
     {
       "frontendId": "189",
@@ -144,6 +144,26 @@
           "path": "1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.java",
           "sha": "dd96c862cd87d8e92b105b4a3cc5f4c4a4f5258d",
           "lastSyncedAt": "2026-12-16T05:00:38.520Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2409",
+      "title": "Count Days Spent Together",
+      "slug": "count-days-spent-together",
+      "problemName": "2409-count-days-spent-together",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-days-spent-together/",
+      "folderPath": "2409-count-days-spent-together/",
+      "readmePath": "2409-count-days-spent-together/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2409-count-days-spent-together.java",
+          "path": "2409-count-days-spent-together/2409-count-days-spent-together.java",
+          "sha": "c28d5c0d28dc495b17617caf027fd2407f392974",
+          "lastSyncedAt": "2026-12-16T05:05:48.198Z"
         }
       ]
     },
