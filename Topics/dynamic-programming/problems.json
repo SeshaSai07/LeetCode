@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T05:25:55.276Z",
+  "updatedAt": "2026-12-16T05:26:04.777Z",
   "problems": [
     {
       "frontendId": "22",
@@ -64,6 +64,26 @@
           "path": "0053-maximum-subarray/0053-maximum-subarray.js",
           "sha": "453920db8c843fe04df7cb877e3278e31eca3c12",
           "lastSyncedAt": "2026-12-16T05:24:34.449Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "115",
+      "title": "Distinct Subsequences",
+      "slug": "distinct-subsequences",
+      "problemName": "0115-distinct-subsequences",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences/",
+      "folderPath": "0115-distinct-subsequences/",
+      "readmePath": "0115-distinct-subsequences/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0115-distinct-subsequences.js",
+          "path": "0115-distinct-subsequences/0115-distinct-subsequences.js",
+          "sha": "413559675c5d8affeb0ef5a6a41a7aa20b5c92a4",
+          "lastSyncedAt": "2026-12-16T05:26:04.777Z"
         }
       ]
     },
