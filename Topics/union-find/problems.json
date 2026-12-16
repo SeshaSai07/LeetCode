@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-16T05:06:46.875Z",
+  "updatedAt": "2026-12-16T05:28:39.631Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -104,6 +104,26 @@
           "path": "2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.java",
           "sha": "e2a318e3899fb013aec9d45856e67808d3e85f9a",
           "lastSyncedAt": "2026-12-16T04:55:52.795Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2948",
+      "title": "Make Lexicographically Smallest Array by Swapping Elements",
+      "slug": "make-lexicographically-smallest-array-by-swapping-elements",
+      "problemName": "2948-make-lexicographically-smallest-array-by-swapping-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/make-lexicographically-smallest-array-by-swapping-elements/",
+      "folderPath": "2948-make-lexicographically-smallest-array-by-swapping-elements/",
+      "readmePath": "2948-make-lexicographically-smallest-array-by-swapping-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2948-make-lexicographically-smallest-array-by-swapping-elements.js",
+          "path": "2948-make-lexicographically-smallest-array-by-swapping-elements/2948-make-lexicographically-smallest-array-by-swapping-elements.js",
+          "sha": "1ae130a10fc1b115fae8a28ec97c6220764ee13b",
+          "lastSyncedAt": "2026-12-16T05:28:39.631Z"
         }
       ]
     },
