@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:15:16.865Z",
+  "updatedAt": "2026-12-16T05:15:38.979Z",
   "problems": [
     {
       "frontendId": "26",
@@ -644,6 +644,26 @@
           "path": "2256-minimum-average-difference/2256-minimum-average-difference.java",
           "sha": "50e63ccc145ad2b0eb856565097af2806d82df73",
           "lastSyncedAt": "2026-12-16T04:53:16.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2267",
+      "title": " Check if There Is a Valid Parentheses String Path",
+      "slug": "check-if-there-is-a-valid-parentheses-string-path",
+      "problemName": "2267-check-if-there-is-a-valid-parentheses-string-path",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/",
+      "folderPath": "2267-check-if-there-is-a-valid-parentheses-string-path/",
+      "readmePath": "2267-check-if-there-is-a-valid-parentheses-string-path/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2267-check-if-there-is-a-valid-parentheses-string-path.js",
+          "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.js",
+          "sha": "51467711eec55fbd35ef418c855b87f5367703e5",
+          "lastSyncedAt": "2026-12-16T05:15:38.979Z"
         }
       ]
     },
