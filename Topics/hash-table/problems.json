@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T04:58:24.877Z",
+  "updatedAt": "2026-12-16T04:59:29.396Z",
   "problems": [
     {
       "frontendId": "242",
@@ -144,6 +144,26 @@
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "df10b8df0cb833cee8cea5acbca8aed64533fdea",
           "lastSyncedAt": "2026-12-16T04:53:03.226Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3331",
+      "title": "Find Subtree Sizes After Changes",
+      "slug": "find-subtree-sizes-after-changes",
+      "problemName": "3331-find-subtree-sizes-after-changes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-subtree-sizes-after-changes/",
+      "folderPath": "3331-find-subtree-sizes-after-changes/",
+      "readmePath": "3331-find-subtree-sizes-after-changes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3331-find-subtree-sizes-after-changes.java",
+          "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.java",
+          "sha": "a7df7a3225a7966e1dacf2f47700fbe4bad9a517",
+          "lastSyncedAt": "2026-12-16T04:59:29.396Z"
         }
       ]
     },
