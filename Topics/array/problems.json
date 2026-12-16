@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:32:53.031Z",
+  "updatedAt": "2026-12-16T05:33:07.809Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1124,6 +1124,26 @@
           "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
           "sha": "ce0c3f116dd33c2c6eee749bab09b6fc1120af77",
           "lastSyncedAt": "2026-12-16T04:51:46.688Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2029",
+      "title": "Stone Game IX",
+      "slug": "stone-game-ix",
+      "problemName": "2029-stone-game-ix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-ix/",
+      "folderPath": "2029-stone-game-ix/",
+      "readmePath": "2029-stone-game-ix/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2029-stone-game-ix.js",
+          "path": "2029-stone-game-ix/2029-stone-game-ix.js",
+          "sha": "0c0e9d7b896ba23d2ea5045004c0002c498f1655",
+          "lastSyncedAt": "2026-12-16T05:33:07.809Z"
         }
       ]
     },
