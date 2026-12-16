@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:19:36.756Z",
+  "updatedAt": "2026-12-16T05:19:59.187Z",
   "problems": [
     {
       "frontendId": "189",
@@ -184,6 +184,26 @@
           "path": "1352-product-of-the-last-k-numbers/1352-product-of-the-last-k-numbers.java",
           "sha": "557474785fa4eb8e582895f16a677779e793b13c",
           "lastSyncedAt": "2026-12-16T04:59:06.441Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1401",
+      "title": "Circle and Rectangle Overlapping",
+      "slug": "circle-and-rectangle-overlapping",
+      "problemName": "1401-circle-and-rectangle-overlapping",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/circle-and-rectangle-overlapping/",
+      "folderPath": "1401-circle-and-rectangle-overlapping/",
+      "readmePath": "1401-circle-and-rectangle-overlapping/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1401-circle-and-rectangle-overlapping.js",
+          "path": "1401-circle-and-rectangle-overlapping/1401-circle-and-rectangle-overlapping.js",
+          "sha": "a0732c78083ecfc91a01fc09f002f773ca3313ee",
+          "lastSyncedAt": "2026-12-16T05:19:59.187Z"
         }
       ]
     },
