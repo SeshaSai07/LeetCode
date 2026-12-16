@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T05:35:37.924Z",
+  "updatedAt": "2026-12-16T05:36:09.055Z",
   "problems": [
     {
       "frontendId": "22",
@@ -464,6 +464,26 @@
           "path": "3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.java",
           "sha": "894ec30441fa952d61dcbfd212bca530be561f33",
           "lastSyncedAt": "2026-12-16T04:59:49.062Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3302",
+      "title": "Find the Lexicographically Smallest Valid Sequence",
+      "slug": "find-the-lexicographically-smallest-valid-sequence",
+      "problemName": "3302-find-the-lexicographically-smallest-valid-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/",
+      "folderPath": "3302-find-the-lexicographically-smallest-valid-sequence/",
+      "readmePath": "3302-find-the-lexicographically-smallest-valid-sequence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3302-find-the-lexicographically-smallest-valid-sequence.js",
+          "path": "3302-find-the-lexicographically-smallest-valid-sequence/3302-find-the-lexicographically-smallest-valid-sequence.js",
+          "sha": "6b1ea6ac7a1f8d01b6d67470e65523c2d3ebde89",
+          "lastSyncedAt": "2026-12-16T05:36:09.055Z"
         }
       ]
     },
