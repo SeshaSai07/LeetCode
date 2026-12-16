@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T04:52:22.375Z",
+  "updatedAt": "2026-12-16T04:52:49.371Z",
   "problems": [
     {
       "frontendId": "1992",
@@ -44,6 +44,26 @@
           "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "e075d23b960e556e0639dc858adaec1ee427aee7",
           "lastSyncedAt": "2026-12-16T04:52:04.542Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "2295-replace-elements-in-an-array/",
+      "readmePath": "2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2295-replace-elements-in-an-array.java",
+          "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
+          "sha": "4e5a9b14c15db09825dc761d20c4fd965594ae18",
+          "lastSyncedAt": "2026-12-16T04:52:49.371Z"
         }
       ]
     },
