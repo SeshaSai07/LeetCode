@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:12:28.447Z",
+  "updatedAt": "2026-12-16T05:12:37.042Z",
   "problems": [
     {
       "frontendId": "26",
@@ -164,6 +164,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.java",
           "sha": "19b073a066c5df93cc50f4f1908a141dfb74b57a",
           "lastSyncedAt": "2026-12-16T05:03:41.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "674",
+      "title": "Longest Continuous Increasing Subsequence",
+      "slug": "longest-continuous-increasing-subsequence",
+      "problemName": "0674-longest-continuous-increasing-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-continuous-increasing-subsequence/",
+      "folderPath": "0674-longest-continuous-increasing-subsequence/",
+      "readmePath": "0674-longest-continuous-increasing-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0674-longest-continuous-increasing-subsequence.js",
+          "path": "0674-longest-continuous-increasing-subsequence/0674-longest-continuous-increasing-subsequence.js",
+          "sha": "338bf54ba2cb676b14a133ce4969d0d71154d9ec",
+          "lastSyncedAt": "2026-12-16T05:12:37.042Z"
         }
       ]
     },
