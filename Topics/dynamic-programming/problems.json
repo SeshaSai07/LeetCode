@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T05:13:37.630Z",
+  "updatedAt": "2026-12-16T05:15:38.979Z",
   "problems": [
     {
       "frontendId": "22",
@@ -144,6 +144,26 @@
           "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "e075d23b960e556e0639dc858adaec1ee427aee7",
           "lastSyncedAt": "2026-12-16T04:52:04.542Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2267",
+      "title": " Check if There Is a Valid Parentheses String Path",
+      "slug": "check-if-there-is-a-valid-parentheses-string-path",
+      "problemName": "2267-check-if-there-is-a-valid-parentheses-string-path",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/",
+      "folderPath": "2267-check-if-there-is-a-valid-parentheses-string-path/",
+      "readmePath": "2267-check-if-there-is-a-valid-parentheses-string-path/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2267-check-if-there-is-a-valid-parentheses-string-path.js",
+          "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.js",
+          "sha": "51467711eec55fbd35ef418c855b87f5367703e5",
+          "lastSyncedAt": "2026-12-16T05:15:38.979Z"
         }
       ]
     },
