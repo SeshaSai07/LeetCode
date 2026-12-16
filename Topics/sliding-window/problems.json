@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T05:01:03.724Z",
+  "updatedAt": "2026-12-16T05:02:45.398Z",
   "problems": [
+    {
+      "frontendId": "2747",
+      "title": "Count Zero Request Servers",
+      "slug": "count-zero-request-servers",
+      "problemName": "2747-count-zero-request-servers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-zero-request-servers/",
+      "folderPath": "2747-count-zero-request-servers/",
+      "readmePath": "2747-count-zero-request-servers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2747-count-zero-request-servers.java",
+          "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.java",
+          "sha": "c468908b427184846e43b8ba6be997999881de7c",
+          "lastSyncedAt": "2026-12-16T05:02:45.398Z"
+        }
+      ]
+    },
     {
       "frontendId": "3364",
       "title": "Minimum Positive Sum Subarray ",
