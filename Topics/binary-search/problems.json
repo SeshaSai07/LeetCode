@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-16T05:23:43.450Z",
+  "updatedAt": "2026-12-16T05:24:16.033Z",
   "problems": [
     {
       "frontendId": "33",
@@ -104,6 +104,26 @@
           "path": "0367-valid-perfect-square/0367-valid-perfect-square.js",
           "sha": "b2d5eb2ec0246accf5ac7904ff183a5bda4b99d3",
           "lastSyncedAt": "2026-12-16T05:18:21.491Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "0704-binary-search/",
+      "readmePath": "0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0704-binary-search.js",
+          "path": "0704-binary-search/0704-binary-search.js",
+          "sha": "c041e79629bc7e644af70ee2b5d42c3176a372a2",
+          "lastSyncedAt": "2026-12-16T05:24:16.033Z"
         }
       ]
     },
