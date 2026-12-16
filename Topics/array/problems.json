@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:41:43.311Z",
+  "updatedAt": "2026-12-16T05:41:50.382Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1004,6 +1004,26 @@
           "path": "1436-destination-city/1436-destination-city.js",
           "sha": "adf2097716ae6d66ef82fe5d9d23b8b0535714ed",
           "lastSyncedAt": "2026-12-16T05:14:56.268Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1437",
+      "title": "Check If All 1's Are at Least Length K Places Away",
+      "slug": "check-if-all-1s-are-at-least-length-k-places-away",
+      "problemName": "1437-check-if-all-1s-are-at-least-length-k-places-away",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-all-1s-are-at-least-length-k-places-away/",
+      "folderPath": "1437-check-if-all-1s-are-at-least-length-k-places-away/",
+      "readmePath": "1437-check-if-all-1s-are-at-least-length-k-places-away/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1437-check-if-all-1s-are-at-least-length-k-places-away.js",
+          "path": "1437-check-if-all-1s-are-at-least-length-k-places-away/1437-check-if-all-1s-are-at-least-length-k-places-away.js",
+          "sha": "0349b4d76d323c29a90b8a952d6a331876f5b799",
+          "lastSyncedAt": "2026-12-16T05:41:50.382Z"
         }
       ]
     },
