@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:01:46.413Z",
+  "updatedAt": "2026-12-16T05:01:56.251Z",
   "problems": [
     {
       "frontendId": "26",
@@ -204,6 +204,26 @@
           "path": "1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.java",
           "sha": "dd96c862cd87d8e92b105b4a3cc5f4c4a4f5258d",
           "lastSyncedAt": "2026-12-16T05:00:38.520Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1606",
+      "title": "Find Servers That Handled Most Number of Requests",
+      "slug": "find-servers-that-handled-most-number-of-requests",
+      "problemName": "1606-find-servers-that-handled-most-number-of-requests",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/",
+      "folderPath": "1606-find-servers-that-handled-most-number-of-requests/",
+      "readmePath": "1606-find-servers-that-handled-most-number-of-requests/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1606-find-servers-that-handled-most-number-of-requests.java",
+          "path": "1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.java",
+          "sha": "7237c6c0de4a7fd6f7a6d29135bf0f6c6e458446",
+          "lastSyncedAt": "2026-12-16T05:01:56.251Z"
         }
       ]
     },
