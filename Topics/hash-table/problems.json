@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:14:20.937Z",
+  "updatedAt": "2026-12-16T05:14:47.687Z",
   "problems": [
     {
       "frontendId": "242",
@@ -104,6 +104,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.js",
           "sha": "cde6aab512005342c942f341036fb0a428dae9bc",
           "lastSyncedAt": "2026-12-16T05:13:09.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "859",
+      "title": "Buddy Strings",
+      "slug": "buddy-strings",
+      "problemName": "0859-buddy-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/buddy-strings/",
+      "folderPath": "0859-buddy-strings/",
+      "readmePath": "0859-buddy-strings/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0859-buddy-strings.js",
+          "path": "0859-buddy-strings/0859-buddy-strings.js",
+          "sha": "8d3d8ddaf0ce484348d365fd66e515e8d4ef359f",
+          "lastSyncedAt": "2026-12-16T05:14:47.687Z"
         }
       ]
     },
