@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-16T05:17:47.711Z",
+  "updatedAt": "2026-12-16T05:40:25.588Z",
   "problems": [
     {
       "frontendId": "20",
@@ -224,6 +224,26 @@
           "path": "1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.js",
           "sha": "8cc0144cadc3da57b41fd4f5f3f288d58a80fd4a",
           "lastSyncedAt": "2026-12-16T05:17:13.909Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2751",
+      "title": "Robot Collisions",
+      "slug": "robot-collisions",
+      "problemName": "2751-robot-collisions",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/robot-collisions/",
+      "folderPath": "2751-robot-collisions/",
+      "readmePath": "2751-robot-collisions/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2751-robot-collisions.js",
+          "path": "2751-robot-collisions/2751-robot-collisions.js",
+          "sha": "e567140293487aa4b1c824742db556116f77670f",
+          "lastSyncedAt": "2026-12-16T05:40:25.588Z"
         }
       ]
     },
