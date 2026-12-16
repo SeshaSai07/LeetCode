@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:41:04.919Z",
+  "updatedAt": "2026-12-16T05:41:17.511Z",
   "problems": [
     {
       "frontendId": "26",
@@ -2044,6 +2044,26 @@
           "path": "3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.js",
           "sha": "93ef9cae389f56e0d7267f5c6da047931f4bd24f",
           "lastSyncedAt": "2026-12-16T05:22:30.028Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3488",
+      "title": "Closest Equal Element Queries",
+      "slug": "closest-equal-element-queries",
+      "problemName": "3488-closest-equal-element-queries",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/closest-equal-element-queries/",
+      "folderPath": "3488-closest-equal-element-queries/",
+      "readmePath": "3488-closest-equal-element-queries/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3488-closest-equal-element-queries.js",
+          "path": "3488-closest-equal-element-queries/3488-closest-equal-element-queries.js",
+          "sha": "c9d3cbbd996ddab9652151d7d10f75f61567423b",
+          "lastSyncedAt": "2026-12-16T05:41:17.511Z"
         }
       ]
     },
