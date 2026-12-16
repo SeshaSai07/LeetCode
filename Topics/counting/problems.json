@@ -5,8 +5,28 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-16T05:02:13.076Z",
+  "updatedAt": "2026-12-16T05:10:29.305Z",
   "problems": [
+    {
+      "frontendId": "884",
+      "title": "Uncommon Words from Two Sentences",
+      "slug": "uncommon-words-from-two-sentences",
+      "problemName": "0884-uncommon-words-from-two-sentences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/uncommon-words-from-two-sentences/",
+      "folderPath": "0884-uncommon-words-from-two-sentences/",
+      "readmePath": "0884-uncommon-words-from-two-sentences/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0884-uncommon-words-from-two-sentences.js",
+          "path": "0884-uncommon-words-from-two-sentences/0884-uncommon-words-from-two-sentences.js",
+          "sha": "2b6eb670a142f5ede50b23da8b34e138455e62ee",
+          "lastSyncedAt": "2026-12-16T05:10:29.305Z"
+        }
+      ]
+    },
     {
       "frontendId": "1267",
       "title": "Count Servers that Communicate",
