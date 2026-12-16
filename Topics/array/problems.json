@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:30:33.902Z",
+  "updatedAt": "2026-12-16T05:31:20.901Z",
   "problems": [
     {
       "frontendId": "26",
@@ -204,6 +204,26 @@
           "path": "0189-rotate-array/0189-rotate-array.js",
           "sha": "3d391480e9b0dd5710b7c183e31ebc3f2c116f8b",
           "lastSyncedAt": "2026-12-16T04:57:37.889Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "0217-contains-duplicate/",
+      "readmePath": "0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0217-contains-duplicate.js",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.js",
+          "sha": "a0c59c5c8d0aea7d8814b7e17f264a54e15f7418",
+          "lastSyncedAt": "2026-12-16T05:31:20.901Z"
         }
       ]
     },
