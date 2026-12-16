@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:36:58.566Z",
+  "updatedAt": "2026-12-16T05:37:49.844Z",
   "problems": [
     {
       "frontendId": "67",
@@ -304,6 +304,26 @@
           "path": "1401-circle-and-rectangle-overlapping/1401-circle-and-rectangle-overlapping.js",
           "sha": "a0732c78083ecfc91a01fc09f002f773ca3313ee",
           "lastSyncedAt": "2026-12-16T05:19:59.187Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1406",
+      "title": "Stone Game III",
+      "slug": "stone-game-iii",
+      "problemName": "1406-stone-game-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-iii/",
+      "folderPath": "1406-stone-game-iii/",
+      "readmePath": "1406-stone-game-iii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1406-stone-game-iii.js",
+          "path": "1406-stone-game-iii/1406-stone-game-iii.js",
+          "sha": "838be5a87b5983e0edf4c6950da36e50ca25fb74",
+          "lastSyncedAt": "2026-12-16T05:37:49.844Z"
         }
       ]
     },
