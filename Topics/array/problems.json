@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:03:52.378Z",
+  "updatedAt": "2026-12-16T05:04:01.000Z",
   "problems": [
     {
       "frontendId": "26",
@@ -624,6 +624,26 @@
           "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "sha": "7c8a281ec3d72fd6b5a79fcf302e1d10fc50678a",
           "lastSyncedAt": "2026-12-16T05:03:13.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3665",
+      "title": "Twisted Mirror Path Count",
+      "slug": "twisted-mirror-path-count",
+      "problemName": "3665-twisted-mirror-path-count",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/twisted-mirror-path-count/",
+      "folderPath": "3665-twisted-mirror-path-count/",
+      "readmePath": "3665-twisted-mirror-path-count/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3665-twisted-mirror-path-count.java",
+          "path": "3665-twisted-mirror-path-count/3665-twisted-mirror-path-count.java",
+          "sha": "af68bac6ec01c6b31d417751631e9963d940ddd8",
+          "lastSyncedAt": "2026-12-16T05:04:01.000Z"
         }
       ]
     },
