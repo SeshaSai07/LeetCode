@@ -5,7 +5,7 @@
     "name": "Zero-Sum Game",
     "tagId": "122082"
   },
-  "updatedAt": "2026-12-16T05:29:27.238Z",
+  "updatedAt": "2026-12-16T05:30:33.902Z",
   "problems": [
     {
       "frontendId": "486",
@@ -24,6 +24,26 @@
           "path": "0486-predict-the-winner/0486-predict-the-winner.java",
           "sha": "78d6ddb8ee54bacafc737bbe791f67a92c6d9bb9",
           "lastSyncedAt": "2026-12-16T05:29:27.238Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1872",
+      "title": "Stone Game VIII",
+      "slug": "stone-game-viii",
+      "problemName": "1872-stone-game-viii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-viii/",
+      "folderPath": "1872-stone-game-viii/",
+      "readmePath": "1872-stone-game-viii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1872-stone-game-viii.js",
+          "path": "1872-stone-game-viii/1872-stone-game-viii.js",
+          "sha": "2134fa70658e8bcf1810b394f615338839dc2cb3",
+          "lastSyncedAt": "2026-12-16T05:30:33.902Z"
         }
       ]
     }
