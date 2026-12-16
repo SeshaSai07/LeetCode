@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:21:41.792Z",
+  "updatedAt": "2026-12-16T05:22:30.028Z",
   "problems": [
     {
       "frontendId": "242",
@@ -684,6 +684,26 @@
           "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.java",
           "sha": "a7df7a3225a7966e1dacf2f47700fbe4bad9a517",
           "lastSyncedAt": "2026-12-16T04:59:29.396Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "3483-unique-3-digit-even-numbers/",
+      "readmePath": "3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3483-unique-3-digit-even-numbers.js",
+          "path": "3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.js",
+          "sha": "93ef9cae389f56e0d7267f5c6da047931f4bd24f",
+          "lastSyncedAt": "2026-12-16T05:22:30.028Z"
         }
       ]
     },
