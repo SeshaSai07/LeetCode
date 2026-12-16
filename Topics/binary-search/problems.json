@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-16T04:57:48.626Z",
+  "updatedAt": "2026-12-16T04:58:24.877Z",
   "problems": [
     {
       "frontendId": "268",
@@ -64,6 +64,26 @@
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
           "sha": "74dbc618238bdf8ed759afd6e8c1eb03a59ec14f",
           "lastSyncedAt": "2026-12-16T04:55:02.731Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3934",
+      "title": "Smallest Unique Subarray",
+      "slug": "smallest-unique-subarray",
+      "problemName": "3934-smallest-unique-subarray",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-unique-subarray/",
+      "folderPath": "3934-smallest-unique-subarray/",
+      "readmePath": "3934-smallest-unique-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3934-smallest-unique-subarray.java",
+          "path": "3934-smallest-unique-subarray/3934-smallest-unique-subarray.java",
+          "sha": "e233d888666f825fe3b85f7ca4acd17f432115ad",
+          "lastSyncedAt": "2026-12-16T04:58:24.877Z"
         }
       ]
     }
