@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-16T04:52:49.371Z",
+  "problems": [
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "2295-replace-elements-in-an-array/",
+      "readmePath": "2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2295-replace-elements-in-an-array.java",
+          "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
+          "sha": "4e5a9b14c15db09825dc761d20c4fd965594ae18",
+          "lastSyncedAt": "2026-12-16T04:52:49.371Z"
+        }
+      ]
+    }
+  ]
+}
