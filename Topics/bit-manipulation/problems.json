@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-16T05:40:03.802Z",
+  "updatedAt": "2026-12-16T05:42:07.890Z",
   "problems": [
+    {
+      "frontendId": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "problemName": "0029-divide-two-integers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-two-integers/",
+      "folderPath": "0029-divide-two-integers/",
+      "readmePath": "0029-divide-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0029-divide-two-integers.js",
+          "path": "0029-divide-two-integers/0029-divide-two-integers.js",
+          "sha": "52871f2527cb2817f743a8cf7ab2bf4193969db1",
+          "lastSyncedAt": "2026-12-16T05:42:07.890Z"
+        }
+      ]
+    },
     {
       "frontendId": "67",
       "title": "Add Binary",
