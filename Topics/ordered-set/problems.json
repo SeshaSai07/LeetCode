@@ -5,7 +5,7 @@
     "name": "Ordered Set",
     "tagId": "61070"
   },
-  "updatedAt": "2026-12-16T05:01:56.251Z",
+  "updatedAt": "2026-12-16T05:33:57.891Z",
   "problems": [
     {
       "frontendId": "1606",
@@ -24,6 +24,26 @@
           "path": "1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.java",
           "sha": "7237c6c0de4a7fd6f7a6d29135bf0f6c6e458446",
           "lastSyncedAt": "2026-12-16T05:01:56.251Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2213",
+      "title": "Longest Substring of One Repeating Character",
+      "slug": "longest-substring-of-one-repeating-character",
+      "problemName": "2213-longest-substring-of-one-repeating-character",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-of-one-repeating-character/",
+      "folderPath": "2213-longest-substring-of-one-repeating-character/",
+      "readmePath": "2213-longest-substring-of-one-repeating-character/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2213-longest-substring-of-one-repeating-character.js",
+          "path": "2213-longest-substring-of-one-repeating-character/2213-longest-substring-of-one-repeating-character.js",
+          "sha": "555f7e5d439288885043fe37d6bfd4445d08a0fd",
+          "lastSyncedAt": "2026-12-16T05:33:57.891Z"
         }
       ]
     }
