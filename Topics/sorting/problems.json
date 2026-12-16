@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T05:35:23.907Z",
+  "updatedAt": "2026-12-16T05:35:57.053Z",
   "problems": [
     {
       "frontendId": "88",
@@ -264,6 +264,26 @@
           "path": "0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.java",
           "sha": "19b073a066c5df93cc50f4f1908a141dfb74b57a",
           "lastSyncedAt": "2026-12-16T05:03:41.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "628",
+      "title": "Maximum Product of Three Numbers",
+      "slug": "maximum-product-of-three-numbers",
+      "problemName": "0628-maximum-product-of-three-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-numbers/",
+      "folderPath": "0628-maximum-product-of-three-numbers/",
+      "readmePath": "0628-maximum-product-of-three-numbers/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0628-maximum-product-of-three-numbers.js",
+          "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.js",
+          "sha": "5c6b59b73e2978f6a786c738a88cc50587f3e7ae",
+          "lastSyncedAt": "2026-12-16T05:35:57.053Z"
         }
       ]
     },
