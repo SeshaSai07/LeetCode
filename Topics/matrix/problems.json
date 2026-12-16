@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-16T04:51:46.688Z",
+  "updatedAt": "2026-12-16T04:52:04.542Z",
   "problems": [
     {
       "frontendId": "1992",
@@ -24,6 +24,26 @@
           "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
           "sha": "ce0c3f116dd33c2c6eee749bab09b6fc1120af77",
           "lastSyncedAt": "2026-12-16T04:51:46.688Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "problemName": "2088-count-fertile-pyramids-in-a-land",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+      "folderPath": "2088-count-fertile-pyramids-in-a-land/",
+      "readmePath": "2088-count-fertile-pyramids-in-a-land/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2088-count-fertile-pyramids-in-a-land.java",
+          "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
+          "sha": "e075d23b960e556e0639dc858adaec1ee427aee7",
+          "lastSyncedAt": "2026-12-16T04:52:04.542Z"
         }
       ]
     }
