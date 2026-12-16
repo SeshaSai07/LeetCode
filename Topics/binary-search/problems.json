@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-16T05:37:27.047Z",
+  "updatedAt": "2026-12-16T05:41:17.511Z",
   "problems": [
     {
       "frontendId": "33",
@@ -324,6 +324,26 @@
           "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.js",
           "sha": "afe9488d92faf3b0daec01c9a1486d70ca169f4b",
           "lastSyncedAt": "2026-12-16T05:22:11.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3488",
+      "title": "Closest Equal Element Queries",
+      "slug": "closest-equal-element-queries",
+      "problemName": "3488-closest-equal-element-queries",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/closest-equal-element-queries/",
+      "folderPath": "3488-closest-equal-element-queries/",
+      "readmePath": "3488-closest-equal-element-queries/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3488-closest-equal-element-queries.js",
+          "path": "3488-closest-equal-element-queries/3488-closest-equal-element-queries.js",
+          "sha": "c9d3cbbd996ddab9652151d7d10f75f61567423b",
+          "lastSyncedAt": "2026-12-16T05:41:17.511Z"
         }
       ]
     },
