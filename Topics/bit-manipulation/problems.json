@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-16T05:05:57.406Z",
+  "updatedAt": "2026-12-16T05:08:25.807Z",
   "problems": [
     {
       "frontendId": "268",
@@ -24,6 +24,26 @@
           "path": "0268-missing-number/0268-missing-number.js",
           "sha": "3d438ab467e03438703842058e4a3862799f670e",
           "lastSyncedAt": "2026-12-16T04:57:10.236Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2897",
+      "title": "Apply Operations on Array to Maximize Sum of Squares",
+      "slug": "apply-operations-on-array-to-maximize-sum-of-squares",
+      "problemName": "2897-apply-operations-on-array-to-maximize-sum-of-squares",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/",
+      "folderPath": "2897-apply-operations-on-array-to-maximize-sum-of-squares/",
+      "readmePath": "2897-apply-operations-on-array-to-maximize-sum-of-squares/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2897-apply-operations-on-array-to-maximize-sum-of-squares.js",
+          "path": "2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.js",
+          "sha": "3ce4a7b86a5713915d667d37157842802c1286eb",
+          "lastSyncedAt": "2026-12-16T05:08:25.807Z"
         }
       ]
     },
