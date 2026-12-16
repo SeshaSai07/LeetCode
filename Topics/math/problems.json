@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T04:58:48.263Z",
+  "updatedAt": "2026-12-16T04:59:06.441Z",
   "problems": [
     {
       "frontendId": "189",
@@ -64,6 +64,26 @@
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
           "sha": "74dbc618238bdf8ed759afd6e8c1eb03a59ec14f",
           "lastSyncedAt": "2026-12-16T04:55:02.731Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1352",
+      "title": "Product of the Last K Numbers",
+      "slug": "product-of-the-last-k-numbers",
+      "problemName": "1352-product-of-the-last-k-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-the-last-k-numbers/",
+      "folderPath": "1352-product-of-the-last-k-numbers/",
+      "readmePath": "1352-product-of-the-last-k-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1352-product-of-the-last-k-numbers.java",
+          "path": "1352-product-of-the-last-k-numbers/1352-product-of-the-last-k-numbers.java",
+          "sha": "557474785fa4eb8e582895f16a677779e793b13c",
+          "lastSyncedAt": "2026-12-16T04:59:06.441Z"
         }
       ]
     },
