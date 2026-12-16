@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:32:53.031Z",
+  "updatedAt": "2026-12-16T05:33:07.809Z",
   "problems": [
     {
       "frontendId": "189",
@@ -384,6 +384,26 @@
           "path": "1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.js",
           "sha": "d1406636edb0a06546aa581bac1b10435f650f62",
           "lastSyncedAt": "2026-12-16T05:27:15.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2029",
+      "title": "Stone Game IX",
+      "slug": "stone-game-ix",
+      "problemName": "2029-stone-game-ix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-ix/",
+      "folderPath": "2029-stone-game-ix/",
+      "readmePath": "2029-stone-game-ix/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2029-stone-game-ix.js",
+          "path": "2029-stone-game-ix/2029-stone-game-ix.js",
+          "sha": "0c0e9d7b896ba23d2ea5045004c0002c498f1655",
+          "lastSyncedAt": "2026-12-16T05:33:07.809Z"
         }
       ]
     },
