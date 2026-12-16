@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:27:02.498Z",
+  "updatedAt": "2026-12-16T05:27:15.744Z",
   "problems": [
     {
       "frontendId": "26",
@@ -944,6 +944,26 @@
           "path": "1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.js",
           "sha": "0154204783a7c811ca10233f71d4cc81eb34c514",
           "lastSyncedAt": "2026-12-16T05:26:25.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1979",
+      "title": "Find Greatest Common Divisor of Array",
+      "slug": "find-greatest-common-divisor-of-array",
+      "problemName": "1979-find-greatest-common-divisor-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/",
+      "folderPath": "1979-find-greatest-common-divisor-of-array/",
+      "readmePath": "1979-find-greatest-common-divisor-of-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1979-find-greatest-common-divisor-of-array.js",
+          "path": "1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.js",
+          "sha": "d1406636edb0a06546aa581bac1b10435f650f62",
+          "lastSyncedAt": "2026-12-16T05:27:15.744Z"
         }
       ]
     },
