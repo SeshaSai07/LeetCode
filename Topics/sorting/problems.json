@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T05:37:37.240Z",
+  "updatedAt": "2026-12-16T05:40:25.588Z",
   "problems": [
     {
       "frontendId": "88",
@@ -584,6 +584,26 @@
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.java",
           "sha": "c468908b427184846e43b8ba6be997999881de7c",
           "lastSyncedAt": "2026-12-16T05:02:45.398Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2751",
+      "title": "Robot Collisions",
+      "slug": "robot-collisions",
+      "problemName": "2751-robot-collisions",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/robot-collisions/",
+      "folderPath": "2751-robot-collisions/",
+      "readmePath": "2751-robot-collisions/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2751-robot-collisions.js",
+          "path": "2751-robot-collisions/2751-robot-collisions.js",
+          "sha": "e567140293487aa4b1c824742db556116f77670f",
+          "lastSyncedAt": "2026-12-16T05:40:25.588Z"
         }
       ]
     },
