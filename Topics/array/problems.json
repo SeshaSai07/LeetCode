@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:05:57.406Z",
+  "updatedAt": "2026-12-16T05:06:07.567Z",
   "problems": [
     {
       "frontendId": "26",
@@ -844,6 +844,26 @@
           "path": "3934-smallest-unique-subarray/3934-smallest-unique-subarray.java",
           "sha": "e233d888666f825fe3b85f7ca4acd17f432115ad",
           "lastSyncedAt": "2026-12-16T04:58:24.877Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3942",
+      "title": "Minimum Operations to Sort a Permutation",
+      "slug": "minimum-operations-to-sort-a-permutation",
+      "problemName": "3942-minimum-operations-to-sort-a-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/",
+      "folderPath": "3942-minimum-operations-to-sort-a-permutation/",
+      "readmePath": "3942-minimum-operations-to-sort-a-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3942-minimum-operations-to-sort-a-permutation.java",
+          "path": "3942-minimum-operations-to-sort-a-permutation/3942-minimum-operations-to-sort-a-permutation.java",
+          "sha": "778fd4c24b2a3febb34479b11a4c7174ec38fa34",
+          "lastSyncedAt": "2026-12-16T05:06:07.567Z"
         }
       ]
     },
