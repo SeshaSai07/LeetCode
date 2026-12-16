@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:14:03.747Z",
+  "updatedAt": "2026-12-16T05:14:20.937Z",
   "problems": [
     {
       "frontendId": "22",
@@ -384,6 +384,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.js",
           "sha": "8ef92aea372d71a19ab2faaa83ad6266c08b656a",
           "lastSyncedAt": "2026-12-16T05:13:50.448Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2085",
+      "title": "Count Common Words With One Occurrence",
+      "slug": "count-common-words-with-one-occurrence",
+      "problemName": "2085-count-common-words-with-one-occurrence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-common-words-with-one-occurrence/",
+      "folderPath": "2085-count-common-words-with-one-occurrence/",
+      "readmePath": "2085-count-common-words-with-one-occurrence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2085-count-common-words-with-one-occurrence.js",
+          "path": "2085-count-common-words-with-one-occurrence/2085-count-common-words-with-one-occurrence.js",
+          "sha": "11f1cd032f750644c674c735054025b640157167",
+          "lastSyncedAt": "2026-12-16T05:14:20.937Z"
         }
       ]
     },
