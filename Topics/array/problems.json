@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:40:41.571Z",
+  "updatedAt": "2026-12-16T05:40:55.701Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1864,6 +1864,26 @@
           "path": "3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.js",
           "sha": "80222a65100d59564b6c59dcc50d93b7caab069a",
           "lastSyncedAt": "2026-12-16T05:31:34.050Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3190",
+      "title": "Find Minimum Operations to Make All Elements Divisible by Three",
+      "slug": "find-minimum-operations-to-make-all-elements-divisible-by-three",
+      "problemName": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/",
+      "folderPath": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three/",
+      "readmePath": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three.js",
+          "path": "3190-find-minimum-operations-to-make-all-elements-divisible-by-three/3190-find-minimum-operations-to-make-all-elements-divisible-by-three.js",
+          "sha": "6631e6014781b7176f0b99e01be2c2770761433d",
+          "lastSyncedAt": "2026-12-16T05:40:55.701Z"
         }
       ]
     },
