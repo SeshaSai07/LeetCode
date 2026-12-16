@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-16T05:09:24.796Z",
+  "updatedAt": "2026-12-16T05:09:30.635Z",
   "problems": [
     {
       "frontendId": "596",
@@ -64,6 +64,26 @@
           "path": "0620-not-boring-movies/0620-not-boring-movies.sql",
           "sha": "5dc47811796b63a9ef0f344740096152cc138111",
           "lastSyncedAt": "2026-12-16T05:08:39.039Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1141",
+      "title": "User Activity for the Past 30 Days I",
+      "slug": "user-activity-for-the-past-30-days-i",
+      "problemName": "1141-user-activity-for-the-past-30-days-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/user-activity-for-the-past-30-days-i/",
+      "folderPath": "1141-user-activity-for-the-past-30-days-i/",
+      "readmePath": "1141-user-activity-for-the-past-30-days-i/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1141-user-activity-for-the-past-30-days-i.sql",
+          "path": "1141-user-activity-for-the-past-30-days-i/1141-user-activity-for-the-past-30-days-i.sql",
+          "sha": "69848a8eac63a5b9506c1cb883bb6e68987103d9",
+          "lastSyncedAt": "2026-12-16T05:09:30.635Z"
         }
       ]
     },
