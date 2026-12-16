@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-16T04:58:11.361Z",
+  "updatedAt": "2026-12-16T05:00:00.024Z",
   "problems": [
     {
       "frontendId": "179",
@@ -44,6 +44,26 @@
           "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
           "sha": "e65019a7a0b5a3618ba7038cb0a6c40211fcb2fe",
           "lastSyncedAt": "2026-12-16T04:53:26.574Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2567",
+      "title": "Minimum Score by Changing Two Elements",
+      "slug": "minimum-score-by-changing-two-elements",
+      "problemName": "2567-minimum-score-by-changing-two-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-score-by-changing-two-elements/",
+      "folderPath": "2567-minimum-score-by-changing-two-elements/",
+      "readmePath": "2567-minimum-score-by-changing-two-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2567-minimum-score-by-changing-two-elements.java",
+          "path": "2567-minimum-score-by-changing-two-elements/2567-minimum-score-by-changing-two-elements.java",
+          "sha": "7a61f2163d2624b68d02f18aa5fa2dff4f6f6caa",
+          "lastSyncedAt": "2026-12-16T05:00:00.024Z"
         }
       ]
     },
