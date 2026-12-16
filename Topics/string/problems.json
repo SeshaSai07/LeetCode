@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:40:03.802Z",
+  "updatedAt": "2026-12-16T05:41:57.753Z",
   "problems": [
     {
       "frontendId": "12",
@@ -1164,6 +1164,26 @@
           "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.js",
           "sha": "b38107df7f2d929bb5abdd84f04327a58efc92e2",
           "lastSyncedAt": "2026-12-16T05:21:04.328Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2515",
+      "title": "Shortest Distance to Target String in a Circular Array",
+      "slug": "shortest-distance-to-target-string-in-a-circular-array",
+      "problemName": "2515-shortest-distance-to-target-string-in-a-circular-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/",
+      "folderPath": "2515-shortest-distance-to-target-string-in-a-circular-array/",
+      "readmePath": "2515-shortest-distance-to-target-string-in-a-circular-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2515-shortest-distance-to-target-string-in-a-circular-array.js",
+          "path": "2515-shortest-distance-to-target-string-in-a-circular-array/2515-shortest-distance-to-target-string-in-a-circular-array.js",
+          "sha": "c4dfee2993394e2ac5894dcad5922c7559a8b471",
+          "lastSyncedAt": "2026-12-16T05:41:57.753Z"
         }
       ]
     },
