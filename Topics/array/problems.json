@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:38:10.059Z",
+  "updatedAt": "2026-12-16T05:38:31.940Z",
   "problems": [
     {
       "frontendId": "26",
@@ -604,6 +604,26 @@
           "path": "0835-image-overlap/0835-image-overlap.js",
           "sha": "6c7d278a883ce60f0b928c3619b3d6beca666a9e",
           "lastSyncedAt": "2026-12-16T05:22:00.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "877",
+      "title": "Stone Game",
+      "slug": "stone-game",
+      "problemName": "0877-stone-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+      "folderPath": "0877-stone-game/",
+      "readmePath": "0877-stone-game/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0877-stone-game.js",
+          "path": "0877-stone-game/0877-stone-game.js",
+          "sha": "2abeb187877ac341fcf649142dfff407e1d95f94",
+          "lastSyncedAt": "2026-12-16T05:38:31.940Z"
         }
       ]
     },
