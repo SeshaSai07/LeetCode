@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2026-12-16T04:52:14.018Z",
+  "problems": [
+    {
+      "frontendId": "1844",
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "problemName": "1844-replace-all-digits-with-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+      "folderPath": "1844-replace-all-digits-with-characters/",
+      "readmePath": "1844-replace-all-digits-with-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1844-replace-all-digits-with-characters.java",
+          "path": "1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.java",
+          "sha": "d24fdeb9787f891ea6b2d3d2e32fb947803c4a2f",
+          "lastSyncedAt": "2026-12-16T04:52:14.018Z"
+        }
+      ]
+    }
+  ]
+}
