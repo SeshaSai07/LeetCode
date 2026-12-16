@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-16T04:52:49.371Z",
+  "updatedAt": "2026-12-16T04:53:58.363Z",
   "problems": [
     {
       "frontendId": "2295",
@@ -24,6 +24,26 @@
           "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "4e5a9b14c15db09825dc761d20c4fd965594ae18",
           "lastSyncedAt": "2026-12-16T04:52:49.371Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "problemName": "3561-resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+      "folderPath": "3561-resulting-string-after-adjacent-removals/",
+      "readmePath": "3561-resulting-string-after-adjacent-removals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3561-resulting-string-after-adjacent-removals.java",
+          "path": "3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java",
+          "sha": "4d4be7df85d61a943c55239e29a8bfe596d8f0af",
+          "lastSyncedAt": "2026-12-16T04:53:58.363Z"
         }
       ]
     }
