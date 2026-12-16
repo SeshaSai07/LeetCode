@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:19:36.756Z",
+  "updatedAt": "2026-12-16T05:20:28.676Z",
   "problems": [
     {
       "frontendId": "26",
@@ -484,6 +484,26 @@
           "path": "1436-destination-city/1436-destination-city.js",
           "sha": "adf2097716ae6d66ef82fe5d9d23b8b0535714ed",
           "lastSyncedAt": "2026-12-16T05:14:56.268Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1477",
+      "title": "Find Two Non-overlapping Sub-arrays Each With Target Sum",
+      "slug": "find-two-non-overlapping-sub-arrays-each-with-target-sum",
+      "problemName": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/",
+      "folderPath": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/",
+      "readmePath": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.js",
+          "path": "1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.js",
+          "sha": "b7acfdb94295fbefb4f1c8a04ed3bb14f1509811",
+          "lastSyncedAt": "2026-12-16T05:20:28.676Z"
         }
       ]
     },
