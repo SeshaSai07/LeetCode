@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:00:51.878Z",
+  "updatedAt": "2026-12-16T05:01:03.724Z",
   "problems": [
     {
       "frontendId": "26",
@@ -424,6 +424,26 @@
           "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "1f2b4ee9f048e6ed87f83892e7e9d1c0175a4f98",
           "lastSyncedAt": "2026-12-16T04:58:48.263Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3420",
+      "title": "Count Non-Decreasing Subarrays After K Operations",
+      "slug": "count-non-decreasing-subarrays-after-k-operations",
+      "problemName": "3420-count-non-decreasing-subarrays-after-k-operations",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/",
+      "folderPath": "3420-count-non-decreasing-subarrays-after-k-operations/",
+      "readmePath": "3420-count-non-decreasing-subarrays-after-k-operations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3420-count-non-decreasing-subarrays-after-k-operations.java",
+          "path": "3420-count-non-decreasing-subarrays-after-k-operations/3420-count-non-decreasing-subarrays-after-k-operations.java",
+          "sha": "74e56dddf46da051be026c05a3650dcffb22913f",
+          "lastSyncedAt": "2026-12-16T05:01:03.724Z"
         }
       ]
     },
