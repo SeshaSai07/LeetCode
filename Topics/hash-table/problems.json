@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:22:30.028Z",
+  "updatedAt": "2026-12-16T05:22:58.906Z",
   "problems": [
     {
       "frontendId": "242",
@@ -104,6 +104,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.js",
           "sha": "91eea6458e8cd903dc7d262f6d8f9070350770a0",
           "lastSyncedAt": "2026-12-16T04:57:48.626Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "0383-ransom-note/",
+      "readmePath": "0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0383-ransom-note.js",
+          "path": "0383-ransom-note/0383-ransom-note.js",
+          "sha": "8e93cf83173d6a65fb53de67b3101e46ecbcc2fc",
+          "lastSyncedAt": "2026-12-16T05:22:58.906Z"
         }
       ]
     },
