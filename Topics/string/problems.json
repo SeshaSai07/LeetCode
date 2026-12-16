@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:12:53.108Z",
+  "updatedAt": "2026-12-16T05:13:25.645Z",
   "problems": [
+    {
+      "frontendId": "32",
+      "title": "Longest Valid Parentheses",
+      "slug": "longest-valid-parentheses",
+      "problemName": "0032-longest-valid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-valid-parentheses/",
+      "folderPath": "0032-longest-valid-parentheses/",
+      "readmePath": "0032-longest-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0032-longest-valid-parentheses.js",
+          "path": "0032-longest-valid-parentheses/0032-longest-valid-parentheses.js",
+          "sha": "3fd3fa3dbdc96236bfba2f28697d901fddc3e67f",
+          "lastSyncedAt": "2026-12-16T05:13:25.645Z"
+        }
+      ]
+    },
     {
       "frontendId": "125",
       "title": "Valid Palindrome",
