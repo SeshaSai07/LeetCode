@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:11:43.055Z",
+  "updatedAt": "2026-12-16T05:13:09.728Z",
   "problems": [
     {
       "frontendId": "242",
@@ -84,6 +84,26 @@
           "path": "0409-longest-palindrome/0409-longest-palindrome.js",
           "sha": "717c0a88304acb054bb4088a7da1dfddb47f7eaa",
           "lastSyncedAt": "2026-12-16T05:11:30.442Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "0645-set-mismatch/",
+      "readmePath": "0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0645-set-mismatch.js",
+          "path": "0645-set-mismatch/0645-set-mismatch.js",
+          "sha": "cde6aab512005342c942f341036fb0a428dae9bc",
+          "lastSyncedAt": "2026-12-16T05:13:09.728Z"
         }
       ]
     },
