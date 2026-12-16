@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:44:22.065Z",
+  "updatedAt": "2026-12-16T05:45:08.865Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "0012-integer-to-roman/0012-integer-to-roman.js",
           "sha": "fc6230bdd78defa25a4144cf12639f17d0cb673a",
           "lastSyncedAt": "2026-12-16T05:38:19.037Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "0013-roman-to-integer/",
+      "readmePath": "0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0013-roman-to-integer.js",
+          "path": "0013-roman-to-integer/0013-roman-to-integer.js",
+          "sha": "9da516031dc92d4856c3817aa851881349bccb34",
+          "lastSyncedAt": "2026-12-16T05:45:08.865Z"
         }
       ]
     },
