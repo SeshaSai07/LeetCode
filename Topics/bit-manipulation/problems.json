@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-16T05:34:14.515Z",
+  "updatedAt": "2026-12-16T05:40:03.802Z",
   "problems": [
     {
       "frontendId": "67",
@@ -144,6 +144,26 @@
           "path": "1386-cinema-seat-allocation/1386-cinema-seat-allocation.js",
           "sha": "96743b49f3a97f124015f42487dca3d0e44dd3cb",
           "lastSyncedAt": "2026-12-16T05:32:16.290Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1930",
+      "title": "Unique Length-3 Palindromic Subsequences",
+      "slug": "unique-length-3-palindromic-subsequences",
+      "problemName": "1930-unique-length-3-palindromic-subsequences",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-length-3-palindromic-subsequences/",
+      "folderPath": "1930-unique-length-3-palindromic-subsequences/",
+      "readmePath": "1930-unique-length-3-palindromic-subsequences/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1930-unique-length-3-palindromic-subsequences.js",
+          "path": "1930-unique-length-3-palindromic-subsequences/1930-unique-length-3-palindromic-subsequences.js",
+          "sha": "9be34baf861f7cf2c5d62ee9037daf97de1d8391",
+          "lastSyncedAt": "2026-12-16T05:40:03.802Z"
         }
       ]
     },
