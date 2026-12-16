@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:05:48.198Z",
+  "updatedAt": "2026-12-16T05:06:13.700Z",
   "problems": [
     {
       "frontendId": "125",
@@ -324,6 +324,26 @@
           "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.js",
           "sha": "8343b4deb063ae6d2f6a5e80740d6889e1a71a23",
           "lastSyncedAt": "2026-12-16T05:04:31.575Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3863",
+      "title": "Minimum Operations to Sort a String",
+      "slug": "minimum-operations-to-sort-a-string",
+      "problemName": "3863-minimum-operations-to-sort-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-sort-a-string/",
+      "folderPath": "3863-minimum-operations-to-sort-a-string/",
+      "readmePath": "3863-minimum-operations-to-sort-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3863-minimum-operations-to-sort-a-string.java",
+          "path": "3863-minimum-operations-to-sort-a-string/3863-minimum-operations-to-sort-a-string.java",
+          "sha": "fbeadb8ddffc4394eb40db97878685a840b7dcd4",
+          "lastSyncedAt": "2026-12-16T05:06:13.700Z"
         }
       ]
     },
