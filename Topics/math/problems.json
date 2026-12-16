@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:06:46.875Z",
+  "updatedAt": "2026-12-16T05:07:52.620Z",
   "problems": [
     {
       "frontendId": "189",
@@ -244,6 +244,26 @@
           "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "sha": "7c8a281ec3d72fd6b5a79fcf302e1d10fc50678a",
           "lastSyncedAt": "2026-12-16T05:03:13.668Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3723",
+      "title": "Maximize Sum of Squares of Digits",
+      "slug": "maximize-sum-of-squares-of-digits",
+      "problemName": "3723-maximize-sum-of-squares-of-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-squares-of-digits/",
+      "folderPath": "3723-maximize-sum-of-squares-of-digits/",
+      "readmePath": "3723-maximize-sum-of-squares-of-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3723-maximize-sum-of-squares-of-digits.java",
+          "path": "3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.java",
+          "sha": "3f82d7a2dfc8efcdf3d5f0c2d1e92bcad509b7b3",
+          "lastSyncedAt": "2026-12-16T05:07:52.620Z"
         }
       ]
     },
