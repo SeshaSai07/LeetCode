@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:35:57.053Z",
+  "updatedAt": "2026-12-16T05:36:23.827Z",
   "problems": [
     {
       "frontendId": "67",
@@ -644,6 +644,26 @@
           "path": "3525-find-x-value-of-array-ii/3525-find-x-value-of-array-ii.js",
           "sha": "ca8f0b04127c8cfb682c30641572a965ea7d7d1a",
           "lastSyncedAt": "2026-12-16T05:19:21.269Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3536",
+      "title": "Maximum Product of Two Digits",
+      "slug": "maximum-product-of-two-digits",
+      "problemName": "3536-maximum-product-of-two-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-two-digits/",
+      "folderPath": "3536-maximum-product-of-two-digits/",
+      "readmePath": "3536-maximum-product-of-two-digits/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3536-maximum-product-of-two-digits.js",
+          "path": "3536-maximum-product-of-two-digits/3536-maximum-product-of-two-digits.js",
+          "sha": "739df01cda46ded69912b6a0bd4c17e184c4faae",
+          "lastSyncedAt": "2026-12-16T05:36:23.827Z"
         }
       ]
     },
