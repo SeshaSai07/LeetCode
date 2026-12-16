@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:23:43.450Z",
+  "updatedAt": "2026-12-16T05:25:11.049Z",
   "problems": [
     {
       "frontendId": "169",
@@ -724,6 +724,26 @@
           "path": "2916-subarrays-distinct-element-sum-of-squares-ii/2916-subarrays-distinct-element-sum-of-squares-ii.java",
           "sha": "cf73dc018ab2ca7e211b52ba87755d58b75020a2",
           "lastSyncedAt": "2026-12-16T05:07:39.026Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3005",
+      "title": "Count Elements With Maximum Frequency",
+      "slug": "count-elements-with-maximum-frequency",
+      "problemName": "3005-count-elements-with-maximum-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-elements-with-maximum-frequency/",
+      "folderPath": "3005-count-elements-with-maximum-frequency/",
+      "readmePath": "3005-count-elements-with-maximum-frequency/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3005-count-elements-with-maximum-frequency.js",
+          "path": "3005-count-elements-with-maximum-frequency/3005-count-elements-with-maximum-frequency.js",
+          "sha": "36363b0ceb17b17174c9b9b444aa6fc443dff900",
+          "lastSyncedAt": "2026-12-16T05:25:11.049Z"
         }
       ]
     },
