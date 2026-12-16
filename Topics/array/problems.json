@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:05:15.974Z",
+  "updatedAt": "2026-12-16T05:05:33.447Z",
   "problems": [
     {
       "frontendId": "26",
@@ -184,6 +184,26 @@
           "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "4fed54ceb83409e2a9e3aa8c20c1fb2e1b7e21fe",
           "lastSyncedAt": "2026-12-16T04:54:39.086Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1254",
+      "title": "Number of Closed Islands",
+      "slug": "number-of-closed-islands",
+      "problemName": "1254-number-of-closed-islands",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-closed-islands/",
+      "folderPath": "1254-number-of-closed-islands/",
+      "readmePath": "1254-number-of-closed-islands/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1254-number-of-closed-islands.java",
+          "path": "1254-number-of-closed-islands/1254-number-of-closed-islands.java",
+          "sha": "95c93e73dc2a123c46cb01434a2f363cd6f8f4f7",
+          "lastSyncedAt": "2026-12-16T05:05:33.447Z"
         }
       ]
     },
