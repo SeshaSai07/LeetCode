@@ -5,8 +5,28 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-16T05:01:03.724Z",
+  "updatedAt": "2026-12-16T05:39:14.489Z",
   "problems": [
+    {
+      "frontendId": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "problemName": "0387-first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+      "folderPath": "0387-first-unique-character-in-a-string/",
+      "readmePath": "0387-first-unique-character-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0387-first-unique-character-in-a-string.js",
+          "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.js",
+          "sha": "364ad6fc369c1d9b9b70425ee5cfeef2306e5c5d",
+          "lastSyncedAt": "2026-12-16T05:39:14.489Z"
+        }
+      ]
+    },
     {
       "frontendId": "3420",
       "title": "Count Non-Decreasing Subarrays After K Operations",
