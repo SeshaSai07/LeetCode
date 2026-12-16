@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:22:00.530Z",
+  "updatedAt": "2026-12-16T05:22:11.607Z",
   "problems": [
     {
       "frontendId": "26",
@@ -1184,6 +1184,26 @@
           "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "1f2b4ee9f048e6ed87f83892e7e9d1c0175a4f98",
           "lastSyncedAt": "2026-12-16T04:58:48.263Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3414",
+      "title": "Maximum Score of Non-overlapping Intervals",
+      "slug": "maximum-score-of-non-overlapping-intervals",
+      "problemName": "3414-maximum-score-of-non-overlapping-intervals",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/",
+      "folderPath": "3414-maximum-score-of-non-overlapping-intervals/",
+      "readmePath": "3414-maximum-score-of-non-overlapping-intervals/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3414-maximum-score-of-non-overlapping-intervals.js",
+          "path": "3414-maximum-score-of-non-overlapping-intervals/3414-maximum-score-of-non-overlapping-intervals.js",
+          "sha": "afe9488d92faf3b0daec01c9a1486d70ca169f4b",
+          "lastSyncedAt": "2026-12-16T05:22:11.607Z"
         }
       ]
     },
