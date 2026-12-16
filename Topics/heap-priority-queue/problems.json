@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-16T05:16:41.030Z",
+  "updatedAt": "2026-12-16T05:35:23.907Z",
   "problems": [
     {
       "frontendId": "347",
@@ -44,6 +44,26 @@
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.js",
           "sha": "749cfd4ed33c55d881ddd2d5512c0250d61031ee",
           "lastSyncedAt": "2026-12-16T05:15:54.030Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1464",
+      "title": "Maximum Product of Two Elements in an Array",
+      "slug": "maximum-product-of-two-elements-in-an-array",
+      "problemName": "1464-maximum-product-of-two-elements-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/",
+      "folderPath": "1464-maximum-product-of-two-elements-in-an-array/",
+      "readmePath": "1464-maximum-product-of-two-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1464-maximum-product-of-two-elements-in-an-array.js",
+          "path": "1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.js",
+          "sha": "9ff58f61994b3235df0ddb2658eb13b79e17a511",
+          "lastSyncedAt": "2026-12-16T05:35:23.907Z"
         }
       ]
     },
