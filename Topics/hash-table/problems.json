@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:14:56.268Z",
+  "updatedAt": "2026-12-16T05:15:07.955Z",
   "problems": [
     {
       "frontendId": "242",
@@ -104,6 +104,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.js",
           "sha": "cde6aab512005342c942f341036fb0a428dae9bc",
           "lastSyncedAt": "2026-12-16T05:13:09.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "771",
+      "title": "Jewels and Stones",
+      "slug": "jewels-and-stones",
+      "problemName": "0771-jewels-and-stones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/jewels-and-stones/",
+      "folderPath": "0771-jewels-and-stones/",
+      "readmePath": "0771-jewels-and-stones/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0771-jewels-and-stones.js",
+          "path": "0771-jewels-and-stones/0771-jewels-and-stones.js",
+          "sha": "8470c7513097dc0b880d03a164da463c218ac32c",
+          "lastSyncedAt": "2026-12-16T05:15:07.955Z"
         }
       ]
     },
