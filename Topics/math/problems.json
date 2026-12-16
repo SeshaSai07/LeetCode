@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:36:49.629Z",
+  "updatedAt": "2026-12-16T05:36:58.566Z",
   "problems": [
     {
       "frontendId": "67",
@@ -544,6 +544,26 @@
           "path": "3116-kth-smallest-amount-with-single-denomination-combination/3116-kth-smallest-amount-with-single-denomination-combination.js",
           "sha": "80222a65100d59564b6c59dcc50d93b7caab069a",
           "lastSyncedAt": "2026-12-16T05:31:34.050Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3345",
+      "title": "Smallest Divisible Digit Product I",
+      "slug": "smallest-divisible-digit-product-i",
+      "problemName": "3345-smallest-divisible-digit-product-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-divisible-digit-product-i/",
+      "folderPath": "3345-smallest-divisible-digit-product-i/",
+      "readmePath": "3345-smallest-divisible-digit-product-i/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3345-smallest-divisible-digit-product-i.js",
+          "path": "3345-smallest-divisible-digit-product-i/3345-smallest-divisible-digit-product-i.js",
+          "sha": "33f44cff793520a08c5e4b0da7682919cb2b67a4",
+          "lastSyncedAt": "2026-12-16T05:36:58.566Z"
         }
       ]
     },
