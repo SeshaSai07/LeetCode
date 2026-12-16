@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T04:55:38.673Z",
+  "updatedAt": "2026-12-16T04:56:02.043Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -204,6 +204,26 @@
           "path": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java",
           "sha": "c8c81586b7ffe35b5d4dc3f44f56058f3c6bad52",
           "lastSyncedAt": "2026-12-16T04:51:34.747Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3947",
+      "title": "Maximum Number of Items From Sale II",
+      "slug": "maximum-number-of-items-from-sale-ii",
+      "problemName": "3947-maximum-number-of-items-from-sale-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+      "folderPath": "3947-maximum-number-of-items-from-sale-ii/",
+      "readmePath": "3947-maximum-number-of-items-from-sale-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3947-maximum-number-of-items-from-sale-ii.java",
+          "path": "3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.java",
+          "sha": "95c5bbbc91ca4561e2c4502b17130b304d0fcd9f",
+          "lastSyncedAt": "2026-12-16T04:56:02.043Z"
         }
       ]
     }
