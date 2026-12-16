@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:20:28.676Z",
+  "updatedAt": "2026-12-16T05:21:19.366Z",
   "problems": [
     {
       "frontendId": "26",
@@ -624,6 +624,26 @@
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.js",
           "sha": "fb90e82900fce79826614dba2d0f09703cc534d2",
           "lastSyncedAt": "2026-12-16T05:11:57.779Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1748-sum-of-unique-elements.js",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.js",
+          "sha": "5280626c09f2bbbce9af94855549b21811752421",
+          "lastSyncedAt": "2026-12-16T05:21:19.366Z"
         }
       ]
     },
