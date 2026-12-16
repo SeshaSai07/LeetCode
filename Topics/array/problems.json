@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T04:57:48.626Z",
+  "updatedAt": "2026-12-16T04:58:04.017Z",
   "problems": [
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0026-remove-duplicates-from-sorted-array.js",
+          "path": "0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.js",
+          "sha": "bc3e0a086bf86e12bfc6e746596a64cd2b030783",
+          "lastSyncedAt": "2026-12-16T04:58:04.017Z"
+        }
+      ]
+    },
     {
       "frontendId": "189",
       "title": "Rotate Array",
