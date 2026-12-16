@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:41:29.215Z",
+  "updatedAt": "2026-12-16T05:41:43.311Z",
   "problems": [
     {
       "frontendId": "26",
@@ -584,6 +584,26 @@
           "path": "0704-binary-search/0704-binary-search.js",
           "sha": "c041e79629bc7e644af70ee2b5d42c3176a372a2",
           "lastSyncedAt": "2026-12-16T05:24:16.033Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "717",
+      "title": "1-bit and 2-bit Characters",
+      "slug": "1-bit-and-2-bit-characters",
+      "problemName": "0717-1-bit-and-2-bit-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/1-bit-and-2-bit-characters/",
+      "folderPath": "0717-1-bit-and-2-bit-characters/",
+      "readmePath": "0717-1-bit-and-2-bit-characters/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0717-1-bit-and-2-bit-characters.js",
+          "path": "0717-1-bit-and-2-bit-characters/0717-1-bit-and-2-bit-characters.js",
+          "sha": "31297fd33c7bc943a8201c86b3ad514f0b9c3a60",
+          "lastSyncedAt": "2026-12-16T05:41:43.311Z"
         }
       ]
     },
