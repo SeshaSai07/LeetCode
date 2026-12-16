@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:11:30.442Z",
+  "updatedAt": "2026-12-16T05:11:43.055Z",
   "problems": [
     {
       "frontendId": "242",
@@ -184,6 +184,26 @@
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "df10b8df0cb833cee8cea5acbca8aed64533fdea",
           "lastSyncedAt": "2026-12-16T04:53:03.226Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2418",
+      "title": "Sort the People",
+      "slug": "sort-the-people",
+      "problemName": "2418-sort-the-people",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-people/",
+      "folderPath": "2418-sort-the-people/",
+      "readmePath": "2418-sort-the-people/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2418-sort-the-people.js",
+          "path": "2418-sort-the-people/2418-sort-the-people.js",
+          "sha": "9942775e5705809fc6da11437b338083600cb192",
+          "lastSyncedAt": "2026-12-16T05:11:43.055Z"
         }
       ]
     },
