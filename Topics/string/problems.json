@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:11:43.055Z",
+  "updatedAt": "2026-12-16T05:11:57.779Z",
   "problems": [
     {
       "frontendId": "125",
@@ -224,6 +224,26 @@
           "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.js",
           "sha": "3eb702918c505ef1189a239fbeaed346f669a5fa",
           "lastSyncedAt": "2026-12-16T05:09:42.911Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1662",
+      "title": "Check If Two String Arrays are Equivalent",
+      "slug": "check-if-two-string-arrays-are-equivalent",
+      "problemName": "1662-check-if-two-string-arrays-are-equivalent",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/",
+      "folderPath": "1662-check-if-two-string-arrays-are-equivalent/",
+      "readmePath": "1662-check-if-two-string-arrays-are-equivalent/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1662-check-if-two-string-arrays-are-equivalent.js",
+          "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.js",
+          "sha": "fb90e82900fce79826614dba2d0f09703cc534d2",
+          "lastSyncedAt": "2026-12-16T05:11:57.779Z"
         }
       ]
     },
