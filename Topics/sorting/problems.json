@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T05:16:27.607Z",
+  "updatedAt": "2026-12-16T05:16:41.030Z",
   "problems": [
     {
       "frontendId": "179",
@@ -64,6 +64,26 @@
           "path": "0268-missing-number/0268-missing-number.js",
           "sha": "3d438ab467e03438703842058e4a3862799f670e",
           "lastSyncedAt": "2026-12-16T04:57:10.236Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "0347-top-k-frequent-elements/",
+      "readmePath": "0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0347-top-k-frequent-elements.js",
+          "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.js",
+          "sha": "7ae8e71cfad6fc3e2c8b22c2ba645eac01ef3899",
+          "lastSyncedAt": "2026-12-16T05:16:41.030Z"
         }
       ]
     },
