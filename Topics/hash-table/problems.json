@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:34:29.223Z",
+  "updatedAt": "2026-12-16T05:34:47.664Z",
   "problems": [
     {
       "frontendId": "169",
@@ -824,6 +824,26 @@
           "path": "2958-length-of-longest-subarray-with-at-most-k-frequency/2958-length-of-longest-subarray-with-at-most-k-frequency.js",
           "sha": "b528b84ee4b53428a3a1c8a49166dd255799d46a",
           "lastSyncedAt": "2026-12-16T05:34:29.223Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2996",
+      "title": "Smallest Missing Integer Greater Than Sequential Prefix Sum",
+      "slug": "smallest-missing-integer-greater-than-sequential-prefix-sum",
+      "problemName": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/",
+      "folderPath": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum/",
+      "readmePath": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum.js",
+          "path": "2996-smallest-missing-integer-greater-than-sequential-prefix-sum/2996-smallest-missing-integer-greater-than-sequential-prefix-sum.js",
+          "sha": "ecb06f54bec7232b374e6daf918d1ade81283c27",
+          "lastSyncedAt": "2026-12-16T05:34:47.664Z"
         }
       ]
     },
