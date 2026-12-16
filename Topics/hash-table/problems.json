@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:40:03.802Z",
+  "updatedAt": "2026-12-16T05:40:41.571Z",
   "problems": [
     {
       "frontendId": "12",
@@ -1144,6 +1144,26 @@
           "path": "3740-minimum-distance-between-three-equal-elements-i/3740-minimum-distance-between-three-equal-elements-i.js",
           "sha": "374a565ae6d5a8124fbd4825d67766bfe1b3c71b",
           "lastSyncedAt": "2026-12-16T05:26:44.100Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3761",
+      "title": "Minimum Absolute Distance Between Mirror Pairs",
+      "slug": "minimum-absolute-distance-between-mirror-pairs",
+      "problemName": "3761-minimum-absolute-distance-between-mirror-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/",
+      "folderPath": "3761-minimum-absolute-distance-between-mirror-pairs/",
+      "readmePath": "3761-minimum-absolute-distance-between-mirror-pairs/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3761-minimum-absolute-distance-between-mirror-pairs.js",
+          "path": "3761-minimum-absolute-distance-between-mirror-pairs/3761-minimum-absolute-distance-between-mirror-pairs.js",
+          "sha": "36fdd887c0108d4869c84b418584ef774d7ea034",
+          "lastSyncedAt": "2026-12-16T05:40:41.571Z"
         }
       ]
     },
