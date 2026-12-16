@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-16T04:53:58.363Z",
+  "updatedAt": "2026-12-16T04:57:00.702Z",
   "problems": [
     {
       "frontendId": "2295",
@@ -24,6 +24,26 @@
           "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "4e5a9b14c15db09825dc761d20c4fd965594ae18",
           "lastSyncedAt": "2026-12-16T04:52:49.371Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3360",
+      "title": "Stone Removal Game",
+      "slug": "stone-removal-game",
+      "problemName": "3360-stone-removal-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-removal-game/",
+      "folderPath": "3360-stone-removal-game/",
+      "readmePath": "3360-stone-removal-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3360-stone-removal-game.java",
+          "path": "3360-stone-removal-game/3360-stone-removal-game.java",
+          "sha": "4dbec75b808f302764b8a935f305dbaf1aed1a3b",
+          "lastSyncedAt": "2026-12-16T04:57:00.702Z"
         }
       ]
     },
