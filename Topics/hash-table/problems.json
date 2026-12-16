@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:20:28.676Z",
+  "updatedAt": "2026-12-16T05:21:19.366Z",
   "problems": [
     {
       "frontendId": "242",
@@ -404,6 +404,26 @@
           "path": "1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.js",
           "sha": "a284988882994042cf310797364ec7ad902f9965",
           "lastSyncedAt": "2026-12-16T05:19:02.965Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1748-sum-of-unique-elements.js",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.js",
+          "sha": "5280626c09f2bbbce9af94855549b21811752421",
+          "lastSyncedAt": "2026-12-16T05:21:19.366Z"
         }
       ]
     },
