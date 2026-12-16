@@ -5,7 +5,7 @@
     "name": "Z Algorithm",
     "tagId": "86036"
   },
-  "updatedAt": "2026-12-16T05:38:50.744Z",
+  "updatedAt": "2026-12-16T05:43:39.063Z",
   "problems": [
     {
       "frontendId": "28",
@@ -24,6 +24,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.js",
           "sha": "3e28f2c01f739aae2f32c1f3c0b2122bbcf0f22a",
           "lastSyncedAt": "2026-12-16T05:38:50.744Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "214",
+      "title": "Shortest Palindrome",
+      "slug": "shortest-palindrome",
+      "problemName": "0214-shortest-palindrome",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-palindrome/",
+      "folderPath": "0214-shortest-palindrome/",
+      "readmePath": "0214-shortest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0214-shortest-palindrome.js",
+          "path": "0214-shortest-palindrome/0214-shortest-palindrome.js",
+          "sha": "fd9a08d178184826acd77bf75e233952eddf693e",
+          "lastSyncedAt": "2026-12-16T05:43:39.063Z"
         }
       ]
     }
