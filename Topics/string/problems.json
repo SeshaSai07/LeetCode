@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:32:40.058Z",
+  "updatedAt": "2026-12-16T05:33:44.367Z",
   "problems": [
     {
       "frontendId": "20",
@@ -1104,6 +1104,26 @@
           "path": "3014-minimum-number-of-pushes-to-type-word-i/3014-minimum-number-of-pushes-to-type-word-i.js",
           "sha": "4eae97ecdd203d7d95aef87e088d1c7c65efb285",
           "lastSyncedAt": "2026-12-16T05:25:43.267Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3090",
+      "title": "Maximum Length Substring With Two Occurrences",
+      "slug": "maximum-length-substring-with-two-occurrences",
+      "problemName": "3090-maximum-length-substring-with-two-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/",
+      "folderPath": "3090-maximum-length-substring-with-two-occurrences/",
+      "readmePath": "3090-maximum-length-substring-with-two-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "3090-maximum-length-substring-with-two-occurrences.js",
+          "path": "3090-maximum-length-substring-with-two-occurrences/3090-maximum-length-substring-with-two-occurrences.js",
+          "sha": "62831617a65d52b74c7e5b01366e7c0fea21d3a9",
+          "lastSyncedAt": "2026-12-16T05:33:44.367Z"
         }
       ]
     },
