@@ -5,8 +5,28 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-16T05:19:21.269Z",
+  "updatedAt": "2026-12-16T05:33:57.891Z",
   "problems": [
+    {
+      "frontendId": "2213",
+      "title": "Longest Substring of One Repeating Character",
+      "slug": "longest-substring-of-one-repeating-character",
+      "problemName": "2213-longest-substring-of-one-repeating-character",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-of-one-repeating-character/",
+      "folderPath": "2213-longest-substring-of-one-repeating-character/",
+      "readmePath": "2213-longest-substring-of-one-repeating-character/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2213-longest-substring-of-one-repeating-character.js",
+          "path": "2213-longest-substring-of-one-repeating-character/2213-longest-substring-of-one-repeating-character.js",
+          "sha": "555f7e5d439288885043fe37d6bfd4445d08a0fd",
+          "lastSyncedAt": "2026-12-16T05:33:57.891Z"
+        }
+      ]
+    },
     {
       "frontendId": "2913",
       "title": "Subarrays Distinct Element Sum of Squares I",
