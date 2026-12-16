@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:16:41.030Z",
+  "updatedAt": "2026-12-16T05:17:35.411Z",
   "problems": [
     {
       "frontendId": "242",
@@ -324,6 +324,26 @@
           "path": "1436-destination-city/1436-destination-city.js",
           "sha": "adf2097716ae6d66ef82fe5d9d23b8b0535714ed",
           "lastSyncedAt": "2026-12-16T05:14:56.268Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1807",
+      "title": "Evaluate the Bracket Pairs of a String",
+      "slug": "evaluate-the-bracket-pairs-of-a-string",
+      "problemName": "1807-evaluate-the-bracket-pairs-of-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/",
+      "folderPath": "1807-evaluate-the-bracket-pairs-of-a-string/",
+      "readmePath": "1807-evaluate-the-bracket-pairs-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1807-evaluate-the-bracket-pairs-of-a-string.js",
+          "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.js",
+          "sha": "1f0bc6c5844af472eb0d92c8d77eb2c0382c3deb",
+          "lastSyncedAt": "2026-12-16T05:17:35.411Z"
         }
       ]
     },
