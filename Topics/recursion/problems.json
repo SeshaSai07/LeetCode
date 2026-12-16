@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-16T05:29:27.238Z",
+  "updatedAt": "2026-12-16T05:43:29.048Z",
   "problems": [
+    {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "problemName": "0021-merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "folderPath": "0021-merge-two-sorted-lists/",
+      "readmePath": "0021-merge-two-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0021-merge-two-sorted-lists.js",
+          "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.js",
+          "sha": "f218f21f06d00d503ffc53fa108d045e2885488f",
+          "lastSyncedAt": "2026-12-16T05:43:29.048Z"
+        }
+      ]
+    },
     {
       "frontendId": "231",
       "title": "Power of Two",
