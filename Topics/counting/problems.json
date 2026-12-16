@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-16T05:29:55.500Z",
+  "updatedAt": "2026-12-16T05:33:07.809Z",
   "problems": [
     {
       "frontendId": "169",
@@ -184,6 +184,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.js",
           "sha": "8ef92aea372d71a19ab2faaa83ad6266c08b656a",
           "lastSyncedAt": "2026-12-16T05:13:50.448Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2029",
+      "title": "Stone Game IX",
+      "slug": "stone-game-ix",
+      "problemName": "2029-stone-game-ix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-game-ix/",
+      "folderPath": "2029-stone-game-ix/",
+      "readmePath": "2029-stone-game-ix/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2029-stone-game-ix.js",
+          "path": "2029-stone-game-ix/2029-stone-game-ix.js",
+          "sha": "0c0e9d7b896ba23d2ea5045004c0002c498f1655",
+          "lastSyncedAt": "2026-12-16T05:33:07.809Z"
         }
       ]
     },
