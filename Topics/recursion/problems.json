@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "recursion",
+    "name": "Recursion",
+    "tagId": "31"
+  },
+  "updatedAt": "2026-12-16T05:18:07.668Z",
+  "problems": [
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "0231-power-of-two/",
+      "readmePath": "0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0231-power-of-two.js",
+          "path": "0231-power-of-two/0231-power-of-two.js",
+          "sha": "7f08703fd8e167084accf0dcfb557bc5d92d31a5",
+          "lastSyncedAt": "2026-12-16T05:18:07.668Z"
+        }
+      ]
+    }
+  ]
+}
