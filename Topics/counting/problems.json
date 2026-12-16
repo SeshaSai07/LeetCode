@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-16T05:21:19.366Z",
+  "updatedAt": "2026-12-16T05:22:58.906Z",
   "problems": [
     {
       "frontendId": "347",
@@ -24,6 +24,26 @@
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.js",
           "sha": "7ae8e71cfad6fc3e2c8b22c2ba645eac01ef3899",
           "lastSyncedAt": "2026-12-16T05:16:41.030Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "0383-ransom-note/",
+      "readmePath": "0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0383-ransom-note.js",
+          "path": "0383-ransom-note/0383-ransom-note.js",
+          "sha": "8e93cf83173d6a65fb53de67b3101e46ecbcc2fc",
+          "lastSyncedAt": "2026-12-16T05:22:58.906Z"
         }
       ]
     },
