@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:13:37.630Z",
+  "updatedAt": "2026-12-16T05:13:50.448Z",
   "problems": [
     {
       "frontendId": "22",
@@ -364,6 +364,26 @@
           "path": "1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.java",
           "sha": "d24fdeb9787f891ea6b2d3d2e32fb947803c4a2f",
           "lastSyncedAt": "2026-12-16T04:52:14.018Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1876",
+      "title": "Substrings of Size Three with Distinct Characters",
+      "slug": "substrings-of-size-three-with-distinct-characters",
+      "problemName": "1876-substrings-of-size-three-with-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/",
+      "folderPath": "1876-substrings-of-size-three-with-distinct-characters/",
+      "readmePath": "1876-substrings-of-size-three-with-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1876-substrings-of-size-three-with-distinct-characters.js",
+          "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.js",
+          "sha": "8ef92aea372d71a19ab2faaa83ad6266c08b656a",
+          "lastSyncedAt": "2026-12-16T05:13:50.448Z"
         }
       ]
     },
