@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:22:30.028Z",
+  "updatedAt": "2026-12-16T05:22:46.608Z",
   "problems": [
     {
       "frontendId": "26",
@@ -344,6 +344,26 @@
           "path": "0835-image-overlap/0835-image-overlap.js",
           "sha": "6c7d278a883ce60f0b928c3619b3d6beca666a9e",
           "lastSyncedAt": "2026-12-16T05:22:00.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
+      "problemName": "0977-squares-of-a-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+      "folderPath": "0977-squares-of-a-sorted-array/",
+      "readmePath": "0977-squares-of-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0977-squares-of-a-sorted-array.js",
+          "path": "0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.js",
+          "sha": "d201732af05bc3a2927d0faadf5a67f9e39253eb",
+          "lastSyncedAt": "2026-12-16T05:22:46.608Z"
         }
       ]
     },
