@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:29:55.500Z",
+  "updatedAt": "2026-12-16T05:30:15.030Z",
   "problems": [
     {
       "frontendId": "20",
@@ -984,6 +984,26 @@
           "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.js",
           "sha": "b38107df7f2d929bb5abdd84f04327a58efc92e2",
           "lastSyncedAt": "2026-12-16T05:21:04.328Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2904",
+      "title": "Shortest and Lexicographically Smallest Beautiful String",
+      "slug": "shortest-and-lexicographically-smallest-beautiful-string",
+      "problemName": "2904-shortest-and-lexicographically-smallest-beautiful-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string/",
+      "folderPath": "2904-shortest-and-lexicographically-smallest-beautiful-string/",
+      "readmePath": "2904-shortest-and-lexicographically-smallest-beautiful-string/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2904-shortest-and-lexicographically-smallest-beautiful-string.js",
+          "path": "2904-shortest-and-lexicographically-smallest-beautiful-string/2904-shortest-and-lexicographically-smallest-beautiful-string.js",
+          "sha": "feb113a861ae64d9a972cb0523bde6ae2ae49549",
+          "lastSyncedAt": "2026-12-16T05:30:15.030Z"
         }
       ]
     },
