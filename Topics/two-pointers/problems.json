@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-16T05:31:53.485Z",
+  "updatedAt": "2026-12-16T05:32:05.770Z",
   "problems": [
     {
       "frontendId": "26",
@@ -204,6 +204,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.js",
           "sha": "7567c414ce357131dc515f67eba3b93a888bc902",
           "lastSyncedAt": "2026-12-16T05:23:43.450Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "0905-sort-array-by-parity/",
+      "readmePath": "0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0905-sort-array-by-parity.js",
+          "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.js",
+          "sha": "54e9e9b7591405784f40651a70988da1b44685c1",
+          "lastSyncedAt": "2026-12-16T05:32:05.770Z"
         }
       ]
     },
