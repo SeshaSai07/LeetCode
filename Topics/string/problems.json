@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T04:52:39.257Z",
+  "updatedAt": "2026-12-16T04:53:03.226Z",
   "problems": [
     {
       "frontendId": "1844",
@@ -24,6 +24,26 @@
           "path": "1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.java",
           "sha": "d24fdeb9787f891ea6b2d3d2e32fb947803c4a2f",
           "lastSyncedAt": "2026-12-16T04:52:14.018Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "2301-match-substring-after-replacement/",
+      "readmePath": "2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2301-match-substring-after-replacement.java",
+          "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
+          "sha": "df10b8df0cb833cee8cea5acbca8aed64533fdea",
+          "lastSyncedAt": "2026-12-16T04:53:03.226Z"
         }
       ]
     },
