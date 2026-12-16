@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T05:13:50.448Z",
+  "updatedAt": "2026-12-16T05:14:03.747Z",
   "problems": [
     {
       "frontendId": "1876",
@@ -24,6 +24,26 @@
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.js",
           "sha": "8ef92aea372d71a19ab2faaa83ad6266c08b656a",
           "lastSyncedAt": "2026-12-16T05:13:50.448Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2379",
+      "title": "Minimum Recolors to Get K Consecutive Black Blocks",
+      "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+      "problemName": "2379-minimum-recolors-to-get-k-consecutive-black-blocks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "folderPath": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "readmePath": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2379-minimum-recolors-to-get-k-consecutive-black-blocks.js",
+          "path": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/2379-minimum-recolors-to-get-k-consecutive-black-blocks.js",
+          "sha": "f8bb5b23ed39e17ef49fde36e88b4ad43136f98f",
+          "lastSyncedAt": "2026-12-16T05:14:03.747Z"
         }
       ]
     },
