@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:25:43.267Z",
+  "updatedAt": "2026-12-16T05:25:55.276Z",
   "problems": [
     {
       "frontendId": "20",
@@ -444,6 +444,26 @@
           "path": "0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.js",
           "sha": "4a9ceef9729d0a72ce1335fb1817f790494cf512",
           "lastSyncedAt": "2026-12-16T05:12:07.616Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "940",
+      "title": "Distinct Subsequences II",
+      "slug": "distinct-subsequences-ii",
+      "problemName": "0940-distinct-subsequences-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences-ii/",
+      "folderPath": "0940-distinct-subsequences-ii/",
+      "readmePath": "0940-distinct-subsequences-ii/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0940-distinct-subsequences-ii.js",
+          "path": "0940-distinct-subsequences-ii/0940-distinct-subsequences-ii.js",
+          "sha": "b47e0e746b1b842c3c95120b88eb680ff70a1be8",
+          "lastSyncedAt": "2026-12-16T05:25:55.276Z"
         }
       ]
     },
