@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:13:09.728Z",
+  "updatedAt": "2026-12-16T05:14:12.041Z",
   "problems": [
     {
       "frontendId": "26",
@@ -284,6 +284,26 @@
           "path": "1267-count-servers-that-communicate/1267-count-servers-that-communicate.java",
           "sha": "0c1cbdb1bb8a73c38c79a56eff2e083735a2352b",
           "lastSyncedAt": "2026-12-16T05:02:13.076Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1343",
+      "title": "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold",
+      "slug": "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold",
+      "problemName": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/",
+      "folderPath": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/",
+      "readmePath": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.js",
+          "path": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.js",
+          "sha": "d3a1450dacb0fae995f26c8bf0292f5771d918e4",
+          "lastSyncedAt": "2026-12-16T05:14:12.041Z"
         }
       ]
     },
