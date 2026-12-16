@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T05:26:44.100Z",
+  "updatedAt": "2026-12-16T05:27:02.498Z",
   "problems": [
     {
       "frontendId": "169",
@@ -424,6 +424,26 @@
           "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.js",
           "sha": "ff10222cb03846cf88f65ac332072fd2ea6a6211",
           "lastSyncedAt": "2026-12-16T05:21:32.888Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1331",
+      "title": "Rank Transform of an Array",
+      "slug": "rank-transform-of-an-array",
+      "problemName": "1331-rank-transform-of-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rank-transform-of-an-array/",
+      "folderPath": "1331-rank-transform-of-an-array/",
+      "readmePath": "1331-rank-transform-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "1331-rank-transform-of-an-array.js",
+          "path": "1331-rank-transform-of-an-array/1331-rank-transform-of-an-array.js",
+          "sha": "3c6a00a5d8342e6962b074ca527497b32ac8d180",
+          "lastSyncedAt": "2026-12-16T05:27:02.498Z"
         }
       ]
     },
