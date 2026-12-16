@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "design",
+    "name": "Design",
+    "tagId": "25"
+  },
+  "updatedAt": "2026-12-16T04:55:38.673Z",
+  "problems": [
+    {
+      "frontendId": "1357",
+      "title": "Apply Discount Every n Orders",
+      "slug": "apply-discount-every-n-orders",
+      "problemName": "1357-apply-discount-every-n-orders",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+      "folderPath": "1357-apply-discount-every-n-orders/",
+      "readmePath": "1357-apply-discount-every-n-orders/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1357-apply-discount-every-n-orders.java",
+          "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
+          "sha": "cf95797a24e9cc7506e3c1cbc55a399609b5ba90",
+          "lastSyncedAt": "2026-12-16T04:55:38.673Z"
+        }
+      ]
+    }
+  ]
+}
