@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T05:38:10.059Z",
+  "updatedAt": "2026-12-16T05:38:19.037Z",
   "problems": [
+    {
+      "frontendId": "12",
+      "title": "Integer to Roman",
+      "slug": "integer-to-roman",
+      "problemName": "0012-integer-to-roman",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-to-roman/",
+      "folderPath": "0012-integer-to-roman/",
+      "readmePath": "0012-integer-to-roman/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0012-integer-to-roman.js",
+          "path": "0012-integer-to-roman/0012-integer-to-roman.js",
+          "sha": "fc6230bdd78defa25a4144cf12639f17d0cb673a",
+          "lastSyncedAt": "2026-12-16T05:38:19.037Z"
+        }
+      ]
+    },
     {
       "frontendId": "66",
       "title": "Plus One",
