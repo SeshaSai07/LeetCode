@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T05:03:41.308Z",
+  "updatedAt": "2026-12-16T05:06:20.220Z",
   "problems": [
     {
       "frontendId": "179",
@@ -224,6 +224,26 @@
           "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.java",
           "sha": "c4fd36f8f722d04077b5892333949d81e0ae89a2",
           "lastSyncedAt": "2026-12-16T04:52:22.375Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3886",
+      "title": "Sum of Sortable Integers",
+      "slug": "sum-of-sortable-integers",
+      "problemName": "3886-sum-of-sortable-integers",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-sortable-integers/",
+      "folderPath": "3886-sum-of-sortable-integers/",
+      "readmePath": "3886-sum-of-sortable-integers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3886-sum-of-sortable-integers.java",
+          "path": "3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.java",
+          "sha": "bb53ec8ca5c7974f8f0fed7473c8fe70594293d1",
+          "lastSyncedAt": "2026-12-16T05:06:20.220Z"
         }
       ]
     },
