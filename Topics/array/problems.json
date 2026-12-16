@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T05:14:12.041Z",
+  "updatedAt": "2026-12-16T05:14:20.937Z",
   "problems": [
     {
       "frontendId": "26",
@@ -504,6 +504,26 @@
           "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
           "sha": "ce0c3f116dd33c2c6eee749bab09b6fc1120af77",
           "lastSyncedAt": "2026-12-16T04:51:46.688Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2085",
+      "title": "Count Common Words With One Occurrence",
+      "slug": "count-common-words-with-one-occurrence",
+      "problemName": "2085-count-common-words-with-one-occurrence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-common-words-with-one-occurrence/",
+      "folderPath": "2085-count-common-words-with-one-occurrence/",
+      "readmePath": "2085-count-common-words-with-one-occurrence/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2085-count-common-words-with-one-occurrence.js",
+          "path": "2085-count-common-words-with-one-occurrence/2085-count-common-words-with-one-occurrence.js",
+          "sha": "11f1cd032f750644c674c735054025b640157167",
+          "lastSyncedAt": "2026-12-16T05:14:20.937Z"
         }
       ]
     },
