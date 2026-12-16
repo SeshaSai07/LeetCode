@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T05:34:14.515Z",
+  "updatedAt": "2026-12-16T05:34:40.589Z",
   "problems": [
     {
       "frontendId": "20",
@@ -1064,6 +1064,26 @@
           "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.js",
           "sha": "b38107df7f2d929bb5abdd84f04327a58efc92e2",
           "lastSyncedAt": "2026-12-16T05:21:04.328Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2839",
+      "title": "Check if Strings Can be Made Equal With Operations I",
+      "slug": "check-if-strings-can-be-made-equal-with-operations-i",
+      "problemName": "2839-check-if-strings-can-be-made-equal-with-operations-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-i/",
+      "folderPath": "2839-check-if-strings-can-be-made-equal-with-operations-i/",
+      "readmePath": "2839-check-if-strings-can-be-made-equal-with-operations-i/README.md",
+      "solutions": [
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "2839-check-if-strings-can-be-made-equal-with-operations-i.js",
+          "path": "2839-check-if-strings-can-be-made-equal-with-operations-i/2839-check-if-strings-can-be-made-equal-with-operations-i.js",
+          "sha": "30caac5838c3db78db0c158fe88a0846e1ba8b2b",
+          "lastSyncedAt": "2026-12-16T05:34:40.589Z"
         }
       ]
     },
