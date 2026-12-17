@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-16T05:42:17.420Z",
+  "updatedAt": "2026-12-17T09:37:47.671Z",
   "problems": [
     {
       "frontendId": "88",
@@ -843,7 +843,7 @@
           "filename": "3732-maximum-product-of-three-elements-after-one-replacement.java",
           "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.java",
           "sha": "c4fd36f8f722d04077b5892333949d81e0ae89a2",
-          "lastSyncedAt": "2026-12-16T04:52:22.375Z"
+          "lastSyncedAt": "2026-12-17T09:37:47.671Z"
         }
       ]
     },
