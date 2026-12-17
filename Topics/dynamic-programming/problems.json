@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T09:53:36.268Z",
+  "updatedAt": "2026-12-17T09:55:06.493Z",
   "problems": [
     {
       "frontendId": "5",
@@ -463,7 +463,7 @@
           "filename": "2267-check-if-there-is-a-valid-parentheses-string-path.js",
           "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.js",
           "sha": "51467711eec55fbd35ef418c855b87f5367703e5",
-          "lastSyncedAt": "2026-12-16T05:15:38.979Z"
+          "lastSyncedAt": "2026-12-17T09:55:06.493Z"
         }
       ]
     },
