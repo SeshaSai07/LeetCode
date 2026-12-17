@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T09:49:26.535Z",
+  "updatedAt": "2026-12-17T09:49:44.275Z",
   "problems": [
     {
       "frontendId": "1",
@@ -923,7 +923,7 @@
           "filename": "2913-subarrays-distinct-element-sum-of-squares-i.java",
           "path": "2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.java",
           "sha": "d6c837c1a6d0d56da288ea19c33080a01484a06f",
-          "lastSyncedAt": "2026-12-16T05:08:01.837Z"
+          "lastSyncedAt": "2026-12-17T09:49:44.275Z"
         }
       ]
     },
