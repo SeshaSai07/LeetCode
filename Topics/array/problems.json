@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:45:40.143Z",
+  "updatedAt": "2026-12-17T09:45:45.799Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1843,7 +1843,7 @@
           "filename": "2747-count-zero-request-servers.java",
           "path": "2747-count-zero-request-servers/2747-count-zero-request-servers.java",
           "sha": "c468908b427184846e43b8ba6be997999881de7c",
-          "lastSyncedAt": "2026-12-16T05:02:45.398Z"
+          "lastSyncedAt": "2026-12-17T09:45:45.799Z"
         }
       ]
     },
