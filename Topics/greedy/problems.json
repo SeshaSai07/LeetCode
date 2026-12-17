@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-17T09:43:42.685Z",
+  "updatedAt": "2026-12-17T09:44:56.443Z",
   "problems": [
     {
       "frontendId": "179",
@@ -503,7 +503,7 @@
           "filename": "3789-minimum-cost-to-acquire-required-items.java",
           "path": "3789-minimum-cost-to-acquire-required-items/3789-minimum-cost-to-acquire-required-items.java",
           "sha": "0634838d891422d185b86afd5e0b9ce162b5dd65",
-          "lastSyncedAt": "2026-12-16T05:01:37.199Z"
+          "lastSyncedAt": "2026-12-17T09:44:56.443Z"
         }
       ]
     },
