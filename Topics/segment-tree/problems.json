@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-12-16T05:33:57.891Z",
+  "updatedAt": "2026-12-17T09:44:29.908Z",
   "problems": [
     {
       "frontendId": "2213",
@@ -83,7 +83,7 @@
           "filename": "3420-count-non-decreasing-subarrays-after-k-operations.java",
           "path": "3420-count-non-decreasing-subarrays-after-k-operations/3420-count-non-decreasing-subarrays-after-k-operations.java",
           "sha": "74e56dddf46da051be026c05a3650dcffb22913f",
-          "lastSyncedAt": "2026-12-16T05:01:03.724Z"
+          "lastSyncedAt": "2026-12-17T09:44:29.908Z"
         }
       ]
     },
