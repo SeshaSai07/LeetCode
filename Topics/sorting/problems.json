@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T09:53:14.499Z",
+  "updatedAt": "2026-12-17T09:55:19.161Z",
   "problems": [
     {
       "frontendId": "88",
@@ -243,7 +243,7 @@
           "filename": "0451-sort-characters-by-frequency.js",
           "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.js",
           "sha": "749cfd4ed33c55d881ddd2d5512c0250d61031ee",
-          "lastSyncedAt": "2026-12-16T05:15:54.030Z"
+          "lastSyncedAt": "2026-12-17T09:55:19.161Z"
         }
       ]
     },
