@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-17T09:44:21.395Z",
+  "updatedAt": "2026-12-17T09:52:40.119Z",
   "problems": [
     {
       "frontendId": "1140",
@@ -203,7 +203,7 @@
           "filename": "2574-left-and-right-sum-differences.js",
           "path": "2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.js",
           "sha": "991ba6f0b49bdfa8d44501a91fc8c8633e720301",
-          "lastSyncedAt": "2026-12-16T05:12:20.735Z"
+          "lastSyncedAt": "2026-12-17T09:52:40.119Z"
         }
       ]
     },
