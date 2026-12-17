@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T09:53:14.499Z",
+  "updatedAt": "2026-12-17T09:53:47.190Z",
   "problems": [
     {
       "frontendId": "1",
@@ -743,7 +743,7 @@
           "filename": "1876-substrings-of-size-three-with-distinct-characters.js",
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.js",
           "sha": "8ef92aea372d71a19ab2faaa83ad6266c08b656a",
-          "lastSyncedAt": "2026-12-16T05:13:50.448Z"
+          "lastSyncedAt": "2026-12-17T09:53:47.190Z"
         }
       ]
     },
