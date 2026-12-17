@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T09:55:19.161Z",
+  "updatedAt": "2026-12-17T09:55:34.358Z",
   "problems": [
     {
       "frontendId": "1",
@@ -343,7 +343,7 @@
           "filename": "0442-find-all-duplicates-in-an-array.js",
           "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.js",
           "sha": "eaae7e8185909126701412eca8de0b03f0cb2b27",
-          "lastSyncedAt": "2026-12-16T05:16:16.461Z"
+          "lastSyncedAt": "2026-12-17T09:55:34.358Z"
         }
       ]
     },
