@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-17T09:47:06.879Z",
+  "updatedAt": "2026-12-17T09:48:47.076Z",
   "problems": [
     {
       "frontendId": "4",
@@ -103,7 +103,7 @@
           "filename": "1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
           "path": "1569-number-of-ways-to-reorder-array-to-get-same-bst/1569-number-of-ways-to-reorder-array-to-get-same-bst.java",
           "sha": "7b340334f4e54f2ab42bee9956ecc8077f56389b",
-          "lastSyncedAt": "2026-12-16T05:06:46.875Z"
+          "lastSyncedAt": "2026-12-17T09:48:47.076Z"
         }
       ]
     },
