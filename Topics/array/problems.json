@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:38:17.116Z",
+  "updatedAt": "2026-12-17T09:38:28.793Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1643,7 +1643,7 @@
           "filename": "2256-minimum-average-difference.java",
           "path": "2256-minimum-average-difference/2256-minimum-average-difference.java",
           "sha": "50e63ccc145ad2b0eb856565097af2806d82df73",
-          "lastSyncedAt": "2026-12-16T04:53:16.739Z"
+          "lastSyncedAt": "2026-12-17T09:38:28.793Z"
         }
       ]
     },
