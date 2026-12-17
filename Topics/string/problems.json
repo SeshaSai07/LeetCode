@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T09:48:06.611Z",
+  "updatedAt": "2026-12-17T09:48:24.516Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1643,7 +1643,7 @@
           "filename": "3863-minimum-operations-to-sort-a-string.java",
           "path": "3863-minimum-operations-to-sort-a-string/3863-minimum-operations-to-sort-a-string.java",
           "sha": "fbeadb8ddffc4394eb40db97878685a840b7dcd4",
-          "lastSyncedAt": "2026-12-16T05:06:13.700Z"
+          "lastSyncedAt": "2026-12-17T09:48:24.516Z"
         }
       ]
     },
