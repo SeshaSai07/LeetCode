@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:49:17.415Z",
+  "updatedAt": "2026-12-17T09:49:26.535Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1943,7 +1943,7 @@
           "filename": "2916-subarrays-distinct-element-sum-of-squares-ii.java",
           "path": "2916-subarrays-distinct-element-sum-of-squares-ii/2916-subarrays-distinct-element-sum-of-squares-ii.java",
           "sha": "cf73dc018ab2ca7e211b52ba87755d58b75020a2",
-          "lastSyncedAt": "2026-12-16T05:07:39.026Z"
+          "lastSyncedAt": "2026-12-17T09:49:26.535Z"
         }
       ]
     },
