@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-17T09:51:49.081Z",
+  "updatedAt": "2026-12-17T09:51:52.023Z",
   "problems": [
     {
       "frontendId": "584",
@@ -203,7 +203,7 @@
           "filename": "1757-recyclable-and-low-fat-products.sql",
           "path": "1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql",
           "sha": "be85ff115600d6b26d7aa4ef0aa80e918c17a5a4",
-          "lastSyncedAt": "2026-12-16T05:11:09.867Z"
+          "lastSyncedAt": "2026-12-17T09:51:52.023Z"
         }
       ]
     },
