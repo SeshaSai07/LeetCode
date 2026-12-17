@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-17T09:54:21.346Z",
+  "updatedAt": "2026-12-17T09:54:58.254Z",
   "problems": [
     {
       "frontendId": "20",
@@ -163,7 +163,7 @@
           "filename": "1111-maximum-nesting-depth-of-two-valid-parentheses-strings.js",
           "path": "1111-maximum-nesting-depth-of-two-valid-parentheses-strings/1111-maximum-nesting-depth-of-two-valid-parentheses-strings.js",
           "sha": "2be580dc18e5c75bc83e74d3ac56df86b7eb86b2",
-          "lastSyncedAt": "2026-12-16T05:15:27.908Z"
+          "lastSyncedAt": "2026-12-17T09:54:58.254Z"
         }
       ]
     },
