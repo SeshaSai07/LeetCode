@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T09:46:10.013Z",
+  "updatedAt": "2026-12-17T09:49:17.415Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1143,7 +1143,7 @@
           "filename": "3551-minimum-swaps-to-sort-by-digit-sum.java",
           "path": "3551-minimum-swaps-to-sort-by-digit-sum/3551-minimum-swaps-to-sort-by-digit-sum.java",
           "sha": "36a526d5d6aa69bd7535fce411e44df8e2024d6c",
-          "lastSyncedAt": "2026-12-16T05:07:26.805Z"
+          "lastSyncedAt": "2026-12-17T09:49:17.415Z"
         }
       ]
     },
