@@ -5,7 +5,7 @@
     "name": "Combinatorics",
     "tagId": "61056"
   },
-  "updatedAt": "2026-12-16T05:31:34.050Z",
+  "updatedAt": "2026-12-17T09:39:53.196Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -23,7 +23,7 @@
           "filename": "1201-ugly-number-iii.java",
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
           "sha": "74dbc618238bdf8ed759afd6e8c1eb03a59ec14f",
-          "lastSyncedAt": "2026-12-16T04:55:02.731Z"
+          "lastSyncedAt": "2026-12-17T09:39:53.196Z"
         }
       ]
     },
