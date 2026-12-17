@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-17T09:45:02.552Z",
+  "updatedAt": "2026-12-17T09:46:10.013Z",
   "problems": [
     {
       "frontendId": "5",
@@ -603,7 +603,7 @@
           "filename": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "path": "3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java",
           "sha": "7c8a281ec3d72fd6b5a79fcf302e1d10fc50678a",
-          "lastSyncedAt": "2026-12-16T05:03:13.668Z"
+          "lastSyncedAt": "2026-12-17T09:46:10.013Z"
         }
       ]
     },
