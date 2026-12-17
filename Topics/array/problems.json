@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:50:03.443Z",
+  "updatedAt": "2026-12-17T09:50:23.297Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1883,7 +1883,7 @@
           "filename": "2778-sum-of-squares-of-special-elements.js",
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.js",
           "sha": "3e117d444477f162b30698189291d0c06b405a9f",
-          "lastSyncedAt": "2026-12-16T05:09:00.012Z"
+          "lastSyncedAt": "2026-12-17T09:50:23.297Z"
         }
       ]
     },
