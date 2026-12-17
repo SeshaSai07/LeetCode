@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-17T09:39:05.397Z",
+  "updatedAt": "2026-12-17T09:41:17.161Z",
   "problems": [
     {
       "frontendId": "67",
@@ -223,7 +223,7 @@
           "filename": "3360-stone-removal-game.java",
           "path": "3360-stone-removal-game/3360-stone-removal-game.java",
           "sha": "4dbec75b808f302764b8a935f305dbaf1aed1a3b",
-          "lastSyncedAt": "2026-12-16T04:57:00.702Z"
+          "lastSyncedAt": "2026-12-17T09:41:17.161Z"
         }
       ]
     },
