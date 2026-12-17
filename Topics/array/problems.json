@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:40:17.569Z",
+  "updatedAt": "2026-12-17T09:40:33.562Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2923,7 +2923,7 @@
           "filename": "3947-maximum-number-of-items-from-sale-ii.java",
           "path": "3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.java",
           "sha": "95c5bbbc91ca4561e2c4502b17130b304d0fcd9f",
-          "lastSyncedAt": "2026-12-16T04:56:02.043Z"
+          "lastSyncedAt": "2026-12-17T09:40:33.562Z"
         }
       ]
     }
