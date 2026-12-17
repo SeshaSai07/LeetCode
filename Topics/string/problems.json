@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T09:52:04.876Z",
+  "updatedAt": "2026-12-17T09:52:13.494Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1303,7 +1303,7 @@
           "filename": "2418-sort-the-people.js",
           "path": "2418-sort-the-people/2418-sort-the-people.js",
           "sha": "9942775e5705809fc6da11437b338083600cb192",
-          "lastSyncedAt": "2026-12-16T05:11:43.055Z"
+          "lastSyncedAt": "2026-12-17T09:52:13.494Z"
         }
       ]
     },
