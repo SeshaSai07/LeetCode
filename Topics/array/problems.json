@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:53:14.499Z",
+  "updatedAt": "2026-12-17T09:54:03.875Z",
   "problems": [
     {
       "frontendId": "1",
@@ -963,7 +963,7 @@
           "filename": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.js",
           "path": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.js",
           "sha": "d3a1450dacb0fae995f26c8bf0292f5771d918e4",
-          "lastSyncedAt": "2026-12-16T05:14:12.041Z"
+          "lastSyncedAt": "2026-12-17T09:54:03.875Z"
         }
       ]
     },
