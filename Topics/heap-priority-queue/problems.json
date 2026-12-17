@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-17T09:46:10.013Z",
+  "updatedAt": "2026-12-17T09:46:54.400Z",
   "problems": [
     {
       "frontendId": "347",
@@ -203,7 +203,7 @@
           "filename": "3970-shortest-path-with-at-most-k-consecutive-identical-characters.java",
           "path": "3970-shortest-path-with-at-most-k-consecutive-identical-characters/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java",
           "sha": "8964253295c97f87b18bbaa7e98db166dc6afb9d",
-          "lastSyncedAt": "2026-12-16T05:04:14.661Z"
+          "lastSyncedAt": "2026-12-17T09:46:54.400Z"
         }
       ]
     }
