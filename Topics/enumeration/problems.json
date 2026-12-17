@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-17T05:58:08.762Z",
+  "updatedAt": "2026-12-17T05:59:41.698Z",
   "problems": [
     {
       "frontendId": "204",
@@ -183,7 +183,7 @@
           "filename": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element.java",
           "path": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.java",
           "sha": "4b2225473d092cd9973cdb4d1aa1358182edd451",
-          "lastSyncedAt": "2026-12-17T05:58:08.762Z"
+          "lastSyncedAt": "2026-12-17T05:59:41.698Z"
         }
       ]
     },
