@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-16T05:42:59.509Z",
+  "updatedAt": "2026-12-17T09:47:06.879Z",
   "problems": [
     {
       "frontendId": "4",
@@ -123,7 +123,7 @@
           "filename": "3841-palindromic-path-queries-in-a-tree.js",
           "path": "3841-palindromic-path-queries-in-a-tree/3841-palindromic-path-queries-in-a-tree.js",
           "sha": "8343b4deb063ae6d2f6a5e80740d6889e1a71a23",
-          "lastSyncedAt": "2026-12-16T05:04:31.575Z"
+          "lastSyncedAt": "2026-12-17T09:47:06.879Z"
         }
       ]
     }
