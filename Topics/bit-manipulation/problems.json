@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-17T09:48:14.401Z",
+  "updatedAt": "2026-12-17T09:50:03.443Z",
   "problems": [
     {
       "frontendId": "29",
@@ -223,7 +223,7 @@
           "filename": "2897-apply-operations-on-array-to-maximize-sum-of-squares.js",
           "path": "2897-apply-operations-on-array-to-maximize-sum-of-squares/2897-apply-operations-on-array-to-maximize-sum-of-squares.js",
           "sha": "3ce4a7b86a5713915d667d37157842802c1286eb",
-          "lastSyncedAt": "2026-12-16T05:08:25.807Z"
+          "lastSyncedAt": "2026-12-17T09:50:03.443Z"
         }
       ]
     },
