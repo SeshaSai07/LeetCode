@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-17T09:50:20.551Z",
+  "updatedAt": "2026-12-17T09:50:44.511Z",
   "problems": [
     {
       "frontendId": "584",
@@ -63,7 +63,7 @@
           "filename": "0596-classes-with-at-least-5-students.sql",
           "path": "0596-classes-with-at-least-5-students/0596-classes-with-at-least-5-students.sql",
           "sha": "cf7c55420888838e672e143bb71c547f8701d023",
-          "lastSyncedAt": "2026-12-16T05:09:24.796Z"
+          "lastSyncedAt": "2026-12-17T09:50:44.511Z"
         }
       ]
     },
