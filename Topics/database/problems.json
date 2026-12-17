@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-17T09:51:12.856Z",
+  "updatedAt": "2026-12-17T09:51:49.081Z",
   "problems": [
     {
       "frontendId": "584",
@@ -23,7 +23,7 @@
           "filename": "0584-find-customer-referee.sql",
           "path": "0584-find-customer-referee/0584-find-customer-referee.sql",
           "sha": "9fe02fe4003d29844b67dcb7e306f572ca876cfa",
-          "lastSyncedAt": "2026-12-16T05:11:03.093Z"
+          "lastSyncedAt": "2026-12-17T09:51:49.081Z"
         }
       ]
     },
