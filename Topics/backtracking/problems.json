@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T05:36:32.417Z",
+  "updatedAt": "2026-12-17T09:51:54.631Z",
   "problems": [
     {
       "frontendId": "22",
@@ -43,7 +43,7 @@
           "filename": "0301-remove-invalid-parentheses.js",
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.js",
           "sha": "cf54fc129117f187b61cc1df9ce76dea29831124",
-          "lastSyncedAt": "2026-12-16T05:11:16.007Z"
+          "lastSyncedAt": "2026-12-17T09:51:54.631Z"
         }
       ]
     },
