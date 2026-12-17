@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:54:34.397Z",
+  "updatedAt": "2026-12-17T09:54:49.672Z",
   "problems": [
     {
       "frontendId": "1",
@@ -583,7 +583,7 @@
           "filename": "0599-minimum-index-sum-of-two-lists.js",
           "path": "0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.js",
           "sha": "576f44fac46a03c4d78fe3c95b75e2624d0293f9",
-          "lastSyncedAt": "2026-12-16T05:15:16.865Z"
+          "lastSyncedAt": "2026-12-17T09:54:49.672Z"
         }
       ]
     },
