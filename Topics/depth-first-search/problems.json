@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-17T09:38:45.290Z",
+  "updatedAt": "2026-12-17T09:39:20.025Z",
   "problems": [
     {
       "frontendId": "101",
@@ -63,7 +63,7 @@
           "filename": "1203-sort-items-by-groups-respecting-dependencies.java",
           "path": "1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
           "sha": "38120d3e97527c2b9c0c18aefd9f7996252e3955",
-          "lastSyncedAt": "2026-12-16T04:54:19.437Z"
+          "lastSyncedAt": "2026-12-17T09:39:20.025Z"
         }
       ]
     },
