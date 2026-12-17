@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T09:44:02.859Z",
+  "updatedAt": "2026-12-17T09:46:54.400Z",
   "problems": [
     {
       "frontendId": "3",
@@ -1683,7 +1683,7 @@
           "filename": "3970-shortest-path-with-at-most-k-consecutive-identical-characters.java",
           "path": "3970-shortest-path-with-at-most-k-consecutive-identical-characters/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java",
           "sha": "8964253295c97f87b18bbaa7e98db166dc6afb9d",
-          "lastSyncedAt": "2026-12-16T05:04:14.661Z"
+          "lastSyncedAt": "2026-12-17T09:46:54.400Z"
         }
       ]
     },
