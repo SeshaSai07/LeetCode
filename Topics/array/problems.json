@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:48:28.003Z",
+  "updatedAt": "2026-12-17T09:48:38.582Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1543,7 +1543,7 @@
           "filename": "2089-find-target-indices-after-sorting-array.java",
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
           "sha": "4b3996a7ab755e87666193674001ecc6bfda3710",
-          "lastSyncedAt": "2026-12-16T05:06:34.885Z"
+          "lastSyncedAt": "2026-12-17T09:48:38.582Z"
         }
       ]
     },
