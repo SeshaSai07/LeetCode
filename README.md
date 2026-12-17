@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 258 | 124 | 95 | 39 |
+| 259 | 124 | 96 | 39 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 9 days | 48 days | 143 |
+| 10 days | 48 days | 144 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-01 | 1 |
 | 2026-12-03 | 2 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 145 | 56% |
+| Array | 146 | 56% |
 | String | 85 | 33% |
 | Hash Table | 64 | 25% |
 | Math | 62 | 24% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 145 |
+| [Array](Topics/array/) | 146 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -70,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 36 |
-| [Enumeration](Topics/enumeration/) | 9 |
+| [Enumeration](Topics/enumeration/) | 10 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 2 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
