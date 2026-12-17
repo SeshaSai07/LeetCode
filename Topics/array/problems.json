@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:42:59.097Z",
+  "updatedAt": "2026-12-17T09:43:18.673Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2163,7 +2163,7 @@
           "filename": "3331-find-subtree-sizes-after-changes.java",
           "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.java",
           "sha": "a7df7a3225a7966e1dacf2f47700fbe4bad9a517",
-          "lastSyncedAt": "2026-12-16T04:59:29.396Z"
+          "lastSyncedAt": "2026-12-17T09:43:18.673Z"
         }
       ]
     },
