@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-17T09:49:54.220Z",
+  "updatedAt": "2026-12-17T09:50:30.637Z",
   "problems": [
     {
       "frontendId": "88",
@@ -563,7 +563,7 @@
           "filename": "2333-minimum-sum-of-squared-difference.js",
           "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.js",
           "sha": "b89ddbd55d776bd4c8d36266169183ce08f634fb",
-          "lastSyncedAt": "2026-12-16T05:09:09.726Z"
+          "lastSyncedAt": "2026-12-17T09:50:30.637Z"
         }
       ]
     },
