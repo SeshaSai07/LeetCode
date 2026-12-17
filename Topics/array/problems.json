@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T09:37:25.003Z",
+  "updatedAt": "2026-12-17T09:37:36.267Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1523,7 +1523,7 @@
           "filename": "2088-count-fertile-pyramids-in-a-land.java",
           "path": "2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "e075d23b960e556e0639dc858adaec1ee427aee7",
-          "lastSyncedAt": "2026-12-16T04:52:04.542Z"
+          "lastSyncedAt": "2026-12-17T09:37:36.267Z"
         }
       ]
     },
