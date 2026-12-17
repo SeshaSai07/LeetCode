@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T09:52:13.494Z",
+  "updatedAt": "2026-12-17T09:52:24.328Z",
   "problems": [
     {
       "frontendId": "3",
@@ -983,7 +983,7 @@
           "filename": "1662-check-if-two-string-arrays-are-equivalent.js",
           "path": "1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.js",
           "sha": "fb90e82900fce79826614dba2d0f09703cc534d2",
-          "lastSyncedAt": "2026-12-16T05:11:57.779Z"
+          "lastSyncedAt": "2026-12-17T09:52:24.328Z"
         }
       ]
     },
