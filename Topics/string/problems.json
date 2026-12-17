@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-17T09:54:10.523Z",
+  "updatedAt": "2026-12-17T09:54:21.346Z",
   "problems": [
     {
       "frontendId": "3",
@@ -163,7 +163,7 @@
           "filename": "0020-valid-parentheses.js",
           "path": "0020-valid-parentheses/0020-valid-parentheses.js",
           "sha": "15e1e0dbc18a690e52ac23097661da25ce648e85",
-          "lastSyncedAt": "2026-12-16T05:14:34.672Z"
+          "lastSyncedAt": "2026-12-17T09:54:21.346Z"
         }
       ]
     },
