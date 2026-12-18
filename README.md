@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 259 | 124 | 96 | 39 |
+| 260 | 124 | 96 | 40 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 10 days | 48 days | 144 |
+| 11 days | 48 days | 145 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-03 | 2 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 146 | 56% |
+| Array | 147 | 57% |
 | String | 85 | 33% |
 | Hash Table | 64 | 25% |
 | Math | 62 | 24% |
 | Sorting | 44 | 17% |
-| Dynamic Programming | 36 | 14% |
+| Dynamic Programming | 37 | 14% |
 | Greedy | 27 | 10% |
 | Two Pointers | 25 | 10% |
 | Binary Search | 21 | 8% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 146 |
+| [Array](Topics/array/) | 147 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -69,7 +69,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 36 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 37 |
 | [Enumeration](Topics/enumeration/) | 10 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 2 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -86,6 +86,7 @@ Contains topicwise list of solved problems.
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
+| [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
 | [Manacher](Topics/manacher/) | 2 |
 | [Math](Topics/math/) | 62 |
@@ -98,7 +99,7 @@ Contains topicwise list of solved problems.
 | [Nim Game](Topics/nim-game/) | 2 |
 | [Number Theory](Topics/number-theory/) | 7 |
 | [Ordered Set](Topics/ordered-set/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 13 |
+| [Prefix Sum](Topics/prefix-sum/) | 14 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 2 |
