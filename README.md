@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 260 | 124 | 96 | 40 |
+| 261 | 125 | 96 | 40 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 11 days | 48 days | 145 |
+| 12 days | 48 days | 146 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-08 | 2 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 147 | 57% |
-| String | 85 | 33% |
+| Array | 148 | 57% |
+| String | 86 | 33% |
 | Hash Table | 64 | 25% |
 | Math | 62 | 24% |
 | Sorting | 44 | 17% |
 | Dynamic Programming | 37 | 14% |
 | Greedy | 27 | 10% |
-| Two Pointers | 25 | 10% |
+| Two Pointers | 26 | 10% |
 | Binary Search | 21 | 8% |
 | Bit Manipulation | 17 | 7% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 147 |
+| [Array](Topics/array/) | 148 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -115,13 +115,13 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 44 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 85 |
+| [String](Topics/string/) | 86 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 5 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 25 |
+| [Two Pointers](Topics/two-pointers/) | 26 |
 | [Union-Find](Topics/union-find/) | 7 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 7 |
