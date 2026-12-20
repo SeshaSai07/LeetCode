@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 261 | 125 | 96 | 40 |
+| 262 | 125 | 97 | 40 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 12 days | 48 days | 146 |
+| 13 days | 48 days | 147 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-08 | 2 |
 | 2026-12-09 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 148 | 57% |
+| Array | 149 | 57% |
 | String | 86 | 33% |
-| Hash Table | 64 | 25% |
+| Hash Table | 64 | 24% |
 | Math | 62 | 24% |
 | Sorting | 44 | 17% |
 | Dynamic Programming | 37 | 14% |
 | Greedy | 27 | 10% |
 | Two Pointers | 26 | 10% |
 | Binary Search | 21 | 8% |
-| Bit Manipulation | 17 | 7% |
+| Bit Manipulation | 17 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 148 |
+| [Array](Topics/array/) | 149 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -94,7 +94,7 @@ Contains topicwise list of solved problems.
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Nim Game](Topics/nim-game/) | 2 |
 | [Number Theory](Topics/number-theory/) | 7 |
@@ -114,7 +114,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 14 |
 | [Sorting](Topics/sorting/) | 44 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
-| [Stack](Topics/stack/) | 14 |
+| [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 86 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
