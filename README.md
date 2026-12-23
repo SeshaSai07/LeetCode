@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 264 | 126 | 97 | 41 |
+| 265 | 126 | 97 | 42 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 15 days | 48 days | 149 |
+| 16 days | 48 days | 150 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 149 | 56% |
-| String | 88 | 33% |
-| Hash Table | 65 | 25% |
+| String | 89 | 34% |
+| Hash Table | 66 | 25% |
 | Math | 62 | 23% |
 | Sorting | 45 | 17% |
-| Dynamic Programming | 38 | 14% |
+| Dynamic Programming | 39 | 15% |
 | Greedy | 28 | 11% |
 | Two Pointers | 26 | 10% |
 | Binary Search | 21 | 8% |
@@ -69,7 +69,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 38 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 39 |
 | [Enumeration](Topics/enumeration/) | 10 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 2 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -81,7 +81,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
 | [Greedy](Topics/greedy/) | 28 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 65 |
+| [Hash Table](Topics/hash-table/) | 66 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 10 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
@@ -115,7 +115,7 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 45 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 88 |
+| [String](Topics/string/) | 89 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
