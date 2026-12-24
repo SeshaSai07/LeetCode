@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 265 | 126 | 97 | 42 |
+| 266 | 126 | 98 | 42 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 16 days | 48 days | 150 |
+| 17 days | 48 days | 151 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 149 | 56% |
-| String | 89 | 34% |
+| String | 89 | 33% |
 | Hash Table | 66 | 25% |
-| Math | 62 | 23% |
+| Math | 63 | 24% |
 | Sorting | 45 | 17% |
 | Dynamic Programming | 39 | 15% |
 | Greedy | 28 | 11% |
@@ -59,6 +59,7 @@ Contains topicwise list of solved problems.
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 12 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 11 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Combinatorics](Topics/combinatorics/) | 4 |
@@ -89,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
 | [Manacher](Topics/manacher/) | 2 |
-| [Math](Topics/math/) | 62 |
+| [Math](Topics/math/) | 63 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
