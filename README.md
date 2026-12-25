@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 266 | 126 | 98 | 42 |
+| 267 | 126 | 99 | 42 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 17 days | 48 days | 151 |
+| 18 days | 48 days | 152 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
@@ -37,13 +37,13 @@ Contains topicwise list of solved problems.
 | Array | 149 | 56% |
 | String | 89 | 33% |
 | Hash Table | 66 | 25% |
-| Math | 63 | 24% |
+| Math | 64 | 24% |
 | Sorting | 45 | 17% |
 | Dynamic Programming | 39 | 15% |
-| Greedy | 28 | 11% |
+| Greedy | 28 | 10% |
 | Two Pointers | 26 | 10% |
 | Binary Search | 21 | 8% |
-| Bit Manipulation | 17 | 6% |
+| Bit Manipulation | 18 | 7% |
 
 ## Topics
 
@@ -55,18 +55,18 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 21 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 17 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 18 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 12 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 11 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 12 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Combinatorics](Topics/combinatorics/) | 4 |
 | [Counting](Topics/counting/) | 15 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 11 |
-| [Depth-First Search](Topics/depth-first-search/) | 12 |
+| [Depth-First Search](Topics/depth-first-search/) | 13 |
 | [Design](Topics/design/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
 | [Manacher](Topics/manacher/) | 2 |
-| [Math](Topics/math/) | 63 |
+| [Math](Topics/math/) | 64 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
