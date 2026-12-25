@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-17T09:51:54.631Z",
+  "updatedAt": "2026-12-25T09:44:30.610Z",
   "problems": [
     {
       "frontendId": "101",
@@ -44,6 +44,26 @@
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.js",
           "sha": "cf54fc129117f187b61cc1df9ce76dea29831124",
           "lastSyncedAt": "2026-12-17T09:51:54.631Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "0672-bulb-switcher-ii/",
+      "readmePath": "0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0672-bulb-switcher-ii.java",
+          "path": "0672-bulb-switcher-ii/0672-bulb-switcher-ii.java",
+          "sha": "ce12424b0c59d06b3ca69470fabbceacf0372518",
+          "lastSyncedAt": "2026-12-25T09:44:30.610Z"
         }
       ]
     },
