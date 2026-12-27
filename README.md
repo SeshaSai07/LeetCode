@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 268 | 127 | 99 | 42 |
+| 269 | 128 | 99 | 42 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 19 days | 48 days | 153 |
+| 20 days | 48 days | 154 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 150 | 56% |
-| String | 89 | 33% |
+| String | 90 | 33% |
 | Hash Table | 67 | 25% |
-| Math | 64 | 24% |
+| Math | 65 | 24% |
 | Sorting | 46 | 17% |
-| Dynamic Programming | 39 | 15% |
+| Dynamic Programming | 39 | 14% |
 | Greedy | 28 | 10% |
 | Two Pointers | 26 | 10% |
 | Binary Search | 21 | 8% |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
 | [Manacher](Topics/manacher/) | 2 |
-| [Math](Topics/math/) | 64 |
+| [Math](Topics/math/) | 65 |
 | [Matrix](Topics/matrix/) | 11 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 7 |
@@ -111,12 +111,12 @@ Contains topicwise list of solved problems.
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Shortest Path](Topics/shortest-path/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 14 |
+| [Simulation](Topics/simulation/) | 15 |
 | [Sliding Window](Topics/sliding-window/) | 14 |
 | [Sorting](Topics/sorting/) | 46 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 89 |
+| [String](Topics/string/) | 90 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
