@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 269 | 128 | 99 | 42 |
+| 270 | 128 | 100 | 42 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 20 days | 48 days | 154 |
+| 21 days | 48 days | 155 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 150 | 56% |
+| Array | 151 | 56% |
 | String | 90 | 33% |
 | Hash Table | 67 | 25% |
 | Math | 65 | 24% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 150 |
+| [Array](Topics/array/) | 151 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -100,7 +100,7 @@ Contains topicwise list of solved problems.
 | [Nim Game](Topics/nim-game/) | 2 |
 | [Number Theory](Topics/number-theory/) | 7 |
 | [Ordered Set](Topics/ordered-set/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 14 |
+| [Prefix Sum](Topics/prefix-sum/) | 15 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 2 |
