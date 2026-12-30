@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 271 | 128 | 100 | 43 |
+| 272 | 129 | 100 | 43 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 22 days | 48 days | 156 |
+| 23 days | 48 days | 157 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
@@ -29,14 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 152 | 56% |
-| String | 90 | 33% |
-| Hash Table | 67 | 25% |
+| Array | 153 | 56% |
+| String | 91 | 33% |
+| Hash Table | 68 | 25% |
 | Math | 65 | 24% |
 | Sorting | 46 | 17% |
 | Dynamic Programming | 40 | 15% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 152 |
+| [Array](Topics/array/) | 153 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 21 |
@@ -64,7 +64,7 @@ Contains topicwise list of solved problems.
 | [Breadth-First Search](Topics/breadth-first-search/) | 12 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Combinatorics](Topics/combinatorics/) | 4 |
-| [Counting](Topics/counting/) | 15 |
+| [Counting](Topics/counting/) | 16 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 11 |
 | [Depth-First Search](Topics/depth-first-search/) | 13 |
@@ -83,7 +83,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
 | [Greedy](Topics/greedy/) | 28 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 67 |
+| [Hash Table](Topics/hash-table/) | 68 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 10 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
@@ -117,7 +117,7 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 46 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 90 |
+| [String](Topics/string/) | 91 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
