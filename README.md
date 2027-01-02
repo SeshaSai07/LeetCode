@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 273 | 130 | 100 | 43 |
+| 275 | 132 | 100 | 43 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 24 days | 48 days | 158 |
+| 26 days | 48 days | 160 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-18 | 1 |
-| 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
@@ -29,20 +27,22 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
 | 2026-12-31 | 1 |
+| 2027-01-01 | 1 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 153 | 56% |
-| String | 91 | 33% |
-| Hash Table | 68 | 25% |
+| String | 92 | 33% |
+| Hash Table | 69 | 25% |
 | Math | 65 | 24% |
 | Sorting | 46 | 17% |
 | Dynamic Programming | 40 | 15% |
 | Greedy | 28 | 10% |
-| Two Pointers | 26 | 10% |
-| Binary Search | 21 | 8% |
+| Two Pointers | 26 | 9% |
+| Binary Search | 22 | 8% |
 | Bit Manipulation | 19 | 7% |
 
 ## Topics
@@ -52,7 +52,7 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 153 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
-| [Binary Search](Topics/binary-search/) | 21 |
+| [Binary Search](Topics/binary-search/) | 22 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 19 |
@@ -83,9 +83,10 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 2 |
 | [Greedy](Topics/greedy/) | 28 |
 | [Hash Function](Topics/hash-function/) | 2 |
-| [Hash Table](Topics/hash-table/) | 68 |
+| [Hash Table](Topics/hash-table/) | 69 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 10 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
@@ -117,7 +118,7 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 46 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 91 |
+| [String](Topics/string/) | 92 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
